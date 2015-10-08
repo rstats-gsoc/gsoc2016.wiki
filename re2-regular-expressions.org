@@ -34,8 +34,7 @@ package with both named capture and polynomial time complexity.
 | str_match_all_named   | str_match_all_re2 | several matches | list of character matrices |
 
 - Copy and modify the [[https://github.com/tdhock/namedCapture/tree/master/tests][tests in the namedCapture package]].
-- Write an R interface that compiles the pattern and then uses the
-[[https://github.com/google/re2/wiki/CplusplusAPI][RE2::PartialMatch]] C++ function.
+- Write an R interface that compiles the pattern and then uses the [[https://github.com/google/re2/wiki/CplusplusAPI][RE2::PartialMatch]] C++ function.
 - Write a vignette with benchmarks.
 
 ** Mentors

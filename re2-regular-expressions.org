@@ -2,7 +2,7 @@
 
 Regular expressions are powerful tools for parsing loosely structured text data. Russ Cox's "[[https://swtch.com/~rsc/regexp/regexp1.html][Regular Expression Matching Can Be Simple And
 Fast]]" explains that due to backreference support, several common
-regular expression engines have an time complexity which is exponential in pattern size
+regular expression engines have a time complexity which is exponential in pattern size
 (including PCRE which is used by R).
 One way to achieve polynomial time complexity is to drop backreference support and use the [[https://github.com/google/re2][re2]] C++
 library.

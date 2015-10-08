@@ -13,6 +13,12 @@ library.
 - Base R functions such as =regexpr= use TRE when given the perl=FALSE argument. TRE has a polynomial time complexity but does not include named capture groups.
 - =stringr::str_match= and =stringi::stri_match= use the ICU library, which has an exponential time complexity. [[https://github.com/hadley/stringr/pull/16][The stringi package does not support named capture]].
 
+Below the figures show timings of these libraries for matching the pattern =a?a?a?aaa= against the subject =aaa= (N=3), for several different values of N. [[https://github.com/tdhock/regex-tutorial#coding-projects-implementing-functions-for-named-capture][Source]].
+
+[[https://raw.githubusercontent.com/tdhock/regex-tutorial/master/figure-complexity-linear.png]]
+
+[[https://raw.githubusercontent.com/tdhock/regex-tutorial/master/figure-complexity-log.png]]
+
 ** Coding project: library(re2)
 
 The GSOC student should write an R package interface to the re2 C++

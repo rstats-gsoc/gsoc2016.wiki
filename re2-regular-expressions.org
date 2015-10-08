@@ -15,7 +15,9 @@ library.
 
 ** Coding project: library(re2)
 
-The GSOC student should write an R package interface to the re2 C++ code, providing the R community with the first regular expression package with both named capture and polynomial time complexity.
+The GSOC student should write an R package interface to the re2 C++
+code, providing the R community with the first regular expression
+package with both named capture and polynomial time complexity.
 
 | R function            | library | named capture | complexity  |
 |-----------------------+---------+---------------+-------------|
@@ -24,11 +26,16 @@ The GSOC student should write an R package interface to the re2 C++ code, provid
 | regexpr(perl=TRUE)    | PCRE    | yes           | exponential |
 | str_match_re2()       | re2     | yes           | polynomial  |
 
-Use the [[https://github.com/tdhock/namedCapture][namedCapture]] package as a model for the re2 package API:
+- Use the [[https://github.com/tdhock/namedCapture][namedCapture]] package as a model for the re2 package API:
 
+| namedCapture function | re2 function      | finds           | returns                    |
+|-----------------------+-------------------+-----------------+----------------------------|
+| str_match_named       | str_match_re2     | first match     | character matrix           |
+| str_match_all_named   | str_match_all_re2 | several matches | list of character matrices |
 
- and copy the tests from that package. [[https://github.com/google/re2/wiki/CplusplusAPI][RE2::PartialMatch]] C++ function
-to obtain a match matrix like the output of =str_match_named=.
+- Copy and modify the [[https://github.com/tdhock/namedCapture/tree/master/tests][tests in the namedCapture package]].
+- Write an R interface that compiles the pattern and then uses the
+[[https://github.com/google/re2/wiki/CplusplusAPI][RE2::PartialMatch]] C++ function.
 - Write a vignette with benchmarks.
 
 ** Mentors

@@ -9,9 +9,9 @@ use the [[https://github.com/google/re2][re2]] C++ library.
 
 ** Related work
 
-- Base R functions such as =regexpr= use PCRE when given the `perl=TRUE` argument. PCRE includes many
+- Base R functions such as =regexpr= use PCRE when given the =perl=TRUE= argument. PCRE includes many
 useful features, such as [[https://github.com/tdhock/regex-tutorial#motivation-for-using-named-capture-regular-expressions-5-minutes][named capture]], but has an exponential time complexity.
-- Base R functions such as =regexpr= use TRE when given the `perl=FALSE` argument. 
+- Base R functions such as =regexpr= use TRE when given the =perl=FALSE= argument. 
 TRE has a polynomial time complexity but does not include named capture groups.
 - =stringr::str_match= and =stringi::stri_match= use the regex engine from the ICU library,
 which has an exponential time complexity. 
@@ -31,10 +31,10 @@ package with both named capture and polynomial time complexity.
 
 | R function              | library | named capture | complexity  |
 |-------------------------+---------+---------------+-------------|
-| `regexpr(perl=FALSE)`   | TRE     | no            | polynomial  |
-| `stringi::stri_match()` | ICU     | no            | exponential |
-| `regexpr(perl=TRUE)`    | PCRE    | yes           | exponential |
-| `str_match_re2()`       | re2     | yes           | polynomial  |
+| =regexpr(perl=FALSE)=   | TRE     | no            | polynomial  |
+| =stringi::stri_match()= | ICU     | no            | exponential |
+| =regexpr(perl=TRUE)=    | PCRE    | yes           | exponential |
+| =str_match_re2()=       | re2     | yes           | polynomial  |
 
 - Use the [[https://github.com/tdhock/namedCapture][namedCapture]] package as a model for the re2 package API:
 

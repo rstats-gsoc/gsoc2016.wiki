@@ -38,10 +38,10 @@ package with both named capture and polynomial time complexity.
 
 - Use the [[https://github.com/tdhock/namedCapture][namedCapture]] package as a model for the re2 package API:
 
-| namedCapture function | re2 function      | finds           | returns                    |
-|-----------------------+-------------------+-----------------+----------------------------|
-| str_match_named       | str_match_re2     | first match     | character matrix           |
-| str_match_all_named   | str_match_all_re2 | several matches | list of character matrices |
+|  namedCapture function  |  re2 function       | finds           | returns                    |
+|-------------------------+---------------------+-----------------+----------------------------|
+| =str_match_named=       | =str_match_re2=     | first match     | character matrix           |
+| =str_match_all_named=   | =str_match_all_re2= | several matches | list of character matrices |
 
 - Copy and modify the [[https://github.com/tdhock/namedCapture/tree/master/tests][tests in the namedCapture package]].
 - Write an R interface that compiles the pattern and then uses the [[https://github.com/google/re2/wiki/CplusplusAPI][RE2::PartialMatch]] C++ function.
@@ -57,7 +57,7 @@ Do one or several --- doing more hard tests makes you more likely to
 be selected.
 - Easy: add the =stringr::str_match= function to the benchmark, and re-compute the timings.
 - Medium: make a package with a vignette that has the benchmark timings figures.
-- Hard: demonstrate that you know how to interface C++ code with R by writing a package with a function that calls some custom C++ code (e.g., try to call `stri_enc_toutf8` from the latest [https://github.com/Rexamine/stringi/](stringi-devel) C API from within C++ code).
+- Hard: demonstrate that you know how to interface C++ code with R by writing a package with a function that calls some custom C++ code (e.g., try to call =stri_enc_toutf8= from the latest [https://github.com/Rexamine/stringi/](stringi-devel) C API from within C++ code).
 
 ** Solutions of tests
 

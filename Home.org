@@ -11,10 +11,23 @@ In short, each student will get paid $5500 to work on an R package for 3 months 
 - The GSOC-R administrators and mentors will rank projects in order of importance to the R project, and the top projects will be funded.
 - Students get paid $5500.
 - Mentors get code written for their project, but no money.
-
+ 
 ** Status and Timeline
 
-Will be posted here when Google posts the official timeline.
+Selected events from [[https://developers.google.com/open-source/gsoc/timeline][the official timeline]]:
+
+| Date         | Who              | Event                               |
+|--------------+------------------+-------------------------------------|
+| 8 Feb 2016   | Admins           | Org applications start              |
+| 19 Feb 2016  | Admins           | Org applications end                |
+| 14 Mar 2016  | Students         | Project applications start          |
+| 25 Mar 2016  | Students         | Project applications end            |
+| 23 May 2016  | Students         | Begin coding                        |
+| 20 June 2016 | Students/Mentors | Mid-term eval start                 |
+| 27 June 2016 | Students/Mentors | Mid-term eval end                   |
+| 15 Aug 2016  | Students         | Soft pencils down                   |
+| 22 Aug 2016  | Students/Mentors | Hard pencils down, final eval start |
+| 29 Aug 2016  | Students/Mentors | Final eval end, submit code         |
 
 ** Previous GSOC ideas and projects 
 

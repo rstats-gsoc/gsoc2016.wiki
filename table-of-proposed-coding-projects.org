@@ -1,4 +1,4 @@
 | Students                 | Proposal                                                                       | Results                   | Status              | Mentors                                                                                   | Non-R languages? |
 |--------------------------+--------------------------------------------------------------------------------+---------------------------+---------------------+-------------------------------------------------------------------------------------------+------------------|
-|             | [[re2 regular expressions]]                                                         |                 | need student | TD Hocking           | C++              |
+|             | [[re2 regular expressions]]                                                         |                 | need student | M Gagolewski, TD Hocking           | C++              |
 |             | [[Animint]]                                                                        | |  need student                   | TD Hocking   | Javascript       |

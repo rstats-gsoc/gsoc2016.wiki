@@ -4,7 +4,7 @@ Deep neural networks are powerful supervised learners for large labeled data set
 
 ** Related work
 
-The nnet package implements single layer neural networks. Caffe implements multi-layer (deep) neural networks. Are there any other R packages for deep neural networks? From the [[https://cran.r-project.org/web/views/MachineLearning.html][Machine learning task view]], the answer seems to be no.
+The nnet package implements single layer neural networks. Caffe implements multi-layer (deep) neural networks. MENTORS: you should provide a detailed description of what Caffe provides over existing R packages for deep learning such as [[https://cran.r-project.org/web/packages/deepnet/index.html][deepnet]].
 
 Other projects that use the Caffe C++ code are listed on [[https://github.com/BVLC/caffe/wiki/Related-Projects][their wiki]].
 

@@ -2,4 +2,4 @@
 |--------------------------+--------------------------------------------------------------------------------+---------------------------+---------------------+-------------------------------------------------------------------------------------------+------------------|
 |             | [[re2 regular expressions]]                                                         |                 | need student | M Gagolewski, TD Hocking           | C++              |
 |             | [[Animint]]                                                                        | |  need student                   | TD Hocking   | Javascript       |
-|  | [[Caffe deep neural networks]] | | need mentors | C++ |
+|  | [[Caffe deep neural networks]] | | need mentors | | C++ |

@@ -53,7 +53,7 @@ Animint. Some [[https://github.com/tdhock/animint/blob/master/NEWS][important it
 - Select a subset using a URL [[http://en.wikipedia.org/wiki/Fragment_identifier][fragment identifier]] such as
   [[http://bl.ocks.org/tdhock/raw/93a798530952338c87ac/#year%3D{1976}country%3D{Japan,Canada}][http://bl.ocks.org/tdhock/raw/93a798530952338c87ac/#year={1976}country={Japan,Canada}]].
 - New hoverSelects aesthetic which updates the selection just by
-  hovering the mouse over an element.
+  hovering the mouse over an element. https://github.com/tdhock/animint/issues/117
 - Update axes/legends after changing the currently displayed data subset.
 - Use crossfilter.js to compute stats based on the current subset, e.g. [[http://dc-js.github.io/dc.js/crime/index.html][total homicides]], maybe animint syntax [[https://github.com/tdhock/animint/blob/master/inst/examples/stats.R][like this]].
 - Use [[https://github.com/trestletech/plumber][plumber]] to generate a client-server viz when there are too many data subsets to pre-compute, e.g. the last example in [[https://github.com/tdhock/animint-examples/blob/master/examples/PSJ.R][animint-examples/examples/PSJ.R]].

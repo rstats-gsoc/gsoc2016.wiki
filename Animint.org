@@ -59,6 +59,12 @@ Animint. Some [[https://github.com/tdhock/animint/blob/master/NEWS][important it
 - Use [[https://github.com/trestletech/plumber][plumber]] to generate a client-server viz when there are too many data subsets to pre-compute, e.g. the last example in [[https://github.com/tdhock/animint-examples/blob/master/examples/PSJ.R][animint-examples/examples/PSJ.R]].
 Any other ideas for improving Animint are welcome as well!
 
+** Frequently Asked Questions
+
+*** Does a student need to know both JavaScript and R?
+
+YES. If you don't know JavaScript then I suggest you read some tutorials, e.g. [[https://developer.mozilla.org/en-US/Learn/Getting_started_with_the_web/JavaScript_basics][Mozilla JavaScript basics]], [[http://www.w3schools.com/js/][W3Schools]], [[http://bl.ocks.org/mbostock][mbostock's blocks examples]].
+
 ** Mentors
 
 Please get in touch with [[https://github.com/tdhock][Toby Dylan Hocking]] <tdhock5@gmail.com> as soon as possible.

@@ -67,7 +67,7 @@ YES. If you don't know JavaScript then I suggest you read some tutorials, e.g. [
 
 ** Mentors
 
-Please get in touch with [[https://github.com/tdhock][Toby Dylan Hocking]] <tdhock5@gmail.com> as soon as possible.
+Please get in touch with [[https://github.com/tdhock][Toby Dylan Hocking]] <tdhock5@gmail.com> and [[https://github.com/cpsievert][Carson Sievert]] as soon as possible.
 
 ** Tests
 

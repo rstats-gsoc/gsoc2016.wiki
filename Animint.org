@@ -99,4 +99,4 @@ be selected.
   request.
 
 ** Solutions of tests
-1. Easy:  [[http://bl.ocks.org/y12uc231/raw/628bc6a9b8cef66adb4a/][Test Result]]
+

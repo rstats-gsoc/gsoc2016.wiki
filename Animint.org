@@ -99,5 +99,4 @@ be selected.
   request.
 
 ** Solutions of tests
-
-Students, please post a link to your test results here.
+1. Easy: http://bl.ocks.org/y12uc231/raw/628bc6a9b8cef66adb4a/

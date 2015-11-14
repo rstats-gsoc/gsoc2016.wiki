@@ -20,6 +20,7 @@ Selected events from [[https://developers.google.com/open-source/gsoc/timeline][
 |--------------+------------------+-------------------------------------|
 | 8 Feb 2016   | Admins           | Org applications start              |
 | 19 Feb 2016  | Admins           | Org applications end                |
+| 1 Mar 2016   | Mentors          | Post [[table of proposed coding projects][proposals]] |
 | 14 Mar 2016  | Students         | Project applications start          |
 | 25 Mar 2016  | Students         | Project applications end            |
 | 23 May 2016  | Students         | Begin coding                        |

@@ -4,12 +4,12 @@ Change-point detection algorithms are useful for analyzing time series data that
 
 ** Related work
 
-There are many R packages for multiple change-point detection, but only a few are able to compute error bands (confidence intervals) for change point locations.
+There are many R packages for detecting K change-points in N data points, but only a few are able to compute error bands (confidence intervals) for change point locations.
 
 | paper         | package | status                  | time        |
 |---------------+---------+-------------------------+-------------|
-| [[http://link.springer.com/article/10.1007%252Fs11222-011-9258-8][Rigaill et al]] | [[https://cran.r-project.org/web/packages/EBS/index.html][EBS]]     | too slow | $O(KN^2)$   |
-| [[http://www.sciencedirect.com/science/article/pii/S0167947313002326][Luong et al]]   | [[https://cran.r-project.org/src/contrib/Archive/postCP/][postCP]]  | buggy  | $O(N)$      |
+| [[http://link.springer.com/article/10.1007%252Fs11222-011-9258-8][Rigaill et al]] | [[https://cran.r-project.org/web/packages/EBS/index.html][EBS]]     | too slow | O(KN^2)   |
+| [[http://www.sciencedirect.com/science/article/pii/S0167947313002326][Luong et al]]   | [[https://cran.r-project.org/src/contrib/Archive/postCP/][postCP]]  | buggy  | O(N)      |
 | [[http://onlinelibrary.wiley.com/doi/10.1111/rssb.12047/abstract][Frick et al]]   | [[https://cran.r-project.org/package%3DstepR][stepR]]   | code works              | [[http://www.lancs.ac.uk/~maidston/maidstonepickering2013.pdf][near-linear]] |
 
 Last time I checked (25 Nov 2015), CRAN has put the [[https://cran.r-project.org/web/packages/postCP/][postCP package]] in the Archive: "Archived on 2014-09-26 as misused .C(DUP = FALSE) and failed its checks on several platforms, including Solaris and Linux under valgrind."

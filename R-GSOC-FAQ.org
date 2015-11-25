@@ -24,7 +24,7 @@ to only accept students that you will be able to adequately mentor. So
 a mentor who does not have much time must only accept a very
 autonomous students who does not need much more guidance than the
 weekly skype call, and a mentor with more time may be willing to
-accept a loss autonomous student.
+accept a less autonomous student.
 
 ** How many students should a mentor expect to apply to each project idea? 
 

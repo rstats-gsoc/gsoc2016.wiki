@@ -1,0 +1,26 @@
+** Background
+
+Explain the motivation for your coding project. What problem would it solve? Why is that problem important for the R community?
+
+** Related work
+
+What other R packages with similar functionality already exist? Why aren't they good enough?
+
+** Details of your coding project
+
+What exactly do you want your student to code in the 3-month deadline? What functions? What do they do? Docs? Tests? Vignettes?
+
+** Mentors
+
+Each project needs 2 mentors. Ideally one should be an expert R programmer with previous package development experience, and the other can be a domain expert in some other field or application area (optimization, bioinformatics, machine learning, data viz, etc).
+
+** Tests
+
+Several tests that potential students can do to demonstrate their capabilities for this particular project. Please modify the suggestions below to make them specific for your project.
+- Easy: something that any useR should be able to do, e.g. download some existing package listed in the Related Work, and run it on some example data.
+- Medium: something a bit more complicated. You can encourage students to write a script or some functions that show their R coding abilities.
+- Hard: Can the student write a package with Rd files, tests, and vigettes? If your package interfaces with non-R code, can the student write in that other language?
+
+** Solutions of tests
+
+Students, please post a link to your test results here.

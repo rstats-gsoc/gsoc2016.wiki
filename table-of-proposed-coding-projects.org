@@ -1,4 +1,4 @@
-Mentors, please use the table below to post your ideas for 3-month student coding projects.
+Mentors, please edit this wiki page, and add your ideas to the table below. You can use 
 
 | Students                 | Proposal                                                                       | Results                   | Status              | Mentors                                                                                   | Non-R languages? |
 |--------------------------+--------------------------------------------------------------------------------+---------------------------+---------------------+-------------------------------------------------------------------------------------------+------------------|

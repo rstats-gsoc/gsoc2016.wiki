@@ -67,7 +67,7 @@ good application for that project.
 ** Is there a mentor-only forum that would be useful for me to join? 
 
 There is no mentor-only forum but you can get in touch with other
-mentors (as well as students) via the gsoc-r google group.
+mentors (as well as students) via the [[https://groups.google.com/forum/#!forum/gsoc-r][gsoc-r google group]].
 
 ** Can there be more than one student per R package?
 

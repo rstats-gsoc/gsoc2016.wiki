@@ -1,3 +1,5 @@
+Students with ideas for R projects not listed below are encouraged to [[https://groups.google.com/forum/#!forum/gsoc-r][try to find a mentor by posting a query on the r-gsoc google group]].
+
 | Students                 | Proposal                                                                       | Results                   | Status              | Mentors                                                                                   | Non-R languages? |
 |--------------------------+--------------------------------------------------------------------------------+---------------------------+---------------------+-------------------------------------------------------------------------------------------+------------------|
 |             | [[re2 regular expressions]]                                                         |                 | need student | M Gagolewski, TD Hocking           | C++              |

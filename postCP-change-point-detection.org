@@ -1,18 +1,17 @@
 ** Background
 
-Change-point detection algorithms are useful for analyzing time series data that exhibit abrupt changes in distribution.
+Change-point detection algorithms are useful for analyzing time series data that exhibit abrupt changes in distribution. There are many R packages for detecting K change-points in N data points, but only a few are able to compute error bands (confidence intervals) for change point locations. The only R package that can compute error bands with provably linear O(N) time complexity is the postCP package. However, 
+the last time I checked (25 Nov 2015), CRAN has put the [[https://cran.r-project.org/web/packages/postCP/][postCP package]] in the Archive: "Archived on 2014-09-26 as misused .C(DUP = FALSE) and failed its checks on several platforms, including Solaris and Linux under valgrind."
 
 ** Related work
 
-There are many R packages for detecting K change-points in N data points, but only a few are able to compute error bands (confidence intervals) for change point locations.
+Some other R packages that can compute error bands for multiple change-point models:
 
 | paper         | package                | time        |
 |---------------+---------+-------------------------+-------------|
-| [[http://link.springer.com/article/10.1007%252Fs11222-011-9258-8][Rigaill et al]] | [[https://cran.r-project.org/web/packages/EBS/index.html][EBS]]     | O(KN^2)   |
 | [[http://www.sciencedirect.com/science/article/pii/S0167947313002326][Luong et al]]   | [[https://cran.r-project.org/src/contrib/Archive/postCP/][postCP]]   | O(N)      |
+| [[http://link.springer.com/article/10.1007%252Fs11222-011-9258-8][Rigaill et al]] | [[https://cran.r-project.org/web/packages/EBS/index.html][EBS]]     | O(KN^2)   |
 | [[http://onlinelibrary.wiley.com/doi/10.1111/rssb.12047/abstract][Frick et al]]   | [[https://cran.r-project.org/package%3DstepR][stepR]]                 | [[http://www.lancs.ac.uk/~maidston/maidstonepickering2013.pdf][near-linear]] |
-
-Last time I checked (25 Nov 2015), CRAN has put the [[https://cran.r-project.org/web/packages/postCP/][postCP package]] in the Archive: "Archived on 2014-09-26 as misused .C(DUP = FALSE) and failed its checks on several platforms, including Solaris and Linux under valgrind."
 
 ** Coding project: postCP back on CRAN
 
@@ -28,9 +27,9 @@ Writing a vignette and tests for this package would also be nice.
 
 Do one or several --- doing more hard tests makes you more likely to
 be selected.
-- Easy: run =example(postCP)= and explain why the output is problematic.
+- Easy: download and install [[https://cran.r-project.org/src/contrib/Archive/postCP/postCP_1.7.2.tar.gz][the most recent version of postCP on CRAN]], then run =example(postCP)= and explain why the output is problematic.
 - Medium: ??
-- Hard: demonstrate that you know how to interface C++ code with R using =.C= and/or =.Call=.
+- Hard: demonstrate that you know how to interface C++ code with R using =.C= and/or =.Call=. Have you already written an R package that uses C code? If not, you may want to read "[[https://github.com/tdhock/when-c][When and how to write low-level (C/C++) instead of high-level (R/Python) code?]]" Then write a solution to [[https://github.com/tdhock/when-c/blob/master/example-C-Call.org#exercise-for-the-reader][this exercise]] to prove that you can write an interface using =.C=.
 
 ** Solutions of tests
 

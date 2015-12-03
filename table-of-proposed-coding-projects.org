@@ -6,6 +6,6 @@ Mentors, please edit this wiki page, and add your ideas to the table below.
 |             | [[re2 regular expressions]]                                                         |                 | need student | M Gagolewski, TD Hocking           | C++              |
 |             | [[Animint]]                                                                        | |  need student                   | TD Hocking, C Sievert   | Javascript       |
 |  | [[Caffe deep neural networks]] | | need mentors | | C++ |
-|  | [[postCP change-point detection]] | | need mentors | | C++ |
+|  | [[postCP change-point detection]] | | need mentors | G Nuel | C++ |
 
 Students, if you have an idea for an R package coding project that is not listed above, please [[https://groups.google.com/forum/#!forum/gsoc-r][try to find mentors by posting a description of your project idea on the r-gsoc google group]]. If you find mentors, feel free to add your project idea to this wiki. You should NOT submit any project applications to Google without finding 2 mentors for your project.

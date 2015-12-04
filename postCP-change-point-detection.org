@@ -29,7 +29,7 @@ Gregory Nuel <nuel@math.cnrs.fr> would be the primary mentor since he knows the 
 Do one or several --- doing more hard tests makes you more likely to
 be selected.
 - Easy: download and install [[https://cran.r-project.org/src/contrib/Archive/postCP/postCP_1.7.2.tar.gz][the most recent version of postCP on CRAN]], then run =example(postCP)= and explain why the output is problematic.
-- Medium: ??
+- Medium: demonstrate that you know how to write vignettes and package tests. What tests would you suggest to verify that the postCP function is working?
 - Hard: demonstrate that you know how to interface C++ code with R using =.C= and/or =.Call=. Have you already written an R package that uses C code? If not, you may want to read "[[https://github.com/tdhock/when-c][When and how to write low-level (C/C++) instead of high-level (R/Python) code?]]" Then write a solution to [[https://github.com/tdhock/when-c/blob/master/example-C-Call.org#exercise-for-the-reader][this exercise]] to prove that you can write an interface using =.C=.
 
 ** Solutions of tests

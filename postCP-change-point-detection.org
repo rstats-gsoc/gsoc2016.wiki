@@ -22,7 +22,7 @@ Writing a vignette and tests for this package would also be nice.
 ** Mentors
 
 Gregory Nuel <nuel@math.cnrs.fr> would be the primary mentor since he knows the theory and C++ code implemented in the postCP package.
-[[https://github.com/tdhock][Toby Dylan Hocking]] <tdhock5@gmail.com> could co-mentor since he would be a user of the postCP package, and could advise the student about R package development. 
+[[https://github.com/guillemr][Guillem Rigaill]] <guillem.rigaill@evry.inra.fr> could be a co-mentor, since he has developed several other R packages for change-point detection.
 
 ** Tests
 

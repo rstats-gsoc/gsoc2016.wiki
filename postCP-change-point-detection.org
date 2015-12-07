@@ -54,6 +54,28 @@ log-evidence and for the parameter updates.
 Any good implementation of postCP should take this into account in the
 most R-standard compliant way.
 
+*** How to handle various model in the R way ?
+
+The simplest would probably be to include the most common regression model like Gaussian, binomial, Poisson regressions, and even survival analysis. This can be done easily using the standard regression function of R (ex: lm, glm, coxph). The all idea is to exploit both the general regression syntax (see model.matrix()) simply by using the weights option.
+
+Example with Gaussian regression:
+1) eta[i,k] contains the posterior probability of observation i to be in segment k (typically computed through the core part of postCP)
+2) fit=lm(y~X,weights=eta[,k]) allows to fit the model for Segment k
+3) coefficients(fit) gives the parameter estimates for Segment k
+4) dnorm(y,predict(fit),log=TRUE) gives the new log-evidence for Segment k
+
+This can be easily adapted to other regression contexts with minimum efforts...
+
+Here is a list of the family models available in glm for example:
+binomial(link = "logit")
+gaussian(link = "identity")
+Gamma(link = "inverse")
+inverse.gaussian(link = "1/mu^2")
+poisson(link = "log")
+quasi(link = "identity", variance = "constant")
+quasibinomial(link = "logit")
+quasipoisson(link = "log")
+
 ** Mentors
 
 Gregory Nuel <nuel@math.cnrs.fr> would be the primary mentor since he knows the theory and C++ code implemented in the postCP package.

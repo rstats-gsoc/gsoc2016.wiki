@@ -1,23 +1,58 @@
 ** Background
 
-Change-point detection algorithms are useful for analyzing time series data that exhibit abrupt changes in distribution. There are many R packages for detecting K change-points in N data points, but only a few are able to compute error bands (confidence intervals) for change point locations. The only R package that can compute error bands with provably linear O(N) time complexity is the postCP package. However, 
-the last time I checked (25 Nov 2015), CRAN has put the [[https://cran.r-project.org/web/packages/postCP/][postCP package]] in the Archive: "Archived on 2014-09-26 as misused .C(DUP = FALSE) and failed its checks on several platforms, including Solaris and Linux under valgrind."
+Change-point detection algorithms are useful for analyzing time series
+data that exhibit abrupt changes in distribution. There are many R
+packages for detecting K change-points in N data points, but only a
+few are able to compute error bands (confidence intervals) for change
+point locations. The only R package that can compute error bands with
+provably linear O(N) time complexity is the postCP package. However,
+the last time I checked (25 Nov 2015), CRAN has put the [[https://cran.r-project.org/web/packages/postCP/][postCP package]]
+in the Archive: "Archived on 2014-09-26 as misused .C(DUP = FALSE) and
+failed its checks on several platforms, including Solaris and Linux
+under valgrind."
 
 ** Related work
 
-Some other R packages that can compute error bands for multiple change-point models:
+Some other R packages that can compute multiple change-point models:
 
-| paper         | package                | time        |
-|---------------+---------+-------------------------+-------------|
-| [[http://www.sciencedirect.com/science/article/pii/S0167947313002326][Luong et al]]   | [[https://cran.r-project.org/src/contrib/Archive/postCP/][postCP]]   | O(N)      |
-| [[http://link.springer.com/article/10.1007%252Fs11222-011-9258-8][Rigaill et al]] | [[https://cran.r-project.org/web/packages/EBS/index.html][EBS]]     | O(KN^2)   |
-| [[http://onlinelibrary.wiley.com/doi/10.1111/rssb.12047/abstract][Frick et al]]   | [[https://cran.r-project.org/package%3DstepR][stepR]]                 | [[http://www.lancs.ac.uk/~maidston/maidstonepickering2013.pdf][near-linear]] |
+| paper         | package     | time        | error bands? |
+|---------------+-------------+-------------+--------------|
+| [[http://www.sciencedirect.com/science/article/pii/S0167947313002326][Luong et al]]   | [[https://cran.r-project.org/src/contrib/Archive/postCP/][postCP]]      | O(N)        | yes          |
+| [[http://link.springer.com/article/10.1007%252Fs11222-011-9258-8][Rigaill et al]] | [[https://cran.r-project.org/web/packages/EBS/index.html][EBS]]         | O(KN^2)     | yes          |
+| [[http://onlinelibrary.wiley.com/doi/10.1111/rssb.12047/abstract][Frick et al]]   | [[https://cran.r-project.org/package%3DstepR][stepR]]       | [[http://www.lancs.ac.uk/~maidston/maidstonepickering2013.pdf][near-linear]] | yes          |
+| [[http://arxiv.org/abs/1004.0887][Rigaill et al]] | [[https://cran.r-project.org/web/packages/cghseg/index.html][cghseg]]      | O(N)        | no           |
+| [[http://arxiv.org/abs/1101.1438][Killick et al]] | [[https://cran.r-project.org/web/packages/changepoint/index.html][changepoint]] | O(N)        | no           |
 
-** Coding project: postCP back on CRAN
+** Coding project ideas
 
-Start from [[https://cran.r-project.org/src/contrib/Archive/postCP/postCP_1.7.2.tar.gz][the most recent version of postCP on CRAN]], and make the necessary changes to get it passing checks and back on CRAN.
+*** postCP back on CRAN
 
-Writing a vignette and tests for this package would also be nice.
+Start from [[https://cran.r-project.org/src/contrib/Archive/postCP/postCP_1.7.2.tar.gz][the most recent version of postCP on CRAN]], and make the
+necessary changes to get it passing checks and back on CRAN. Writing a
+vignette and tests would also be nice.
+
+*** Separating model-specific and generic parts of the code
+
+postCP is based on a simple idea: a segmentation of n points into k
+segments can be seen as a Markov chain constrained to start in segment
+1 and to end up in segment k. With this idea, any breakpoint model can
+be easily rewritten as a constrained Hidden Markov Model
+(HMM). Therefore postCP has two main steps:
+1) from a matrix of evidence (in logscale) one has to compute the
+   posterior distribution of segmentation using forward-backward. One
+   can easily derive from this quantity the marginal posterior
+   distribution of any breakpoint and/or particular position.
+2) from a posterior distribution and the data, one can update the
+   parameter estimate (in EM context)
+
+It is hence clear that postCP should have a technical core part
+dedicated to constrained forward-backward for *any* model (typically
+coded in Rcpp for speed), and a *model specific* part (Gaussian
+regression, Poisson, survival, etc.) for the computation of the
+log-evidence and for the parameter updates.
+
+Any good implementation of postCP should take this into account in the
+most R-standard compliant way.
 
 ** Mentors
 

@@ -76,6 +76,11 @@ quasi(link = "identity", variance = "constant")
 quasibinomial(link = "logit")
 quasipoisson(link = "log")
 
+*** What is currently available ?
+
+- postCP old implementation: core + three simple model (Gaussian, Poisson, negative binomial); no regression
+- core Rcpp code for Forward-Backward (unpublished, but available on request from G. Nuel <nuel@math.cnrs.fr>)
+
 ** Mentors
 
 Gregory Nuel <nuel@math.cnrs.fr> would be the primary mentor since he knows the theory and C++ code implemented in the postCP package.

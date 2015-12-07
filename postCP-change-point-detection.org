@@ -83,7 +83,7 @@ quasipoisson(link = "log")
 
 ** Mentors
 
-Gregory Nuel <nuel@math.cnrs.fr> would be the primary mentor since he knows the theory and C++ code implemented in the postCP package.
+[[https://github.com/gnuel][Gregory Nuel]] <nuel@math.cnrs.fr> would be the primary mentor since he knows the theory and C++ code implemented in the postCP package.
 [[https://github.com/guillemr][Guillem Rigaill]] <guillem.rigaill@evry.inra.fr> could be a co-mentor, since he has developed several other R packages for change-point detection.
 
 ** Tests

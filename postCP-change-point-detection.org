@@ -59,7 +59,7 @@ most R-standard compliant way.
 The simplest would probably be to include the most common regression model like Gaussian, binomial, Poisson regressions, and even survival analysis. This can be done easily using the standard regression function of R (ex: lm, glm, coxph). The all idea is to exploit both the general regression syntax (see model.matrix()) simply by using the weights option.
 
 Example with Gaussian regression:
-1) eta[i,k] contains the posterior probability of observation i to be in segment k (typically computed through the core part of postCP)
+1) eta[i,k] contains the posterior probability of observation i to belong to Segment k (typically computed through the core part of postCP)
 2) fit=lm(y~X,weights=eta[,k]) allows to fit the model for Segment k
 3) coefficients(fit) gives the parameter estimates for Segment k
 4) dnorm(y,predict(fit),log=TRUE) gives the new log-evidence for Segment k

@@ -54,7 +54,7 @@ log-evidence and for the parameter updates.
 Any good implementation of postCP should take this into account in the
 most R-standard compliant way.
 
-*** How to handle various model in the R way ?
+*** How to handle various classical models the R way ?
 
 The simplest would probably be to include the most common regression model like Gaussian, binomial, Poisson regressions, and even survival analysis. This can be done easily using the standard regression function of R (ex: lm, glm, coxph). The all idea is to exploit both the general regression syntax (see model.matrix()) simply by using the weights option.
 

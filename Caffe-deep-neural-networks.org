@@ -14,7 +14,7 @@ Write an R package that interfaces the Caffe C++ code. It should implement the s
 
 ** Mentors
 
-There are currently no mentors for this project. Ideally there should be one mentor who is an expert in R package development and another mentor who is an expert user or developer of the Caffe C++ code.
+There are currently no mentors for this project. Ideally there should be one mentor who is an expert in R package development and another mentor who is an expert user or developer of the Caffe C++ code. Any interested students should try to find two mentors by sending emails to the [[https://groups.google.com/forum/#!forum/caffe-users][caffe-users]] and [[https://groups.google.com/forum/#!forum/gsoc-r][gsoc-r]] lists.
 
 ** Tests
 

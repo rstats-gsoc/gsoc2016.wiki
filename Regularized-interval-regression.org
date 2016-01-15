@@ -7,10 +7,10 @@ the training data set may be partially observed. A common example is
 
 For example, say that Alice and Bob came into the hospital and were
 treated for cancer on the same day in 2000. Now we are in 2016 and we
-would like to study whether or not that treatment was effective. Say
-Alice died in 2010, and Bob is still alive. The survival time for
-Alice is 10 years, and although we do not know Bob's survival time, we
-know it is in the interval (16, Infinity).
+would like to study the treatment efficacy. Say Alice died in 2010,
+and Bob is still alive. The survival time for Alice is 10 years, and
+although we do not know Bob's survival time, we know it is in the
+interval (16, Infinity).
 
 Say that we also measured some covariates (input variables) for Alice
 and Bob (age, sex, gene expression). We can fit an [[https://en.wikipedia.org/wiki/Accelerated_failure_time_model][Accelerated Failure

@@ -24,13 +24,14 @@ models:
 - [[http://www.ncbi.nlm.nih.gov/pmc/articles/PMC3073158/][PubMed article on L1 regularization for AFT models, Cai et al 2011]].
 
 Interval regression (or interval censoring) is a generalization in
-which any kind of interval is an acceptable output:
+which any kind of interval is an acceptable output in the training
+data:
 - exactly 10 :: (10, 10)
 - at least 16 :: (16, Infinity)
 - at most 3 :: (-Infinity, 3)
 - between -4 and 5 :: (-4, 5)
-As far as I know there is not yet any L1 regularized model for this
-more general case of interval regression outputs.
+As far as I know there is not yet any way to fit an L1 regularized
+model for this more general interval output data.
 
 ** Related R packages
 

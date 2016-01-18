@@ -62,12 +62,14 @@ There are two possible coding strategies
   with the interval regression loss. Should be possible if you
   understand their FORTRAN code.
 - Read [[http://www.jstatsoft.org/article/view/v039i05][Simon et al (JSS)]] and implement a coordinate descent solver
-  from scratch in C code.
+  from scratch in C code. (This coding strategy is preferred)
 
 ** Mentors
 
-Toby Dylan Hocking <tdhock5@gmail.com> proposed this project and could
-mentor. Need a co-mentor.
+Toby Dylan Hocking <tdhock5@gmail.com> proposed this project, would be a user of this package, and could
+mentor. 
+
+Need a co-mentor with experience implementing convex optimization algorithms! Students, if you are interested in this project, then you need to find another mentor! Maybe email the authors of the articles referenced above?
 
 ** Tests
 

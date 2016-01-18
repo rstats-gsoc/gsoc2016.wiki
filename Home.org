@@ -34,3 +34,5 @@ Selected events from [[https://developers.google.com/open-source/gsoc/timeline][
 
 2016 is the second GSOC for which will use GitHub to organize the R project participation in GSOC. 
 [[https://github.com/rstats-gsoc/gsoc2015/wiki/Home][Organization info for previous years can be found on the RGSOC2015 wiki]].
+
+[[https://github.com/tdhock/datatable-foverlaps/blob/master/HOCKING-datatable-foverlaps.tex#L445][Two slides for briefly explaining GSOC]]

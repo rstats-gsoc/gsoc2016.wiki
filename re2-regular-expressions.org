@@ -47,7 +47,9 @@ package with both named capture and polynomial time complexity.
 
 ** Mentors
 
-Please get in touch with [[https://github.com/tdhock][Toby Dylan Hocking]] <tdhock5@gmail.com> and [[https://github.com/gagolews][Marek Gagolewski]] <gagolewski@rexamine.com> as soon as possible.
+Please get in touch with [[https://github.com/tdhock][Toby Dylan Hocking]] <tdhock5@gmail.com> and
+[[https://github.com/gagolews][Marek Gagolewski]] <gagolewski@rexamine.com> after completing at least
+one of the tests below.
 
 ** Tests
 
@@ -60,3 +62,4 @@ be selected.
 ** Solutions of tests
 
 Students, please post a link to your test results here.
+- https://github.com/YongHaoWu/R-GSoC2016

@@ -66,10 +66,10 @@ There are two possible coding strategies
 
 ** Mentors
 
-Toby Dylan Hocking <tdhock5@gmail.com> proposed this project, would be a user of this package, and could
+- Toby Dylan Hocking <tdhock5@gmail.com> proposed this project, would be a user of this package, and could
 mentor. 
-
-Need a co-mentor with experience implementing convex optimization algorithms! Students, if you are interested in this project, then you need to find another mentor! Maybe email the authors of the articles referenced above?
+- Noah Simon <nrsimon@u.washington.edu> implemented the elastic net for the Cox model, and said he could help out informally, but he can NOT commit to formal co-mentoring.
+- Need a co-mentor with experience implementing convex optimization algorithms! Students, if you are interested in this project, then you need to find another mentor! Maybe email the authors of the articles referenced above?
 
 ** Tests
 

@@ -63,6 +63,21 @@ There are two possible coding strategies
 - Read [[http://www.jstatsoft.org/article/view/v039i05][Simon et al (JSS)]] and implement a coordinate descent solver
   from scratch in C code. (This coding strategy is preferred)
 
+Project goals for the end of summer:
+- Implement the Log-Normal loss for general interval outputs, and at least one other of the following AFT loss functions: Log-Logistic, exponential, Weibull.
+- Package tests to make sure the global optimum is found in real data sets such as AdapEnetClass::MCLcleaned.
+- Interface similar to glmnet. Outputs =y= should be a two column matrix (first column real-valued lower limit, possibly negative or -Inf; second column real-valued upper limit, possibly Inf).
+#+BEGIN_SRC R
+iregnet(X, y, 
+        family=c("weibull", "exponential", "gaussian", "logistic", "lognormal", "loglogistic"),
+        alpha=1)
+#+END_SRC
+
+Would be nice, but not necessary before the end of summer:
+- Vignette which compares computation time and solution accuracy with glmnet, survreg, icfit, and/or AdapEnetClass::WEnetCC.aft.
+- Interface which accepts =survival::Surv= objects as outputs =y=, for compatibility with =survreg=.
+- Optimizations for sparse input matrices (Matrix package).
+
 ** Mentors
 
 - Toby Dylan Hocking <tdhock5@gmail.com> proposed this project, would be a user of this package, and could mentor. 

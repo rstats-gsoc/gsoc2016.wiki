@@ -69,7 +69,7 @@ Project goals for the end of summer:
 - Interface similar to glmnet. Outputs =y= should be a two column matrix (first column real-valued lower limit, possibly negative or -Inf; second column real-valued upper limit, possibly Inf).
 #+BEGIN_SRC R
 iregnet(X, y, 
-        family=c("weibull", "exponential", "gaussian", "logistic", "lognormal", "loglogistic"),
+        family=c("weibull", "exponential", "lognormal", "loglogistic"),
         alpha=1)
 #+END_SRC
 

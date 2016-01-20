@@ -13,9 +13,8 @@ although we do not know Bob's survival time, we know it is in the
 interval (16, Infinity).
 
 Say that we also measured some covariates (input variables) for Alice
-and Bob (age, sex, gene expression). We can fit an [[https://en.wikipedia.org/wiki/Accelerated_failure_time_model][Accelerated Failure
-Time (AFT) model]] which takes those input variables and outputs a
-predicted survival time. L1 regularized AFT models are of interest
+and Bob (age, sex, gene expression). We can fit an [[https://en.wikipedia.org/wiki/Accelerated_failure_time_model][Accelerated Failure Time (AFT) model]] which takes those input variables and outputs a
+predicted survival time ([[https://github.com/tdhock/aft-poster][Simple 1-page explanation]]). L1 regularized AFT models are of interest
 when there are many input variables and we would like the model to
 automatically ignore those which are un-informative (do not help
 predicting survival time). Several papers describe L1 regularized AFT

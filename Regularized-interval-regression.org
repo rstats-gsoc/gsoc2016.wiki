@@ -47,7 +47,7 @@ data. Any real-valued or positive-valued probability distribution may be used to
 ** Coding project: iregnet package
 
 Implement the first R package to support
-- general interval output data (including right and interval censoring), 
+- general interval output data (including left and interval censoring; not just observed and right-censored data typical of survival analysis), 
 - elastic net (L1 + L2) regularization, and
 - a fast glmnet-like coordinate descent solver.
 

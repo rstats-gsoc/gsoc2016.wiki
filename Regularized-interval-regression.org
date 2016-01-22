@@ -29,8 +29,8 @@ data. Any real-valued or positive-valued probability distribution may be used to
 | output | interval | likelihood | censoring type |
 |--------+----------+------------|-----------|
 | exactly 10 | (10, 10) | density function | none |
-| at least 16 | (16, Infinity) | cumulative distribution function | survival |
-| at most 3 | (-Infinity, 3) | cumulative distribution function | interval |
+| at least 16 | (16, Infinity) | cumulative distribution function | right |
+| at most 3 | (-Infinity, 3) | cumulative distribution function | left |
 | between -4 and 5 | (-4, 5) | cumulative distribution function | interval |
 
 ** Related R packages

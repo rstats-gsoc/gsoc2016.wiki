@@ -29,8 +29,6 @@ data:
 - at least 16 :: (16, Infinity)
 - at most 3 :: (-Infinity, 3)
 - between -4 and 5 :: (-4, 5)
-As far as I know there is not yet any way to fit an L1 regularized
-model for this more general interval output data.
 
 ** Related R packages
 
@@ -41,13 +39,15 @@ model for this more general interval output data.
   supported.
 - [[https://cran.r-project.org/web/packages/interval/index.html][interval::icfit]] and [[https://stat.ethz.ch/R-manual/R-devel/library/survival/html/survreg.html][survival::survreg]] provide solvers for
   non-regularized interval regression models.
+- The PeakSegDP package contains [[https://github.com/tdhock/PeakSegDP/blob/master/R/fista.R][a solver which uses the FISTA algorithm]] to fit an L1 regularized model for general interval output data. However, there are two issues: (1) it is not as fast as the coordinate descent algorithm implmented in glmnet, and (2) it does not support L2-regularization.
 
 ** Coding project: iregnet package
 
-Implement the first R package to support both
-- general interval regression loss functions (not just right-censored
-  survival data), and
-- elastic net regularization.
+Implement the first R package to support
+- general interval output data (not just "dead or not"
+  survival data), 
+- elastic net (L1 + L2) regularization, and
+- a fast glmnet-like coordinate descent solver.
 
 | loss                | no regularization | elastic net regularization |
 |---------------------+-------------------+----------------------------|

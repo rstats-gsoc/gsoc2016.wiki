@@ -54,8 +54,8 @@ Implement the first R package to support
 | loss                | no regularization | elastic net regularization |
 |---------------------+-------------------+----------------------------|
 | Cox                 | coxph             | glmnet                     |
-| AFT                 | icfit, survreg    | WEnetCC.aft                |
-| interval regression | icfit, survreg    | *THIS PROJECT*             |
+| AFT right-censored  | icfit, survreg    | WEnetCC.aft                |
+| interval-censored   | icfit, survreg    | *THIS PROJECT*             |
 
 There are two possible coding strategies
 

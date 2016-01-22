@@ -25,12 +25,13 @@ models:
 Interval regression (or interval censoring) is a generalization in
 which any kind of interval is an acceptable output in the training
 data. Any real-valued or positive-valued probability distribution may be used to model the outputs (e.g. normal or logistic if output is real-valued, log-normal or log-logistic if output is positive-valued like a survival time). For more details read [[https://github.com/tdhock/aft-poster][this 1-page explanation of un-regularized AFT models]].
-| output | interval | likelihood |
-|--------+----------+------------|
-| exactly 10 | (10, 10) | density function |
-| at least 16 | (16, Infinity) | cumulative distribution function |
-| at most 3 | (-Infinity, 3) | cumulative distribution function |
-| between -4 and 5 | (-4, 5) | cumulative distribution function |
+
+| output | interval | likelihood | censoring type |
+|--------+----------+------------|-----------|
+| exactly 10 | (10, 10) | density function | none |
+| at least 16 | (16, Infinity) | cumulative distribution function | survival |
+| at most 3 | (-Infinity, 3) | cumulative distribution function | interval |
+| between -4 and 5 | (-4, 5) | cumulative distribution function | interval |
 
 ** Related R packages
 

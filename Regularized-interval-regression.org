@@ -53,9 +53,9 @@ Implement the first R package to support
 
 | loss   | censoring  | no regularization | elastic net regularization |
 |--------+------------+-------------------+----------------------------|
-| Cox    | right  | coxph             | glmnet                     |
-| AFT    | right  | survreg    | WEnetCC.aft                |
-| AFT    | interval | survreg    | *THIS PROJECT*             |
+| Cox    | right  | survival::coxph             | glmnet::glmnet                     |
+| AFT    | right  | survival::survreg    | AdapEnetClass::WEnetCC.aft                |
+| AFT    | interval | survival::survreg    | *THIS PROJECT*             |
 
 There are two possible coding strategies
 

@@ -89,7 +89,7 @@ Would be nice, but not necessary before the end of summer:
 ** Tests
 
 - Easy: write a knitr document in which you perform cross-validation
-  to compare predictions from WEnetCC.aft/icfit/survreg models. Divide
+  to compare predictions from WEnetCC.aft/survreg models. Divide
   the AdapEnetClass::MCLcleaned data into train/test, then fit models
   to the train set, and compute error of each model with respect to
   the test set. Which model is most accurate?

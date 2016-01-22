@@ -14,7 +14,7 @@ interval (16, Infinity).
 
 Say that we also measured some covariates (input variables) for Alice
 and Bob (age, sex, gene expression). We can fit an [[https://en.wikipedia.org/wiki/Accelerated_failure_time_model][Accelerated Failure Time (AFT) model]] which takes those input variables and outputs a
-predicted survival time ([[https://github.com/tdhock/aft-poster][Simple 1-page explanation]]). L1 regularized AFT models are of interest
+predicted survival time. L1 regularized AFT models are of interest
 when there are many input variables and we would like the model to
 automatically ignore those which are un-informative (do not help
 predicting survival time). Several papers describe L1 regularized AFT
@@ -24,7 +24,7 @@ models:
 
 Interval regression (or interval censoring) is a generalization in
 which any kind of interval is an acceptable output in the training
-data. Any real-valued or positive-valued probability distribution may be used to model the outputs (e.g. normal or logistic if output is real-valued, log-normal or log-logistic if output is positive-valued like a survival time). 
+data. Any real-valued or positive-valued probability distribution may be used to model the outputs (e.g. normal or logistic if output is real-valued, log-normal or log-logistic if output is positive-valued like a survival time). For more details read [[https://github.com/tdhock/aft-poster][this 1-page explanation of un-regularized AFT models]].
 | output | interval | likelihood |
 |--------+----------+------------|
 | exactly 10 | (10, 10) | density function |

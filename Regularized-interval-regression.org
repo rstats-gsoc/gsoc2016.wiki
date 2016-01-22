@@ -55,7 +55,7 @@ Implement the first R package to support
 |--------+------------+-------------------+----------------------------|
 | Cox    | right  | coxph             | glmnet                     |
 | AFT    | right  | survreg    | WEnetCC.aft                |
-| AFT    | right | survreg    | *THIS PROJECT*             |
+| AFT    | interval | survreg    | *THIS PROJECT*             |
 
 There are two possible coding strategies
 

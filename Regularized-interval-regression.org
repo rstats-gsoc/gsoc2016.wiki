@@ -101,10 +101,11 @@ the mentors. If we do not find a student who can complete the Hard
 test, then we should not approve this GSOC project.
 
 - Easy: write a knitr document in which you perform cross-validation
-  to compare predictions from WEnetCC.aft/survreg models. Divide
-  the AdapEnetClass::MCLcleaned data into train/test, then fit models
-  to the train set, and compute error of each model with respect to
-  the test set. Which model is most accurate?
+  to compare predictions from WEnetCC.aft with the
+  survreg(dist="lognormal") model. Divide the
+  AdapEnetClass::MCLcleaned data into train/test, then fit models to
+  the train set, and compute error of each model with respect to the
+  test set. Which model is more accurate?
 - Medium: show that you know how to include FORTRAN/C code in an R
   package.
 - Hard: write down the mathematical optimization problem for elastic

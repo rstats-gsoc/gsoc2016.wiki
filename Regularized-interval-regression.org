@@ -33,6 +33,10 @@ data. Any real-valued or positive-valued probability distribution may be used to
 | at most 3        | (-Infinity, 3) | cumulative distribution function | left      |
 | between -4 and 5 | (-4, 5)        | cumulative distribution function | interval  |
 
+Another application of interval regression is in learning penalty
+functions for detecting [[http://jmlr.org/proceedings/papers/v28/hocking13.html][change-points]] and [[http://jmlr.org/proceedings/papers/v37/hocking15.html][peaks]] in genomic data
+([[http://bl.ocks.org/tdhock/raw/10f27e4ace80bffa10a0/][data viz]]).
+
 ** Related R packages
 
 - [[http://www.inside-r.org/node/220831][AdapEnetClass::WEnetCC.aft]] ([[http://arxiv.org/abs/1312.2079][arXiv paper]]) fits a model with AFT loss

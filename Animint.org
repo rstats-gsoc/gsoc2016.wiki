@@ -40,8 +40,9 @@ Group]].
 
 ** Ideas for GSOC 2016 coding projects
 
-An ideal student project will implement several improvements to
-Animint. Some [[https://github.com/tdhock/animint/blob/master/NEWS][important items from the TODO list]]:
+An ideal student project will implement several new features to
+Animint, and also write some tests and documentation (vignette, web
+page, [[http://kferris10.github.io/AnimintBlog/][blog]]). Some [[https://github.com/tdhock/animint/blob/master/NEWS][important items from the TODO list]]:
 - Animint currently works using the classic ggplot2 internals in the [[https://github.com/tdhock/ggplot2][tdhock/ggplot2 fork]], but it would be nice to support [[http://rud.is/b/2015/09/08/roll-your-own-stats-and-geoms-in-ggplot2-part-1-splines/][the new ggplot2 internals]]. This would mean re-writing much of [[https://github.com/tdhock/animint/blob/master/R/animint.R][the animint.R compiler]] along with [[https://github.com/tdhock/animint/blob/master/R/geoms.R][geom_tallrect and geom_widerect]].
 - New aesthetics that only make sense on the web/SVG (not in ggplot2),
   for example [[https://github.com/tdhock/animint/issues/32][an aesthetic for stroke-opacity and fill-opacity]].
@@ -58,6 +59,14 @@ Animint. Some [[https://github.com/tdhock/animint/blob/master/NEWS][important it
 - Use crossfilter.js to compute stats based on the current subset, e.g. [[http://dc-js.github.io/dc.js/crime/index.html][total homicides]], maybe animint syntax [[https://github.com/tdhock/animint/blob/master/inst/examples/stats.R][like this]].
 - Use [[https://github.com/trestletech/plumber][plumber]] to generate a client-server viz when there are too many data subsets to pre-compute, e.g. the last example in [[https://github.com/tdhock/animint-examples/blob/master/examples/PSJ.R][animint-examples/examples/PSJ.R]].
 Any other ideas for improving Animint are welcome as well!
+
+** Expected impact
+
+Animint already provides useRs with some unique features for
+interactive data visualization. At the end of GSOC, the animint
+package will have even more features, more unit tests, more
+documentation, and perhaps be more portable (work with more recent
+versions of ggplot2).
 
 ** Frequently Asked Questions
 

@@ -26,12 +26,12 @@ Interval regression (or interval censoring) is a generalization in
 which any kind of interval is an acceptable output in the training
 data. Any real-valued or positive-valued probability distribution may be used to model the outputs (e.g. normal or logistic if output is real-valued, log-normal or log-logistic if output is positive-valued like a survival time). For more details read [[https://github.com/tdhock/aft-poster][this 1-page explanation of un-regularized AFT models]].
 
-| output | interval | likelihood | censoring  |
-|--------+----------+------------|-----------|
-| exactly 10 | (10, 10) | density function | none |
-| at least 16 | (16, Infinity) | cumulative distribution function | right |
-| at most 3 | (-Infinity, 3) | cumulative distribution function | left |
-| between -4 and 5 | (-4, 5) | cumulative distribution function | interval |
+| output           | interval       | likelihood                       | censoring |
+|------------------+----------------+----------------------------------+-----------|
+| exactly 10       | (10, 10)       | density function                 | none      |
+| at least 16      | (16, Infinity) | cumulative distribution function | right     |
+| at most 3        | (-Infinity, 3) | cumulative distribution function | left      |
+| between -4 and 5 | (-4, 5)        | cumulative distribution function | interval  |
 
 ** Related R packages
 
@@ -42,7 +42,11 @@ data. Any real-valued or positive-valued probability distribution may be used to
   supported.
 - [[https://cran.r-project.org/web/packages/interval/index.html][interval::icfit]] and [[https://stat.ethz.ch/R-manual/R-devel/library/survival/html/survreg.html][survival::survreg]] provide solvers for
   non-regularized interval regression models.
-- The PeakSegDP package contains [[https://github.com/tdhock/PeakSegDP/blob/master/R/fista.R][a solver which uses the FISTA algorithm]] to fit an L1 regularized model for general interval output data. However, there are two issues: (1) it is not as fast as the coordinate descent algorithm implmented in glmnet, and (2) it does not support L2-regularization.
+- The [[https://github.com/tdhock/PeakSegDP][PeakSegDP]] package contains [[https://github.com/tdhock/PeakSegDP/blob/master/R/fista.R][a solver which uses the FISTA
+  algorithm]] to fit an L1 regularized model for general interval output
+  data. However, there are two issues: (1) it is not as fast as the
+  coordinate descent algorithm implmented in glmnet, and (2) it does
+  not support L2-regularization.
 
 ** Coding project: iregnet package
 
@@ -51,11 +55,15 @@ Implement the first R package to support
 - elastic net (L1 + L2) regularization, and
 - a fast glmnet-like coordinate descent solver.
 
-| loss   | censoring  | no regularization | elastic net regularization |
-|--------+------------+-------------------+----------------------------|
-| Cox    | right  | survival::coxph             | glmnet::glmnet                     |
-| AFT    | right  | survival::survreg    | AdapEnetClass::WEnetCC.aft                |
-| AFT    | interval | survival::survreg    | *THIS PROJECT*             |
+| function/pkg   | censoring                   | regularization | loss                      | algorithm          |
+|----------------+-----------------------------+----------------+---------------------------+--------------------|
+| glmnet         | none, right                 | L1 + L2        | Cox                       | coordinate descent |
+| glmnet         | none                        | L1 + L2        | normal, logistic          | coordinate descent |
+| AdapEnetClass  | none, right                 | L1 + L2        | normal                    | LARS               |
+| coxph          | none, right, left, interval | none           | Cox                       | ?                  |
+| survreg        | none, right, left, interval | none           | normal, logistic, Weibull | ?                  |
+| PeakSegDP      | left, right, interval       | L1             | squared hinge, log        | FISTA              |
+| *THIS PROJECT* | none, right, left, interval | L1 + L2        | normal, logistic, Weibull | coordinate descent |
 
 There are two possible coding strategies
 
@@ -79,7 +87,7 @@ Would be nice, but not necessary before the end of summer:
 - Vignette which compares computation time and solution accuracy with glmnet, survreg, icfit, and/or AdapEnetClass::WEnetCC.aft.
 - Interface which accepts =survival::Surv= objects as outputs =y=, for compatibility with =survreg=.
 - Optimizations for sparse input matrices (Matrix package).
-
+  
 ** Mentors
 
 - Toby Dylan Hocking <tdhock5@gmail.com> proposed this project, would be a user of this package, and could mentor. 

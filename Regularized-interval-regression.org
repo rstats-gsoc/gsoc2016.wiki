@@ -109,9 +109,12 @@ test, then we should not approve this GSOC project.
   package.
 - Hard: write down the mathematical optimization problem for elastic
   net regularized interval regression using the loss function which
-  corresponds to a log-logistic AFT model. Derive the
-  sub-differential, coordinate descent updates, and a stopping
-  criterion.
+  corresponds to a log-logistic AFT model. Output data in the train
+  set can be any of the four censoring types described above (none,
+  left, right, interval). Write the [[https://en.wikipedia.org/wiki/Subderivative][subdifferential]] optimality
+  condition for this optimization problem. Using the arguments similar
+  to the glmnet/coxnet papers, derive the coordinate descent update
+  rule and a stopping criterion.
 
 ** Solutions of tests
 

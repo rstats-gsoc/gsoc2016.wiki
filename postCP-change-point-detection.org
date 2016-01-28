@@ -81,6 +81,14 @@ quasipoisson(link = "log")
 - postCP old implementation: core + three simple model (Gaussian, Poisson, negative binomial); no regression
 - core Rcpp code for Forward-Backward (unpublished, but available on request from G. Nuel <nuel@math.cnrs.fr>)
 
+** Expected impact
+
+useRs who work on change-point detection in large data sets will again
+be able to rely on the postCP package for computing error bands for
+change-point models in provably linear time. There are no other R
+packages that can compute error bands for change-point models in
+provably linear time.
+
 ** Mentors
 
 [[https://github.com/gnuel][Gregory Nuel]] <nuel@math.cnrs.fr> would be the primary mentor since he knows the theory and C++ code implemented in the postCP package.

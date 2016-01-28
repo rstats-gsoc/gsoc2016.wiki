@@ -45,6 +45,22 @@ package with both named capture and polynomial time complexity.
 - Write an R interface that compiles the pattern and then uses the [[https://github.com/google/re2/wiki/CplusplusAPI][RE2::PartialMatch]] C++ function.
 - Write a vignette with extensive benchmarks, covering also real-world text data samples and popular regexes like email, www search, etc.
 
+
+** Expected impact
+
+In general, the re2 package will provide a fast and *secure* way to
+extract data from text files using regex. More specifically, the
+polynomial time complexity of the re2 package will be useful for
+writing secure web applications that accept user-provided regular
+expressions. For example, say that you write a shiny app that accepts
+a user-provided regex. If R passes this regex to existing regex
+libraries such as PCRE or ICU, then this shiny app is vulnerable to a
+denial-of-service attack. If the user's regex is malicious, then it
+could cause the R on the shiny server to stay busy computing a match
+for a long time (worst case exponential time complexity). In contrast,
+the re2 library has a worst case polynomial time complexity so would
+not suffer from such attacks.
+
 ** Mentors
 
 Please get in touch with [[https://github.com/tdhock][Toby Dylan Hocking]] <tdhock5@gmail.com> and

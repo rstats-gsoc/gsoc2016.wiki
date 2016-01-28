@@ -92,6 +92,16 @@ Would be nice, but not necessary before the end of summer:
 - Interface which accepts =survival::Surv= objects as outputs =y=, for compatibility with =survreg=.
 - Optimizations for sparse input matrices (Matrix package).
   
+** Expected impact
+
+The iregnet package will be useful for making accurate predictions in
+data sets with possibly censored observations. As explained in the
+Related Work and Coding project sections, there is currently no other
+R package with support for (1) four types of censoring, (2) elastic
+net regularization, and (3) a fast coordinate descent algorithm like
+glmnet. This package will thus provide a fast algorithm for fitting a
+class of models that is not yet possible in R.
+
 ** Mentors
 
 - Toby Dylan Hocking <tdhock5@gmail.com> proposed this project, would be a user of this package, and could mentor. 

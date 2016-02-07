@@ -104,4 +104,4 @@ be selected.
 
 ** Solutions of tests
 
-- https://github.com/anujkhare/r-gsoc16
+- [[https://github.com/anujkhare/r-gsoc16][https://github.com/anujkhare/r-gsoc16]]

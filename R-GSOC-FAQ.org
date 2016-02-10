@@ -1,3 +1,30 @@
+** When reviewing student applications, what is the difference between private and public comments?
+
+Please use public comments for things that you want the student to
+respond to.
+
+Use private comments for everything else.
+
+Google holds final say in granting projects, and program rules require
+that only Google can tell students if/when they've been accepted/rejected.
+
+As such, please use private comments, not visible to the student, to
+discuss acceptance/rejection of projects, or your desires for one
+proposal over another.
+
+Google also requires that student proposals be independent, so please
+don't reference other student proposals in public comments.  Comparing
+two proposals is, of course, perfectly appropriate in private comments.
+
+The student proposal period ends this Friday.  Ideally, questions that
+should be answered by the students will be asked in public comments
+before the application period closes.
+
+We will be able to choose to request additional information from
+students for up to two weeks, until slots are awarded, but we want to
+encourage both students and mentors to have their proposals complete, if
+possible, by the application deadline. 
+
 ** What does the mentor "soft deadline" for project proposals mean?
 
 This deadline is simply a suggestion for mentors to post their project ideas well before the Google deadline, so students can begin work on tests and submit them to mentors, and then after that still have enough time to write an application and submit it to Google. During time between the mentor "soft deadline" for project proposals and the beginning of student applications, mentors can still add projects, but the earlier the project is posted, the more likely you are to find a capable student.

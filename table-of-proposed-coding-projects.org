@@ -7,7 +7,7 @@ Mentors, please edit this wiki page, and add your ideas to the table below.
 |            | [[Animint]]                         |         | need student      | TD Hocking, C Sievert    | Javascript       |
 |            | [[Caffe deep neural networks]]      |         | need mentors      |                          | C++              |
 |            | [[postCP change-point detection]]   |         | need student      | G Nuel, G Rigaill        | C++              |
-|            | [[file:Regularized-interval-regression.org][Regularized interval regression]] |         | need mentor       | TD Hocking               | FORTRAN          |
+|            | [[file:Regularized-interval-regression.org][Regularized interval regression]] |         | need mentor       | TD Hocking               | FORTRAN/C          |
 
 Students, if you have an idea for an R package coding project that is
 not listed above, please [[https://groups.google.com/forum/#!forum/gsoc-r][try to find mentors by posting a description

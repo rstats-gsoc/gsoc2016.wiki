@@ -1,4 +1,4 @@
-Welcome to the gsoc2016 wiki, which will be the central hub of information about the R Project participation in the Google Summer of Code (GSoC) for 2016. Administrators are Toby Dylan Hocking, Brian Peterson, and Virgilio Gomez Rubio as a backup. Everyone who wants to participate in Google Summer of Code with R should join the low-traffic google group [[https://groups.google.com/forum/#!forum/gsoc-r][gsoc-r@googlegroups.com]] (when you sign up, make sure to mention for which project you want to be a mentor or student). Please read the [[R-GSOC-FAQ]] and the [[http://www.google-melange.com/gsoc/document/show/gsoc_program/google/gsoc2016/help_page][Google FAQ]] before posting questions to the google group!
+Welcome to the gsoc2016 wiki, which will be the central hub of information about the R Project participation in the Google Summer of Code (GSoC) for 2016. Administrators are Toby Dylan Hocking, Brian Peterson, and Virgilio Gomez Rubio as a backup. Everyone who wants to participate in Google Summer of Code with R should join the low-traffic google group [[https://groups.google.com/forum/#!forum/gsoc-r][gsoc-r@googlegroups.com]] (when you sign up, make sure to mention for which project you want to be a mentor or student). Please read the [[R-GSOC-FAQ]] and the [[https://developers.google.com/open-source/gsoc/faq][Google FAQ]] before posting questions to the google group!
 
 ** Overview of GSOC
 
@@ -6,7 +6,7 @@ In short, each student will get paid $5500 to work on an R package for 3 months 
 
 - Mentors can [[table of proposed coding projects][add projects]] to give ideas to students.
 - Students should look at the list of projects and see if any project interests them. If so, email the project mentors to express your interest, and describe any prior experience. 
-- Students will submit project applications directly to [[http://www.google-melange.com/gsoc/homepage/google/gsoc2016][Google Melange]].
+- Students will submit project applications directly to [[https://summerofcode.withgoogle.com/][Google Summer of Code]].
 - Google will award a certain number of student slots to the R project.
 - The GSOC-R administrators and mentors will rank projects in order of importance to the R project, and the top projects will be funded.
 - Students get paid $5500.

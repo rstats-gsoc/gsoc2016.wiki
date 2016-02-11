@@ -113,7 +113,7 @@ Programming languages and development tools
 
 ** Technology tags
 
-r, c, c++, fortran
+r-project, c, c++, fortran, javascript
 
 ** topic tags
 

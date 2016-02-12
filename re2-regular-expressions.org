@@ -79,3 +79,4 @@ be selected.
 
 Students, please post a link to your test results here.
 - [[https://github.com/YongHaoWu/R-GSoC2016]]
+- [[https://github.com/qinwf/re2r]]

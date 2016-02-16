@@ -3,8 +3,9 @@ Mentors, please edit this wiki page, and add your ideas to the table below.
 Students, please look for a project that interests you in the table below. Before emailing project mentors, please do at least one project Test and post a link to your solution on the proposal's wiki page.
 
 | Students   | Proposal                        | Results | Status            | Mentors                  | Non-R languages? |
-|------------+---------------------------------+---------+-------------------+--------------------------+------------------|
-|            | [[MENTORS: Copy this template!]]    |         |                   |                          |                  |
+|------------+---------------------------------+---------+-------------------+--------------------------+-----------------|
+|            | [[MENTORS: Copy this template!]]    |         |                   |                          |            |       
+|            | [[Markov Switching GARCH models (MSGARCH)]]    |         |   potential students              | D Ardia, K Boudt                       | C++                 |
 | [[https://github.com/YongHaoWu][YongHao Hu]], [[https://github.com/qinwf][Qin Wenfeng]] | [[re2 regular expressions]]         |         | potential students | M Gagolewski, TD Hocking | C++              |
 |            | [[Animint]]                         |         | need student      | TD Hocking, C Sievert    | Javascript       |
 |            | [[Caffe deep neural networks]]      |         | need mentors      |                          | C++              |

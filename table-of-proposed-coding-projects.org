@@ -5,7 +5,7 @@ Students, please look for a project that interests you in the table below. Befor
 | Students   | Proposal                        | Results | Status            | Mentors                  | Non-R languages? |
 |------------+---------------------------------+---------+-------------------+--------------------------+-----------------|
 |            | [[MENTORS: Copy this template!]]    |         |                   |                          |            |       
-|            | [[Markov Switching GARCH models (MSGARCH)]]    |         |   potential students              | D Ardia, K Boudt                       | C++                 |
+| Keven Bluteau           | [[Markov Switching GARCH models (MSGARCH)]]    |         |    very good student selected              | D Ardia, K Boudt                       | C++                 |
 | [[https://github.com/YongHaoWu][YongHao Hu]], [[https://github.com/qinwf][Qin Wenfeng]] | [[re2 regular expressions]]         |         | potential students | M Gagolewski, TD Hocking | C++              |
 |            | [[Animint]]                         |         | need student      | TD Hocking, C Sievert    | Javascript       |
 |            | [[Caffe deep neural networks]]      |         | need mentors      |                          | C++              |

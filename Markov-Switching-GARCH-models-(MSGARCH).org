@@ -35,7 +35,7 @@ Applicants have to be able to show that they have:
 - Familiarities with Maximum Likelihood estimation. 
 Students should show their motivation by following the points below:
 - Easy: Simulate a MSGARCH model in R following Haas et al. (2014). Choose the specification you want.
-- Medium: Simulate and estimate a MSGARCH model in R following Haas et al. (2014). Choose the specification you want. Write a one page text in knitr/TeX introducing MSGARCH models and illustrating your code.
+- Medium: Simulate and estimate a MSGARCH model in R following Haas et al. (2014). Choose the specification you want. Write a one page text in knitr/TeX introducing MSGARCH models illustrating your code.
 - Hard: Create and R package which can simulate and estimate a MSGARCH model in R/Rcpp following Haas et al. (2014). Choose the specification you want. Write an introduction on MSGARCH models and describe your package.
 
 ** Solutions of tests

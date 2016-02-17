@@ -9,7 +9,7 @@ Students, please look for a project that interests you in the table below. Befor
 | [[https://github.com/qinwf][Qin Wenfeng]] | [[re2 regular expressions]]         |         | potential student | M Gagolewski, TD Hocking | C++              |
 |            | [[Animint]]                         |         | need student      | TD Hocking, C Sievert    | Javascript       |
 |            | [[Caffe deep neural networks]]      |         | need mentors      |                          | C++              |
-|            | [[postCP change-point detection]]   |         | Malith Jayaweera      | G Nuel, G Rigaill        | C++              |
+|    Malith Jayaweera        | [[postCP change-point detection]]   |         |       | G Nuel, G Rigaill        | C++              |
 |            | [[file:Regularized-interval-regression.org][Regularized interval regression]] |         | need mentor       | TD Hocking               | FORTRAN/C          |
 |            | [[Deep learning with mxnet]]      |         | need student      |   Qiang Kou         | C++              |
 Students, if you have an idea for an R package coding project that is

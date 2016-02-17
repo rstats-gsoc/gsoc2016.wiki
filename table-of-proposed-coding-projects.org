@@ -12,7 +12,7 @@ Students, please look for a project that interests you in the table below. Befor
 |    Malith Jayaweera        | [[postCP change-point detection]]   |         |       | G Nuel, G Rigaill        | C++              |
 |            | [[file:Regularized-interval-regression.org][Regularized interval regression]] |         | need mentor       | TD Hocking               | FORTRAN/C          |
 |            | [[Deep learning with mxnet]]      |         | need student      |   Qiang Kou         | C++              |
-|            | [[tensorFlow Object system for R]]    |         |                   |  Krishna Sankar                        |     python,C++       |       
+|            | [[tensorFlow Object system for R]]    |         |   Need Student, One more mentor|  Krishna Sankar                        |     python,C++       |       
 
 Students, if you have an idea for an R package coding project that is
 not listed above, please [[https://groups.google.com/forum/#!forum/gsoc-r][try to find mentors by posting a description

@@ -29,7 +29,7 @@ We believe this will be a popular choice for many R users.
 
 ### Mentors
 
-[Qiang Kou](https://github.com/thirdwing) ([@](mailto:qkou {at} umail {dot} iu {dot} edu)) and other DMLC members
+[Qiang Kou](https://github.com/thirdwing) ([@](mailto:qkou {at} umail {dot} iu {dot} edu)) and [Yuan (Terry) Tang](https://github.com/terrytangyuan) ([@](mailto:terrytangyuan {at} gmail {dot} com))
 
 ### Tests
 

@@ -1,28 +1,27 @@
-# Background
+## Background
 
-Explain the motivation for your coding project. What problem would it
-solve?
+Enhance the R package to interface with DeepLearning Frameworks, specifically Google's TensorFlow. DeepLearning is a broad subject and this work would focus on a subset of features that add value to the R community  for example a scalable implementation of CovNets & LSTM.
 
-** Related work
+## Related work
 
-What other R packages with similar functionality already exist? Why
-aren't they good enough?
+Currently there are no other packages. We are working on a package deepLearnR which will implement initial features
 
-** Details of your coding project
+## Details of your coding project
 
-What exactly do you want your student to code in the 3-month deadline?
-What functions? What do they do? Docs? Tests? Vignettes?
+R interfaces, datasets, vignettes and demos
 
-** Expected impact
+## Expected impact
 
-Mentors, please explain how this project will produce a useful package
-for the R community.
+Interfaces to scalable deep learning frameworks is an essential capability to the R community. The bigger idea for the DeepLarnR package is to create a complete "wrapper" for TensorFlow probably starting with rPython eventually with rcpp as the c++ layer gets more richer interfaces
 
-** Mentors
+## Mentors
 
+Krishna Sankar
 Each project needs 2 mentors. Ideally one should be an expert R programmer with previous package development experience, and the other can be a domain expert in some other field or application area (optimization, bioinformatics, machine learning, data viz, etc).
 
-** Tests
+## Tests
+
+Note : I will add tests
 
 Several tests that potential students can do to demonstrate their capabilities for this particular project. Please modify the suggestions below to make them specific for your project.
 - Easy: something that any useR should be able to do, e.g. download some existing package listed in the Related Work, and run it on some example data.

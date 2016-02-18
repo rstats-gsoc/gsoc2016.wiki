@@ -22,13 +22,13 @@ _Each project needs 2 mentors. Ideally one should be an expert R programmer with
 
 ## Tests
 
-_Note : I will add tests_
+Note : I will add tests
 
-Several tests that potential students can do to demonstrate their capabilities for this particular project. Please modify the suggestions below to make them specific for your project.
+_Several tests that potential students can do to demonstrate their capabilities for this particular project. Please modify the suggestions below to make them specific for your project.
 - Easy: something that any useR should be able to do, e.g. download some existing package listed in the Related Work, and run it on some example data.
 - Medium: something a bit more complicated. You can encourage students to write a script or some functions that show their R coding abilities.
-- Hard: Can the student write a package with Rd files, tests, and vigettes? If your package interfaces with non-R code, can the student write in that other language?
+- Hard: Can the student write a package with Rd files, tests, and vigettes? If your package interfaces with non-R code, can the student write in that other language?_
 
-** Solutions of tests
+## Solutions of tests
 
-Students, please post a link to your test results here.
+_Students, please post a link to your test results here._

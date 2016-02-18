@@ -17,11 +17,12 @@ Interfaces to scalable deep learning frameworks is an essential capability to th
 ## Mentors
 
 Krishna Sankar
-Each project needs 2 mentors. Ideally one should be an expert R programmer with previous package development experience, and the other can be a domain expert in some other field or application area (optimization, bioinformatics, machine learning, data viz, etc).
+
+_Each project needs 2 mentors. Ideally one should be an expert R programmer with previous package development experience, and the other can be a domain expert in some other field or application area (optimization, bioinformatics, machine learning, data viz, etc)._
 
 ## Tests
 
-Note : I will add tests
+_Note : I will add tests_
 
 Several tests that potential students can do to demonstrate their capabilities for this particular project. Please modify the suggestions below to make them specific for your project.
 - Easy: something that any useR should be able to do, e.g. download some existing package listed in the Related Work, and run it on some example data.

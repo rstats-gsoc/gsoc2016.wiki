@@ -4,7 +4,7 @@ Enhance the R package to interface with DeepLearning Frameworks, specifically Go
 
 ## Related work
 
-Currently there are no other packages. We are working on a package deepLearnR which will implement initial features. The work on the GSOC proposal would be to enhance the package.
+Currently there are no other packages. We are working on a package deepLearnR which will implement initial features. The work on this GSOC proposal would be to enhance that package.
 
 ## Details of your coding project
 

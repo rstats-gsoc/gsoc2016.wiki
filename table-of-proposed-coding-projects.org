@@ -11,7 +11,7 @@ Students, please look for a project that interests you in the table below. Befor
 |                  | [[Caffe deep neural networks]]              |         | need mentors         |                          | C++              |
 | Malith Jayaweera | [[postCP change-point detection]]           |         | potential student    | G Nuel, G Rigaill        | C++              |
 |                  | [[file:Regularized-interval-regression.org][Regularized interval regression]]         |         | need mentor, student | TD Hocking               | FORTRAN/C        |
-|                  | [[Deep learning with mxnet]]                |         | need student         | Qiang Kou                | C++              |
+|                  | [[Deep learning with mxnet]]         |         | need student         | Qiang Kou,Yuan (Terry) Tang| C++              |
 |                  | [[tensorFlow Object system for R]]          |         | need mentor, student | Krishna Sankar           | python,C++       |
 |                  | [[Integration of Text Mining and Topic Modeling Tools]] |      | need student  |  M Eder  | a bit of Java |
 |                  | TBD                                     |         |                      | [[https://github.com/HenrikBengtsson][Henrik Bengtsson]]         |                  |

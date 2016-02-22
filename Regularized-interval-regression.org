@@ -124,7 +124,7 @@ test, then we should not approve this GSOC project.
   - Test error: the mean squared prediction error can not be computed since some observations are censored.
     Instead, compute a zero-one loss:
     - For censored observations, e.g. patient lived at least 10 years, count 1 test error if the prediction is less than 10 years.
-    - For un-censored observations, e.g. patient lived exactly 4 years, count 1 test error if the prediction is off by a factor of two (less than 2 years or more than 8 years).
+    - For un-censored observations, e.g. patient lived exactly 6 years, count 1 test error if the prediction is off by a factor of two (less than 3 years or more than 12 years).
 - Medium: show that you know how to include FORTRAN/C code in an R
   package.
 - Hard: write down the mathematical optimization problem for elastic

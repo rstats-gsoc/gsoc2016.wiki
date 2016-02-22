@@ -119,8 +119,8 @@ test, then we should not approve this GSOC project.
   Fit each model to each train set,
   and compute prediction error of each model with respect to the
   test set. Which model is most accurate? 
-  - Models: `survival::survreg`, `AdapEnetClass::cv.AWEnet`, `AdapEnetClass::cv.AWEnetCC`.
-  - Data sets: `survival::lung`, `survival::ovarian`, `utils::data(MCLcleaned, package="AdapEnetClass")`.
+  - Models: survival::survreg, AdapEnetClass::cv.AWEnet, AdapEnetClass::cv.AWEnetCC.
+  - Data sets: survival::lung, survival::ovarian, utils::data(MCLcleaned, package="AdapEnetClass").
   - Test error: the mean squared prediction error can not be computed since some observations are censored.
     Instead, compute a zero-one loss:
     - For censored observations, e.g. patient lived at least 10 years, count 1 test error if the prediction is less than 10 years.

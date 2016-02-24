@@ -12,6 +12,10 @@ In short, each student will get paid $5500 to work on an R package for 3 months 
 - Students get paid $5500.
 - Mentors get code written for their project, but no money.
  
+** Proposed Projects 
+
+See: [[table of proposed coding projects]]
+
 ** Status and Timeline
 
 Selected events from [[https://developers.google.com/open-source/gsoc/timeline][the official timeline]]:

@@ -15,6 +15,9 @@ Students, please look for a project that interests you in the table below. Befor
 |                  | [[tensorFlow Object system for R]]          |         | need mentor, student | Krishna Sankar           | python,C++       |
 |                  | [[Integration of Text Mining and Topic Modeling Tools]] |      | need student  |  M Eder  | a bit of Java |
 |                  | TBD                                     |         |                      | [[https://github.com/HenrikBengtsson][Henrik Bengtsson]]         |                  |
+|                  | [[plot.xts for Performance and Risk]] |         | need student | [[https://github.com/braverock][Brian Peterson]], [[https://github.com/rossb34][Ross Bennett]]         |                  |
+|                  | [[Standard Errors for Performance and Risk]] |         | need student | Doug Martin, Peter Carl, [[https://github.com/braverock][Brian Peterson]]          |  possibly C++ (RCpp) |
+
 
 Students, if you have an idea for an R package coding project that is
 not listed above, please [[https://groups.google.com/forum/#!forum/gsoc-r][try to find mentors by posting a description

@@ -1,13 +1,10 @@
-** R GSoC Student Application Template 
+** Project info
 
 Project title: 
 
 Project short title (30 characters): 
 
 URL of project idea page: 
-
-
-
 
 ** Bio of Student 
 

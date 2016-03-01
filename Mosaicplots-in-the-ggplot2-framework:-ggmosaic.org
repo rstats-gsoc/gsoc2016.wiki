@@ -32,8 +32,6 @@ The outcomes of the project are:
 
 I don't want to dissuade anybody from using their package of choice when drawing mosaic plots. Much rather do we want to reach the wider community of ggplot2 users to draw mosaic plots.
 
-Mentors, please explain how this project will produce a useful package
-for the R community.
 
 ## Mentors
 

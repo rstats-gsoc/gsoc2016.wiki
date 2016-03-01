@@ -18,9 +18,14 @@ Mosaic plots have been implemented in a variety of packages: ```mosaicplot()``` 
 
 ## Details of your coding project
 
+With version 2.0.0 of the ```ggplot2``` package the handling of geoms was completely revised, which makes the handling of user defined geoms much more straightforward and compliant with the remainder of the ```ggplot2``` framework. This extension is based on ```ggproto```, which operates at the interface between ```ggplot2``` and the more general ```proto``` package. 
+We envision that the student will be using this approach and together with the main functionality of the ```productplots``` package (such as the calculation routines, formatting, divider handling, ...) create an interface that allows an integration 
+of mosaicplots as a geom. 
+Because mosaicplots benefit greatly from additional user driven interactivity, a second part of this project is the creation of a shiny app that allows users to specify and change aspects of a mosaicplot interactively.
+
 The outcomes of the project are:
 - R package for generalized version of mosaic plots implemented as a ```geom``` for the ```ggplot2``` package based on ```ggproto```. The package has to be fully functional and must be documented. 
-- A set of examples documenting the use and the flexibility of the mosaic ```geom```.
+- A set of examples documenting the use and flexibility of ```geom_mosaic```.
 - A shiny app highlighting the mosaicplot functionality interactively, to allow users to specify parameters and see the impact immediately to allow them to familiarize to the more abstract concepts of mosaicplots. 
 
 ## Expected impact

@@ -5,8 +5,11 @@ solve?
 
 ** Related work
 
-Mosaic plots have been implemented in a variety of packages: ```mosaicplot()``` is one of the base graphics in the ```stats``` package, ```mosaic()``` is part of the ```vcd``` package. Also part of the ```vcd``` package is ```strucplot()```, providing an extension to ```mosaic()```. ```qmosaic()``` is an interactive implementation of mosaic plots as part of the ```cranvas``` package, and the ```productplots``` package is an implementation based on the ```ggplot2``` framework. Why do we need more?   What other R packages with similar functionality already exist? Why
-aren't they good enough?
+Mosaic plots have been implemented in a variety of packages: ```mosaicplot()``` is one of the base graphics in the ```stats``` package, ```mosaic()``` is part of the ```vcd``` package. Also part of the ```vcd``` package is ```strucplot()```, providing an extension to ```mosaic()```. ```qmosaic()``` is an interactive implementation of mosaic plots as part of the ```cranvas``` package, and the ```productplots``` package is an implementation based on the ```ggplot2``` framework. Why do we need another implementation? I don't want to downtalk any of the existing solutions, but there are some unresolved issues in all of them, e.g.  
+- default spacing and labels are not quite right in the ```mosaicplot()``` implementation. From a data visualization point of view, it makes sense to make the best use of the space available, and the (default) spacing choices are not doing that.
+- In the ```vcd``` implementation, there are some unintuitive ways, the formula gets resolved, e.g. ```mosaic(Improved ~ Treatment | Sex, data = Arthritis, zero_size = 0, highlighting_direction = "right")``` gives the same result as ```mosaic(Improved ~ Treatment + Sex, data = Arthritis, zero_size = 0, highlighting_direction = "right")```. Statistically, not the same things are shown, and the chart should reflect that.
+- the ```qmosaic``` implementation in ```cranvas``` allows very powerful interactions with the chart, but the dependency on Qt makes ```cranvas``` very hard to install (besides a specific version of Qt with tricky paths, it also needs both the ```qtbase``` and the ```qtpaint``` package to work)
+- the implementation of the ```productplots``` package comes the closest to the envisioned result of this project. However, ```prodplot``` is functionality on top of the ```ggplot2``` package and not integrated with it as a ```geom```, which makes it impossible to use additional ```ggplot2``` tools such as facetting and layering except in very special cases.
 
 ** Details of your coding project
 

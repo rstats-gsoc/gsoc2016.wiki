@@ -1,9 +1,12 @@
 ** Background
 
-Mosaic plots and, in particular, proper spine plots are missing from ggplot2. While the productplots package is an implementation using ggplot2 graphics, it does not support the full functionality of ggplot2, such as e.g. facetting (for a variable not included in the prodplot) or additional layers (to show e.g. the `density' of points within each category).
-Within ggplot2 using the position='fill' option in barcharts comes closest to showing a conditional feature allocation. This is no longer supported in histogram (although I found spinograms to be quite useful at times).
-With the new ggplot2 version 2.0.0 (or, shortly 2.1.0) the way that geoms are support has been completely overhauled, and makes extensions much easier to write. 
-We are proposing to add a mosaic geom to ggplot2 that allows to make use of the full functionality of ggplot2. 
+Categorical variables are omni-present in today's data, and while there has been a lot of development for visualizations of categorical variables in recent years, graphical methods for categorical data and mixtures of qualitative and quantitative data are not well developed in comparison with what is available for numeric variables. 
+One possibility of visualising multidimensional data are Mosaic plots proposed by Hartigan and Kleiner (1981). Enhanced with interactive features such as querying, re-ordering of variables and variable categories, and grouping of quantitative variables these plots become a very powerful and easy to use tool for analysing and 
+understanding multivariate categorical data.
+Mosaic plots and, in particular, the one-dimensional spine plots are missing from ```ggplot2```. While the ```productplots``` package is an implementation using ```ggplot2``` graphics, it does not support the full functionality of ```ggplot2```, such as e.g. facetting (for a variable not included in the prodplot) or additional layers (to show e.g. the `density' of points within each category).
+Within ```ggplot2``` using the position='fill' option in barcharts comes closest to showing a conditional feature allocation. This is no longer supported in ```qplot``` histogram.
+With the new ```ggplot2``` version 2.0.0 (or, shortly 2.1.0) the way that geoms are support has been completely overhauled, and makes extensions much easier to write. 
+We are proposing to add a mosaic geom to ```ggplot2``` that allows to make use of the full functionality of ggplot2. 
 
 ** Related work
 

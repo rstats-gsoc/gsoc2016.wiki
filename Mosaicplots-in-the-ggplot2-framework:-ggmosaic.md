@@ -28,14 +28,14 @@ for the R community.
 
 ** Mentors
 
-Once you have a solution to the medium or/and the hard problem, please get in touch with [[https://github.com/heike][Heike Hofmann]] <hofmann@iastate.edu> and/or [[https://github.com/dicook][Dianne Cook]].
+Once you have a solution to the medium or/and the hard problem, please get in touch with [[https://github.com/heike ][Heike Hofmann]] <hofmann@iastate.edu> and/or [[https://github.com/dicook ][Dianne Cook]].
 
 ** Tests
 
 Several tests that potential students can do to demonstrate their capabilities for this particular project. Please modify the suggestions below to make them specific for your project.
-- Easy: Install the [[https://github.com/hadley/productplots][productplots package]] from github (you might have to install the devtools package first). Run one of the examples, put the chart in a knitr/Rmarkdown document and write a paragraph to explain the chart.
+- Easy: Install the [[https://github.com/hadley/productplots ][productplots package]] from github (you might have to install the devtools package first). Run one of the examples, put the chart in a knitr/Rmarkdown document and write a paragraph to explain the chart.
 - Medium: write a shiny app that shows a mosaicplot (using ```prodplot```) of a few variables and allows to interactively change at least one aspect of the mosaic.
-- Hard: based on Hadley Wickham's introduction to [[http://docs.ggplot2.org/dev/vignettes/extending-ggplot2.html][extending ```ggplot2```]] write a function that implements a geom of your choice. Document the function using Roxygen, and include it into an R package.
+- Hard: based on Hadley Wickham's introduction to [[http://docs.ggplot2.org/dev/vignettes/extending-ggplot2.html ][extending ```ggplot2```]] write a function that implements a geom of your choice. Document the function using Roxygen, and include it into an R package.
 
 ** Solutions of tests
 

@@ -18,9 +18,10 @@ Mosaic plots have been implemented in a variety of packages: ```mosaicplot()``` 
 
 ** Details of your coding project
 
-- R package for generalized version of mosaic plots implemented as a ```geom``` for the ```ggplot2``` package, 
-What exactly do you want your student to code in the 3-month deadline?
-What functions? What do they do? Docs? Tests? Vignettes?
+The outcomes of the project are:
+- R package for generalized version of mosaic plots implemented as a ```geom``` for the ```ggplot2``` package based on ```ggproto```. The package has to be fully functional and must be documented. 
+- A set of examples documenting the use and the flexibility of the mosaic ```geom```.
+- A shiny app highlighting the mosaicplot functionality interactively, to allow users to specify parameters and see the impact immediately to allow them to familiarize to the more abstract concepts of mosaicplots. 
 
 ** Expected impact
 

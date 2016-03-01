@@ -1,7 +1,9 @@
 ** Background
 
-Explain the motivation for your coding project. What problem would it
-solve?
+Mosaic plots and, in particular, proper spine plots are missing from ggplot2. While the productplots package is an implementation using ggplot2 graphics, it does not support the full functionality of ggplot2, such as e.g. facetting (for a variable not included in the prodplot) or additional layers (to show e.g. the `density' of points within each category).
+Within ggplot2 using the position='fill' option in barcharts comes closest to showing a conditional feature allocation. This is no longer supported in histogram (although I found spinograms to be quite useful at times).
+With the new ggplot2 version 2.0.0 (or, shortly 2.1.0) the way that geoms are support has been completely overhauled, and makes extensions much easier to write. 
+We are proposing to add a mosaic geom to ggplot2 that allows to make use of the full functionality of ggplot2. 
 
 ** Related work
 
@@ -13,10 +15,13 @@ Mosaic plots have been implemented in a variety of packages: ```mosaicplot()``` 
 
 ** Details of your coding project
 
+- R package for generalized version of mosaic plots implemented as a ```geom``` for the ```ggplot2``` package, 
 What exactly do you want your student to code in the 3-month deadline?
 What functions? What do they do? Docs? Tests? Vignettes?
 
 ** Expected impact
+
+I don't want to dissuade anybody from using their package of choice when drawing mosaic plots. Much rather do we want to reach the wider community of ggplot2 users to draw mosaic plots.
 
 Mentors, please explain how this project will produce a useful package
 for the R community.
@@ -29,8 +34,8 @@ Once you have a solution to the medium or/and the hard problem, please get in to
 
 Several tests that potential students can do to demonstrate their capabilities for this particular project. Please modify the suggestions below to make them specific for your project.
 - Easy: Install the [[https://github.com/hadley/productplots][productplots package]] from github (you might have to install the devtools package first). Run one of the examples, put the chart in a knitr/Rmarkdown document and write a paragraph to explain the chart.
-- Medium: something a bit more complicated. You can encourage students to write a script or some functions that show their R coding abilities.
-- Hard: Can the student write a package with Rd files, tests, and vigettes? If your package interfaces with non-R code, can the student write in that other language?
+- Medium: write a shiny app that shows a mosaicplot (using ```prodplot```) of a few variables and allows to interactively change at least one aspect of the mosaic.
+- Hard: based on Hadley Wickham's introduction to extending ```ggplot2``` write a function that implements a geom of your choice. Document the function using Roxygen, and include it into an R package.
 
 ** Solutions of tests
 

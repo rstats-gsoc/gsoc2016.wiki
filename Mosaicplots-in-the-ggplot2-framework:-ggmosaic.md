@@ -5,7 +5,7 @@ solve?
 
 ** Related work
 
-What other R packages with similar functionality already exist? Why
+Mosaic plots have been implemented in a variety of packages: ```mosaicplot()``` is one of the base graphics in the ```stats``` package, ```mosaic()``` is part of the ```vcd``` package. Also part of the ```vcd``` package is ```strucplot()```, providing an extension to ```mosaic()```. ```qmosaic()``` is an interactive implementation of mosaic plots as part of the ```cranvas``` package, and the ```productplots``` package is an implementation based on the ```ggplot2``` framework. Why do we need more?   What other R packages with similar functionality already exist? Why
 aren't they good enough?
 
 ** Details of your coding project

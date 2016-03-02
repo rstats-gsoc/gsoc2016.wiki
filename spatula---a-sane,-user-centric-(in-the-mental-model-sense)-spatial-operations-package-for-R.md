@@ -1,4 +1,4 @@
-** Background
+## Background
 
 R is great as a general purpose GIS and excels at GIS-centric statistical operations.
 
@@ -14,12 +14,12 @@ An extended goal would be to provide direct support for developing visualization
 
 Ideally, `spatula` would be Rcpp-backed with heavy reliance on `rgeos`, `rgdal` & `proj.4` (all currently supported libraries under [OSGeo](https://github.com/OSGeo/)). C/C++ code in existing packages could be leveraged to speed up development but the idea is not to copy/paste years of layered on code & functionality but to use it as a quickstart base to creat a whole new intuitive sptial paradigm for R users.
 
-** Related work
+## Related work
 
 - CRAN has an [entire task view](https://cran.rstudio.com/web/views/Spatial.html) on the analysis of spatial data in R.
 - rOpenSci has [a series of geospatial packages](https://ropensci.org/packages/#geospatial)
 
-** Details of your coding project
+##Details of your coding project
 
 The goals for this 3-month project are to develop and implement:
 
@@ -31,7 +31,7 @@ The goals for this 3-month project are to develop and implement:
 
 This work would be focused more on foundational design and coding with no expectation of robust documentation or vignettes (basic core pkg docs would be nice).
 
-** Expected impact
+## Expected impact
 
 Both experienced and long-time R users are regularly frustrated with the compelxity of workign with `Spatial` objects. Look at any code sample in repos or just on the internet (or vignettes, even) and you'll see that solutions are fragmented, some don't work anymore and some are just overly complex.
 
@@ -41,12 +41,12 @@ It will also be much faster than many existing `Spatial` operations since this s
 
 Bonus points if we can find a way to speed up spatial object rendering in ggplot2.
 
-** Mentors
+## Mentors
 
 - Bob Rudis (@hrbrmstr) 
 - Seeking domain expert
 
-** Tests
+## Tests
 
 - Can you scaffold an R pacakge?
 - Can you work with third party libraries? (if so, can you do it cross-platform?)
@@ -54,6 +54,6 @@ Bonus points if we can find a way to speed up spatial object rendering in ggplot
 - Can you work with Rcpp in a pacakge context?
 - Do you current user of geospatial software?
 
-** Solutions of tests
+## Solutions of tests
 
 Students, please post a link to your test results here.

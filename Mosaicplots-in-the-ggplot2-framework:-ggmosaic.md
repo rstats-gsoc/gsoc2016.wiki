@@ -47,3 +47,13 @@ Several tests that potential students can do to demonstrate their capabilities f
 ## Solutions of tests
 
 Students, please post a link to your test results here.
+
+## References
+
++ Friendly M., Mosaic displays for multi-way contingency tables, Journal of the American Statistical Association, vol. 89, no. 425, pp. 190-200, 1994. 
++ Hartigan J. A. and B. Kleiner, Mosaics for contingency tables, in Computer Science and Statistics: Proceedings of the 13th Symposium on the Interface, (Fairfax Station, VA), pp. 268-273, Interface Foundation of North America, Inc., 1981. 
++ Hofmann H., Constructing and reading mosaicplots, Computational Statistics and Data Analysis, vol. 43, no. 4, pp. 565-580, 2003. 
++ Hummel J., Linked bar charts: Analysing categorical data graphically., Journal of Computational Statistics, vol. 11, pp. 23-33, 1996. 
++ Wickham H., ggplot2: Elegant graphics for data analysis. useR, Springer, July 2009. 
++ Wickham H., Hofmann H.: Product Plots IEEE Transactions on Visualization and Computer Graphics, InfoVis 2011, vol 17, no 12, pp. 2223-2230, 2011.
++ Wilkinson L., The Grammar of Graphics. Statistics and Computing, Springer, 1999. 

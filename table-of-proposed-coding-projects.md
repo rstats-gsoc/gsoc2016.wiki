@@ -2,9 +2,12 @@ Mentors, please edit this wiki page, and add your ideas to the table below.
 
 Students, please look for a project that interests you in the table below. Before emailing project mentors, please do at least one project Test and post a link to your solution on the proposal's wiki page.
 
-| Students         | Proposal                                | Results | Status               | Mentors                  | Non-R languages? |
-|------------------+-----------------------------------------+---------+----------------------+--------------------------+------------------|
+| Students         | Proposal                                    | Results | Status               | Mentors                  | Non-R languages? |
+|------------------+---------------------------------------------+---------+----------------------+--------------------------+------------------|
 |                  | [[MENTORS: Copy this template!]]            |         |                      |                          |                  |
+
+|                  | [[spatula: a sane, user centric (in the mental model sense) spatial operations package for R]]          |       |                      |   Needs one additional mentor, pref domain expert                       |   Rcpp/C/C++       |
+
 | Keven Bluteau    | [[Markov Switching GARCH models (MSGARCH)]] |         | strong candidate     | D Ardia, K Boudt         | C++              |
 | [[https://github.com/qinwf][Qin Wenfeng]]      | [[re2 regular expressions]]                 |         | strong candidate     | M Gagolewski, TD Hocking | C++              |
 |                  | [[Animint]]                                 |         | need student         | TD Hocking, C Sievert    | Javascript       |

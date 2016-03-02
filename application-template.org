@@ -1,3 +1,28 @@
+
+** Overview for Students
+
+Applications that do not contain at least the minimum information in the
+template **will not** get a slot.
+
+The best applications run to several pages (10+) if printed, and show 
+considerable thought and planning.  The application process is longer 
+this year than it has been in some prior years, so this should not be a 
+problem.
+
+If you have questions about details, contact your mentors first.  If you
+still have choices to make or different possible approaches, explore the
+most likely ones in your application. The goal of your application is to
+demonstrate your capability to complete the work of the project over the 
+course of the summer, demonstrate that you've given a fair amount of 
+thought to an implementation approach, and plan, as much as possible,
+for choices that may change the goals or timeline in the application. 
+
+Once your draft application has been submitted, you may receive comments
+from other R mentors, either listed project mentors or others.  Please 
+respond to the comments promptly and completely.  Being non-responsive 
+before you've even been awarded a slot is not a good sign for the 
+success of your proposal.
+
 ** Project info
 
 Project title: 
@@ -38,7 +63,7 @@ Contact to verify:
 
 ** Schedule Conflicts:
 
-Please list any schedule conflict that will interfere with you treating your proposed R GCoC project as a full time job in the summer.
+Please list any schedule conflict that will interfere with you treating your proposed R GCoC project as a full time job in the summer.  If you are applying to other internships, or have other commitments, list them.
 
 ** MENTORS
 

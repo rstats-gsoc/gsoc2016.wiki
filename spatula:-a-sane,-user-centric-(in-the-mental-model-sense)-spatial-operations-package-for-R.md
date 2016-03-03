@@ -44,7 +44,7 @@ Bonus points if we can find a way to speed up spatial object rendering in ggplot
 ## Mentors
 
 - Bob Rudis (@hrbrmstr) 
-- Seeking domain expert
+- Bhaskar Karambelkar (@bhaskar_vk) [Totally not a domain expert but glad to help].
 
 ## Tests
 

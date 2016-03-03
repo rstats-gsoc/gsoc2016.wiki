@@ -6,7 +6,7 @@ Students, please look for a project that interests you in the table below. Befor
 |------------------+---------------------------------------------+---------+----------------------+--------------------------+------------------|
 |                  | [[MENTORS: Copy this template!]]            |         |                      |                          |                  |
 
-|                  | [[spatula: a sane, user centric (in the mental model sense) spatial operations package for R]]          |       |                      |   Bob Rudis + needs one additional mentor, pref domain expert                       |   Rcpp/C/C++       |
+|                  | [[spatula: a sane, user centric (in the mental model sense) spatial operations package for R]]          |       |                      |   Bob Rudis, Bhaskar Karambelkar                      |   Rcpp/C/C++       |
 
 | Keven Bluteau    | [[Markov Switching GARCH models (MSGARCH)]] |         | strong candidate     | D Ardia, K Boudt         | C++              |
 | [[https://github.com/qinwf][Qin Wenfeng]]      | [[re2 regular expressions]]                 |         | strong candidate     | M Gagolewski, TD Hocking | C++              |

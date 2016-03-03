@@ -46,8 +46,9 @@ Several tests that potential students can do to demonstrate their capabilities f
 
 ## Solutions of tests
 
-Students, please post a link to your test results here.
-https://github.com/cryptomanic/Mosaic
+Students, please post a link to your test results here.  
+https://github.com/cryptomanic/Mosaic  
+https://github.com/haleyjeppson/mosaic
 
 ## References
 

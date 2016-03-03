@@ -6,7 +6,7 @@ Recently, a new class of observation driven models (Cox et al., 1981), named Gen
 
 The main feature of GAS model is that the updating recursion of unobserved model parameters is based on the score of the conditional distribution of the data. This updating mechanism make GAS model nested with many of the well known observation driven model, like the normal GARCH model. 
 
-They can be easily specified for univariate and multivariate random variables and are found to be able to accurately approximate complicated non--linear non--gaussian state space models for which the estimation procedure could be prohibitive (see, e.g. \Koopman et al. 2015). The usual GAS models have been extended to include exogenous regressors \citep{Salvatierra and Patton, 2015; Boudt et al., 2012}, Markov Switching coefficients \citep{Boudt et al., 2012; Bernardi and Catania, 2015}, trend and seasonal components \citep{Caivano et al., 2015} are also possible.
+They can be easily specified for univariate and multivariate random variables and are found to be able to accurately approximate complicated non--linear non--gaussian state space models for which the estimation procedure could be prohibitive (see, e.g. Koopman et al. 2015). The usual GAS models have been extended to include exogenous regressors (Salvatierra and Patton, 2015; Boudt et al., 2012), Markov Switching coefficients (Boudt et al., 2012; Bernardi and Catania, 2015), trend and seasonal components (Caivano et al., 2015) are also possible.
 
 ** Related work
 

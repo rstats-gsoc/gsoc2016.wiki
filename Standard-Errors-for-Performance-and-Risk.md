@@ -22,7 +22,19 @@ For other common metrics, well-known formulas exist as in:
 
 [http://web.eecs.umich.edu/~fessler/papers/lists/files/tr/stderr.pdf](http://web.eecs.umich.edu/~fessler/papers/lists/files/tr/stderr.pdf)
 
+In addition, David Ardia and co-authors have been working on a package
+for numerical standard errors in time series measures with a package here:
 
+https://r-forge.r-project.org/projects/nse/
+
+and a working paper here:
+
+http://papers.ssrn.com/sol3/papers.cfm?abstract_id=2741587
+
+One of the primary goals for this project should be to utilize the 'nse'
+functionality where possible, and extend it where necessary or desirable.
+There is little value to any R users in recreating the wheel.
+ 
 The general plan should be to provide a standard error wrapper for 
 PerformanceAnalytics metrics that will cover multiple methodologies:
 
@@ -33,6 +45,10 @@ PerformanceAnalytics metrics that will cover multiple methodologies:
 * covering different assumptions for serial correlation (both from sample autocorrelation and from autocorrelation in resampled inputs)
 
 We should also plan to provide visualization for these metrics, where possible, using plot.xts or appropriate base graphics.
+
+In addition to wrappers for PerformanceAnalytics, generic functions not
+dependent on the metrics in PerformanceAnalytics should be developed as 
+extensions to the 'nse' package. 
 
 ## General
 

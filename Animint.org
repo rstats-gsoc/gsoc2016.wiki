@@ -104,7 +104,7 @@ be selected.
     grad.desc() example the plot list should be something like
     list(contour=ggplot(), objective=ggplot(),
     time=list(variable="iteration", ms=2000)).
-- Medium-Hard: write a [[https://github.com/tdhock/animint/wiki/Testing][testthat unit test]] based on one of your Animint visualizations.
+- Medium-Hard: write a [[https://github.com/tdhock/animint/wiki/Testing][testthat unit test]] based on one of your Animint visualizations. Fork animint and add a renderer test (using animint2HTML) to tests/testthat/test-renderer3-YOUR-TEST.R, then send us a Pull Request.
 - Hard: fork the animint source code on github, then implement one of
   the improvements mentioned [[https://github.com/tdhock/animint/blob/master/NEWS][on the TODO list]], and send tdhock a pull
   request.

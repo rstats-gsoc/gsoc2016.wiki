@@ -106,7 +106,7 @@ be selected.
     time=list(variable="iteration", ms=2000)).
 - Medium-Hard: write a [[https://github.com/tdhock/animint/wiki/Testing][testthat unit test]] based on one of your Animint visualizations. Fork animint and add a renderer test (using animint2HTML) to tests/testthat/test-renderer3-YOUR-TEST.R, then send us a Pull Request.
 - Hard: show us your level of JavaScript coding skills. Fork the animint source code on github, then implement one of
-  the [[https://github.com/tdhock/animint/blob/master/NEWS][RENDERER items on the TODO list]], then send us a pull
+  the [[https://github.com/tdhock/animint/blob/master/NEWS][RENDER items on the TODO list]], then send us a pull
   request.
 
 ** Solutions of tests

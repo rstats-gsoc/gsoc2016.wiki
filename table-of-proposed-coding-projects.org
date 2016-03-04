@@ -8,7 +8,8 @@ Students, please look for a project that interests you in the table below. Befor
 
 |                  | [[spatula: a sane, user centric (in the mental model sense) spatial operations package for R]]          |       |                      |   Bob Rudis, Bhaskar Karambelkar                      |   Rcpp/C/C++       |
 
-| Keven Bluteau    | [[Markov Switching GARCH models (MSGARCH)]] |         | strong candidate     | D Ardia, K Boudt         | C++              |
+| Keven Bluteau    | [[Markov Switching GARCH models (MSGARCH) in R]] |         | strong candidate     | D Ardia, K Boudt         | C++              |
+| Leopoldo Catania     | [[Multivariate GAS models in R]] |         | strong candidate     | K Boudt, D Ardia     | C++              |
 | [[https://github.com/qinwf][Qin Wenfeng]]      | [[re2 regular expressions]]                 |         | strong candidate     | M Gagolewski, TD Hocking | C++              |
 |                  | [[Animint]]                                 |         | need student         | TD Hocking, C Sievert    | Javascript       |
 |                  | [[Caffe deep neural networks]]              |         | need mentors         |                          | C++              |

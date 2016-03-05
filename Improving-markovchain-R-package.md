@@ -29,16 +29,12 @@ Giorgio A. Spedicato. Second mentor needed (some proposals already arrived).
 
 The ideal student necessarily knows R and C++, as well as willing to learn Rcpp, writing R packages (see Hadley Wichkam free online books). Knowledge of GitHub is also assumed. Knowledge of unit tesing (R package testthat) and oxygen (R package roxygen2) is also assumed. Regarding Academic background, he should have sound knowledge of inferential statistics and probability. When submitting its application the chose canditate will satisfactorily have shown: 
 
-* details previous coding experiences and academic background explaining why the mentors should choose his project. * have drafted a project idea that resembles and completes the details of the coding project.
-
+* Details previous coding experiences and academic background explaining why the mentors should choose his project. 
+* Have drafted a project idea that resembles and completes the details of the coding project.
 * Passes the following tests, after having forked the GitHub project site (https://github.com/spedygiorgio/markovchain), where the current developing version of the project is hosted.
-
-
-1. Rewriting in RCpp the rmarkovchain function (and the ancillary functions called from rmarkovchain, if not already in Rcpp) keeping the same front end (the same parameters names and type shall be shown to the final user) but fastening functionalities using C++. At the same, use roxygen2 tags to rewrite the helper. 
-
-2. Rewrite the function verifyMarkovProperty, checking and fixing (if needed) the algorithm that assess whether a sequence satisfies the Markov Property and making the function to return a list that contains the statistic and the pvalue (like any htest class object). 
-
-3. Propose a relevant improvement to the package capabilities/functionalities that he is willing to implement during the coding period. 
+     1. Rewriting in RCpp the rmarkovchain function (and the ancillary functions called from rmarkovchain, if not already in Rcpp) keeping the same front end (the same parameters names and type shall be shown to the final user) but fastening functionalities using C++. At the same, use roxygen2 tags to rewrite the helper. 
+     2. Rewrite the function verifyMarkovProperty, checking and fixing (if needed) the algorithm that assess whether a sequence satisfies the Markov Property and making the function to return a list that contains the statistic and the pvalue (like any htest class object). 
+     3. Propose a relevant improvement to the package capabilities/functionalities that he is willing to implement during the coding period. 
 
 
 **Solutions of tests**

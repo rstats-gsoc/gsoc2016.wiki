@@ -6,7 +6,7 @@ Recently, a new class of observation driven models (Cox et al., 1981), named Gen
 
 The main feature of GAS model is that the updating recursion of unobserved model parameters is based on the score of the conditional distribution of the data. This updating mechanism make GAS model nested with many of the well known observation driven model, like the normal GARCH model. 
 
-They can be easily specified for univariate and multivariate random variables and are found to be able to accurately approximate complicated non--linear non--gaussian state space models for which the estimation procedure could be prohibitive (see, e.g. Koopman et al. 2015). The usual GAS models have been extended to include exogenous regressors (Salvatierra and Patton, 2015; Boudt et al., 2012), Markov Switching coefficients (Boudt et al., 2012; Bernardi and Catania, 2015), trend and seasonal components (Caivano et al., 2015) are also possible.
+They can be easily specified for univariate and multivariate random variables and are found to be able to accurately approximate complicated non--linear non--Gaussian state space models for which the estimation procedure could be prohibitive (see, e.g. Koopman et al. 2015). The usual GAS models have been extended to include exogenous regressors (Salvatierra and Patton, 2015; Boudt et al., 2012), Markov Switching coefficients (Boudt et al., 2012; Bernardi and Catania, 2015), trend and seasonal components (Caivano et al., 2015) are also possible.
 
 ** Related work
 
@@ -16,7 +16,7 @@ Even if the GAS literature have been growing fast during last three years, compu
 
 The structure of the package should follow existing well-known/standard packages dealing with multivariate modeling such as the rmgarch package of Ghalanos (2015).  It should provide users with several tools to estimate, simulate and test multivariate GAS model with the possibility to exploit the information in external variables. 
 
-Parametric distributions that can be included are: Gauussian, Student--t, Skew--Student--t, ALD, Multivariate Gaussian, Multivariate Student--t, Gaussian Copula, t--Copula. 
+Parametric distributions that can be included are: Gaussian, Student--t, Skew--Student--t, ALD, Multivariate Gaussian, Multivariate Student--t, Gaussian Copula, t--Copula. 
 
 The package could include one step ahead and multi-step ahead forecasting routines as well as confidence bands for filtered and predicted dynamics following the recent paper of Blasques et al. (2015)? 
 

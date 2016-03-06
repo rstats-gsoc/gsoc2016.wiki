@@ -39,5 +39,5 @@ Fork the package from [GitHub](https://github.com/dmlc/mxnet) and create a pull-
 
 Yun Yan (<https://github.com/Puriney/mxnet>) with [PR #1554](https://github.com/dmlc/mxnet/pull/1554)
 
-Yuqi Li (<https://github.com/qinwf/re2r>)
+Yuqi Li (<https://github.com/ziyeqinghan/mxnet>)
 

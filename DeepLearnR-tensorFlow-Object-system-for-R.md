@@ -1,10 +1,10 @@
 ## Background
 
-Enhance the R package to interface with DeepLearning Frameworks, specifically Google's TensorFlow. DeepLearning is a broad subject and this work would focus on a subset of features that add value to the R community  for example a scalable implementation of CovNets & LSTM.
+Enhance the R package to interface with DeepLearning Frameworks, specifically Google's TensorFlow. DeepLearning is a broad subject and this work would focus on a subset of features that add value to the R community for example a scalable implementation of CovNets & LSTM.
 
 ## Related work
 
-Currently there are no other packages. We are working on a package deepLearnR which implements initial features via rPython and skflow. The work on this GSOC proposal would be to enhance that package.
+Currently there are no other packages. We are working on a package [deepLearnR](https://github.com/xsankar/deepLearnR) which implements initial features via rPython and skflow. The work on this GSOC proposal would be to enhance that package.
 
 ## Details of your coding project
 

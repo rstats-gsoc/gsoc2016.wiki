@@ -55,7 +55,7 @@ Applicants should be able to solve the following tests:
 
 ### References
 
-**Eder, M., Kestemont, M. and Rybicki, J.** (2015). Stylometry with R: a package for computational text analysis. **R Journal**, **8**(1), https://journal.r-project.org/archive/accepted/eder-rybicki-kestemont.pdf
+**Eder, M., Kestemont, M. and Rybicki, J.** (2015). Stylometry with R: a package for computational text analysis. _R Journal_, **8**(1), https://journal.r-project.org/archive/accepted/eder-rybicki-kestemont.pdf
 
 **Feinerer, I., Hornik, K. and Meyer, D.** (2008). Text mining infrastructure in R. _Journal of Statistical Software_, **25**(5): 1–54.
 

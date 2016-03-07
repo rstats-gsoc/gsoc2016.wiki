@@ -49,9 +49,9 @@ Applicants should be familiar with the following languages and routines:
 * A experience with knitr/LaTeX for vignettes.
 
 Applicants should be able to solve the following tests:
-* Write a function to scrape texts from the Gutenberg Project, that would be able to automatically exclude the Disclaimers (they are added at the end of each document)
-* Write a function to invoke one of the external taggers, e.g. TreeTagger of Stanford NLP Tagger (please make sure that the code is portable across operating systems)
-* Write a function to extract only nouns (or: only verbs) from a tagged (see above) text, in order to analyze it further using Topic Modeling packages
+* Write a function to scrape texts from the Gutenberg Project, that would be able to automatically exclude the Disclaimers (they are added at the end of each document);
+* Write a function to invoke one of the external taggers, e.g. TreeTagger of Stanford NLP Tagger (please make sure that your code is portable across operating systems);
+* Write a function to extract only nouns (or: only verbs) from a tagged (see above) text, in order to analyze it further using Topic Modeling approaches, e.g. via the package ‘mallet’.
 
 ### References
 

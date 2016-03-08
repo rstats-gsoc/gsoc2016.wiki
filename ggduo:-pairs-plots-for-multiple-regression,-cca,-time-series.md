@@ -12,7 +12,8 @@ GGally description.
 
 
 The outcomes of the project are:
-- R package for generalized version of pairs plots implemented 
+- R function for a generalized version of pairs plots for two groups of variables to be implemented 
+- Vignette illustrating usage
 
 ## Expected impact
 
@@ -40,3 +41,4 @@ Students, please post a link to your test results here.
 + Wilkinson L., The Grammar of Graphics. Statistics and Computing, Springer, 1999. 
 + multiple regression
 + multiple time series
++ cognostics

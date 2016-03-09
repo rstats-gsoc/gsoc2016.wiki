@@ -8,7 +8,9 @@ This particular project will mainly deal with improving and expanding on Rperfor
 
 ## Related work
 
-Rperform is a first-of-its-kind package for detailed performance analysis of R packages. TODO list other tools like lineprof, Rprof, Rprofmem, and explain why they are not good enough for what you want to do.
+Rperform is a first-of-its-kind package for detailed performance analysis of R packages.
+
+**TODO** list other tools like lineprof, Rprof, Rprofmem, and explain why they are not good enough for what you want to do.
 
 ## Details of your coding project
 

@@ -47,6 +47,6 @@ Student should post a link of test results here.
 + Emerson, John W., Walton A. Green, Barret Schloerke, Di Cook, Heike Hofmann, and Hadley Wickham (2012). “The Generalized Pairs Plot.” Journal of Computational and Graphical Statistics, 22 (1), 79-91; doi: 10.1080/10618600.2012.694762. 
 + Wickham H., ggplot2: Elegant graphics for data analysis. useR, Springer, July 2009. 
 + Wilkinson L., The Grammar of Graphics. Statistics and Computing, Springer, 1999. 
-+ multiple regression
-+ multiple time series
-+ cognostics
++ Everitt, B. and Hothorn, T. An Introduction to Applied Multivariate Analysis with R, Springer, 2011.
++ Hyndman, R. J. and Athanopoulos, G. Forecasting Principles and Practice, [[https://www.otexts.org/book/fpp/]], 2013.
++ Tukey, J. W. The Collected Works, 1965-1985, see pages on cognostics [[google books][https://books.google.com.au/books?id=z_F5Tyt66c0C&pg=PA411&lpg=PA411&dq=cognostics+tukey&source=bl&ots=k3jXjQxiJb&sig=jByRsprsntJBIyPXnTZIHtIkQsk&hl=en&sa=X&ved=0ahUKEwigjdu95bLLAhUOx2MKHYI4DuMQ6AEINjAE#v=onepage&q=cognostics%20tukey&f=false]]

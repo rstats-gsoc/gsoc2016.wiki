@@ -6,17 +6,27 @@ This is appropriate for multivariate data, because we want to see each variable 
 
 ## Related work
 
-GGally description. 
+GGally package description: 
+
+The R package ['ggplot2'](http://docs.ggplot2.org/current/) is a plotting system based on the grammar of graphics. ['GGally'](https://ggobi.github.io/ggally) extends 'ggplot2' by adding several functions to reduce the complexity of combining geoms with transformed data. Some of these functions include a pairwise plot matrix, a scatterplot plot matrix, a parallel coordinates plot, a survival plot, and several functions to plot networks.
+
+ggpairs:
+
+ggpairs is a function that is implemented inside the GGally package.  
 
 ## Details of your coding project
 
-
 The outcomes of the project are:
 - R function for a generalized version of pairs plots for two groups of variables to be implemented 
+- Merge of code into master GGally code base
 - Vignette illustrating usage
+- Vignette page on GGally's website
 
 ## Expected impact
 
+GGally is currently downloaded more than 14,000 times a month (download statistics provided from RStudio host only).  The new ggduo function would be immediately available to all R users through CRAN.  The GGally package currently has 9 contributing authors and many more users who submit issues on github.com.  This establishes that GGally is a widely used package.
+
+With a single line of code, this will allow R users to look at multiple time series, whether the variable is categorial or continuous, and arbitrary combinations of variables so that it would support multivariate regression problems and canonical correlation problems.  This would encourage people to look at their data and help better model building.
 
 
 ## Mentors
@@ -27,12 +37,12 @@ Once you have a solution to the medium or/and the hard problem, please get in to
 
 Several tests that potential students can do to demonstrate their capabilities for this particular project. Please modify the suggestions below to make them specific for your project.
 - Easy: Install the [GGally package](https://github.com/ggobi/ggally) from github (you might have to install the devtools package first). Run one of the examples, put the chart in a knitr/Rmarkdown document and write a paragraph to explain the chart.
-- Medium: Merge two ggmatrix objects, and produce a new ggmatrix object
+- Medium: Merge two ggmatrix objects, and produce a new ggmatrix object. A regular ggmatrix object added to a 'upper only' ggmatrix should produce a new ggmatrix like the first plot matrix, but with the upper triangle stomped by the second plot matrix.
 - Hard: Present all ggmatrix objects as a facetted ggplot object, rather than an ad hoc print. Make a pairs plot of the 4 variable iris data with strip labels at the top and side to illustrate that it is accomplished.
 
 ## Solutions of tests
 
-Students, please post a link to your test results here.  
+Student should post a link of test results here.  
 
 ## References
 

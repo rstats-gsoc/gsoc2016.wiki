@@ -1,6 +1,3 @@
-* Managing and visualizing movement data with PostGIS and R
-
-
 ** Background
 
 Recent technological progress allowed ecologists to obtain a huge

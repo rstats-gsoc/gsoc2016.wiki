@@ -31,7 +31,7 @@ Details about the same can be found on the [Rperform Wiki](https://github.com/an
 
 ## Expected impact
 
-Rperform can have a significant positive impact on the R community. Package developers will find it extremely useful to have such a handy tool at their disposal. It has the potential to become the standard performance analysis tool for the R package ecosystem.
+Currently, package developers that use GitHub and Travis can only judge Pull Requests in terms of Unit/Regression tests and code coverage. Rperform will make it easy to also judge Pull Requests in terms of performance metrics, e.g. does this PR make my code faster or slower?
 
 ## Mentors
 

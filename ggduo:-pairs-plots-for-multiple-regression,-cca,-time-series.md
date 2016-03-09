@@ -15,7 +15,8 @@ The 'stats' package has a ts.plot function that currently allows for multiple ti
 ## Details of your coding project
 
 The outcomes of the project are:
-- R function for a generalized version of pairs plots for two groups of variables to be implemented 
+- R function for a generalized version of pairs plots for two groups of variables to be implemented, similar to the ggpairs function, with ideally a second like ggscatmat for all real-valued variables
+- Develop several cognostics for choosing variables to plot, and using these to sort plots, for data with large numbers of variables
 - Merge of code into master GGally code base
 - Vignette illustrating usage
 - Vignette page on GGally's website

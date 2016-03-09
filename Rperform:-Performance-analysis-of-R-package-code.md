@@ -27,7 +27,7 @@ Details about the same can be found on the [Rperform Wiki](https://github.com/an
 
 * _Improvement and addition of multiple functionalities_: Rperform currently provides metrics for two cases. First is by comparing multiple commits in a single branch. In the second case, metrics are provided across two specified branches which can then be compared. The latter case isn't fully developed and needs to be worked upon. Also, being able to compare specific commits separated by a decent amount of commits in between would be useful. This is explored in an issue [here](https://github.com/analyticalmonk/Rperform/issues/1). Currently the performance analysis of commits can be done in a sequential manner. **TODO** the most important question that Rperform could answer is "does this Pull Request change the speed or memory usage of my R package?" and "which commit contains the bit of code that slowed down my R package?" so the package developer knows where to look to solve the regression. Discuss what Rperform currently does to answer these questions, and how you can improve.
 
-* _Development of a test suite_: Rperform currently lacks adequate number of unit tests. With increased functionality, working on this aspect will become even more important.
+* _Development of a test suite_: Rperform currently lacks adequate number of unit tests. With increased functionality, working on this aspect will become even more important. **TODO** what tests currently exist? What tests would you like to write?
 
 ## Expected impact
 

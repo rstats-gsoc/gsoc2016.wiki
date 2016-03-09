@@ -23,7 +23,7 @@ The outcomes of the project are:
 
 ## Expected impact
 
-GGally is currently downloaded more than 14,000 times a month (download statistics provided from RStudio host only).  The new ggduo function would be immediately available to all R users through CRAN.  The GGally package currently has 9 contributing authors and many more users who submit issues on github.com.  This establishes that GGally is a widely used package.
+GGally is currently downloaded more than 14,000 times a month (download statistics provided from RStudio host only).  The new ggduo function would be immediately available to all R users through CRAN.  The GGally package currently has 9 contributing authors and many more users who submit issues on github.com.  This establishes that the new functionality will fill a gap in a popular package.
 
 With a single line of code, this will allow R users to look at multiple time series, whether the variable is categorial or continuous, and arbitrary combinations of variables so that it would support multivariate regression problems and canonical correlation problems.  This would encourage people to look at their data and help better model building.
 

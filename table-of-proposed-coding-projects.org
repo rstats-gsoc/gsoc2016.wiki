@@ -26,7 +26,7 @@ Students, please look for a project that interests you in the table below. Befor
 | Chindhanai Uthaisaad | [[factorAnalytics package]]                 |         | Strong Candidate     | Doug Martin              |                  |
 |                  | [[wrds package]]                            |         | need mentors         |                          |                  |
 |  [[https://github.com/schloerke][Barret Schloerke]] | [[ggduo: pairs plots for multiple regression, cca, time series]] |         | strong candidate | [[https://github.com/dicook ][Dianne Cook]], [[https://github.com/heike ][Heike Hofmann]]        |   |
-|                  | [[https://github.com/analyticalmonk/Rperform][Rperform: Performance analysis of R package code]]           |         |       Need mentor      |          TD Hocking          |         Shell scripting         |
+|                  | [[https://github.com/rstats-gsoc/gsoc2016/wiki/Rperform:-Performance-analysis-of-R-package-code][Rperform: Performance analysis of R package code]]           |         |       Need mentor      |          TD Hocking          |         Shell scripting         |
 
 
 Students, if you have an idea for an R package coding project that is

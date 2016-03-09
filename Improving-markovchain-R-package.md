@@ -23,7 +23,7 @@ A reliable and broad R package for Markov Processes will greatily support the st
 
 **Mentors**
 
-Giorgio A. Spedicato. Second mentor needed (some proposals already arrived). 
+Giorgio A. Spedicato, Academic Mentor Christophe Dutang. 
 
 **Tests**
 

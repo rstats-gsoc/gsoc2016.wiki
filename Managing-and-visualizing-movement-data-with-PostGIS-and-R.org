@@ -29,8 +29,8 @@ movement data.
 
 Four other packages are worth mentioning here:
 
-1. =[[https://cran.r-project.org/web/packages/rgdal/index.html][rgdal]]=:
-   rgdal provides bindings to the Geospatial Data Abstraction Library
+1. [[https://cran.r-project.org/web/packages/rgdal/index.html][rgdal]]:
+   =rgdal= provides bindings to the Geospatial Data Abstraction Library
    (GDAL), which allows R to import and export spatial data in the
    form of points, lines, polygons or rasters. While =rgdal= (and
    underlying GDAL) can really be considered as the Swiss Army knife
@@ -40,20 +40,20 @@ Four other packages are worth mentioning here:
    tedious, if not simply impossible. Note that =rgdal= provides
    limited communication capability to PostGIS.
    
-2. =[[https://cran.r-project.org/web/packages/RPostgreSQL/index.html][RPostgreSQL]]=:
-   RPostgreSQL is a database interface and PostgreSQL driver for R. In
+2. [[https://cran.r-project.org/web/packages/RPostgreSQL/index.html][RPostgreSQL]]:
+   =RPostgreSQL= is a database interface and PostgreSQL driver for R. In
    other words, RPostgreSQL allows for bidirectional communication
    between R and PostgreSQL, but does not provide PostGIS features to
    handle spatial data.
 
-3. =[[https://github.com/mablab/rpostgis][rpostgis]]=: rpostgis
+3. [[https://github.com/mablab/rpostgis][rpostgis]]: =rpostgis=
    provides additional functions to RPostgreSQL to enable importing
    and exporting spatial data between PostGIS and R. The aim of this
    package is however generic, and it does not features to handle
    movement data.
 
-4. =[[https://cran.r-project.org/web/packages/adehabitatLT/index.html][adehabitatLT]]=:
-   adehabitatLT is a collection of tools for the analysis of animal
+4. [[https://cran.r-project.org/web/packages/adehabitatLT/index.html][adehabitatLT]]:
+   =adehabitatLT= is a collection of tools for the analysis of animal
    movements. In particular, it builds on a dedicated class for animal
    movement data (=ltraj=), which abstract movement to a set of
    trajectories and its geometrical descriptors. However, adehabitatLT

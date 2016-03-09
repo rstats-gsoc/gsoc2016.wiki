@@ -27,7 +27,7 @@ Students, please look for a project that interests you in the table below. Befor
 |                  | [[wrds package]]                            |         | need mentors         |                          |                  |
 |  [[https://github.com/schloerke][Barret Schloerke]] | [[ggduo: pairs plots for multiple regression, cca, time series]] |         | strong candidate | [[https://github.com/dicook ][Dianne Cook]], [[https://github.com/heike ][Heike Hofmann]]        |   |
 |                  | [[https://github.com/rstats-gsoc/gsoc2016/wiki/Rperform:-Performance-analysis-of-R-package-code][Rperform: Performance analysis of R package code]]           |         |       Need mentor      |          TD Hocking          |         Shell scripting         |
-|                  | [[https://github.com/rstats-gsoc/gsoc2016/wiki/Managing-and-visualizing-movement-data-with-PostGIS-and-R][Managing and visualizing movement data with PostGIS and R]]           |         |       Need candidate      | [[http://ase-research.org/basille/][Mathieu Basille]], David Bucklin, Clement Calenge | SQL (PostgreSQL/PostGIS) |
+|                  | [[https://github.com/rstats-gsoc/gsoc2016/wiki/Managing-and-visualizing-movement-data-with-PostGIS-and-R][Managing and visualizing movement data with PostGIS and R]]           |         |       Need candidate      | [[http://ase-research.org/basille/][Mathieu Basille]], David Bucklin, Clement Calenge | SQL (PostgreSQL / PostGIS) |
 
 
 Students, if you have an idea for an R package coding project that is

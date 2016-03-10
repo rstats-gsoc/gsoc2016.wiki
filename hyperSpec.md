@@ -29,12 +29,12 @@ Claudia Beleites
 Simon Fuller  
 Bryan Hanson
 
-** Tests
+# Tests
 - install `hyperSpec` from CRAN  
   (if you clone the SVN repo instead, use `--revision HEAD` for now - that's still 500 MB)
 - write a unit test for the `scale` function
 - write a unit test for `spc.rubberband`
 
-** Solutions of tests
+# Solutions of tests
 
 Students, please post a link to your test results here.

@@ -14,7 +14,7 @@ The goal of spectral unmixing is to identify a set of suitable endmember spectra
 
 There exists a [large body of literature](https://scholar.google.de/scholar?q=spectral+unmixing) on these topics. 
 
-`unmixR`(https://github.com/Chathurga/unmixR/) started 3 years ago as a Google Summer of Code project. Conor McManus implemented a couple of N-FINDR and Vertex Component Analysis (VCA) Algorithms. However, he unfortunately could not go on with the development due to his starting to work full time. 
+`unmixR`(https://gitlab.com/chemometrics/unmixR) started 3 years ago as a Google Summer of Code project. Conor McManus implemented a couple of N-FINDR and Vertex Component Analysis (VCA) Algorithms. However, he unfortunately could not go on with the development due to his starting to work full time. 
 
 # Details of your coding project #
 
@@ -36,10 +36,14 @@ ICE does _not_ need to have pure component spectra for the endmembers in the pre
 
 Claudia Beleites  
 Simon Fuller
+Bryan Hanson
 
 # Tests #
 
-(coming)
+- clone the repo from  GitLab: https://gitlab.com/chemometrics/unmixR
+- build the package
+- `predict` (in `predict.R`) calculates abundances using non-negative least squares `nnls ()`. Actually, abundances should be in [0, 1], not only non-negative. How would you change the `predict` method?
+- Write yet another version of `predict` that calculates abundances without constraint. 
 
 # Solutions of tests #
 

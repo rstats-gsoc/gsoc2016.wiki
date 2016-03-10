@@ -118,7 +118,8 @@ The R community will benefit from this project in two ways:
 
 The student will be mentored by three experts:
 
-- Mathieu Basille is an Assistant Professor at the University of
+- [[http://ase-research.org/basille/][Mathieu Basille]] ([[mailto:basille@ufl.edu][basille@ufl.edu]]) 
+  is an Assistant Professor at the University of
   Florida, with his main program dealing with animal movement and
   distribution. As a quantitative ecologist, he is bringing an
   extensive knowledge of R, in particular in the context of movement

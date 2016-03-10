@@ -35,7 +35,7 @@ ICE does _not_ need to have pure component spectra for the endmembers in the pre
 # Mentors #
 
 Claudia Beleites  
-Simon Fuller
+Simon Fuller  
 Bryan Hanson
 
 # Tests #

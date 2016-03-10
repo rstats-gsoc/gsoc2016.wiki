@@ -12,6 +12,17 @@ Rperform is a first-of-its-kind package for detailed performance analysis of R p
 
 **TODO** list other tools like lineprof, Rprof, Rprofmem, and explain why they are not good enough for what you want to do.
 
+Various tools are available for profiling R code such as _lineprof_, _Rprof_, _proftools_, _summaryRprof_, etc. These tools have limitations which make them unsuitable for performing relatively large-scale code performance analysis, which is required by package developers.
+
+Tools such as Rprof, R's sampling/statistical profiler, stops the execution of code at regular intervals (typically few milliseconds or seconds). It then records which function or line of code is currently being executed. In this manner, a memory/time profile is built. 
+summaryRprof and proftools are examples of packages which help summarize the output from Rprof. [profvis](https://github.com/rstudio/profvis) is an interesting tool currently in development for visualizing code profiling data as well.
+
+But such profiling methods make profiling a time-consuming and strenuous task for package developers when faced with multiple files across directories. Moreover, there's no simple way to compare across different versions of a package's git repository. **Rperform** overcomes these limitations and provides additional functionalities such as visualization and integration with Travis-CI builds. It builds on top of the [testthat](https://github.com/hadley/testthat) framework allowing developers to use testthat unit tests for performance analysis in addition to correctness testing if they want.
+
+Finally, Rperform's two critical advantage are: 
+* [Ability to perform and visualize runtime and memory analysis of code across git versions and branches.](https://github.com/analyticalmonk/Rperform/wiki/Plotting-package-metrics-with-Rperform) This can help us answer questions like "which commit contains the bit of code that slowed down my R package?".
+* [Ability to include Rperform's analysis in the development workflow by integration with Travis-CI.](https://github.com/analyticalmonk/Rperform/wiki/Integrating-Rperform-with-Travis-CI) This can help us answer questions such as "does this Pull Request change the speed or memory usage of my R package?" before performing a merge. More on this below.
+
 ## Details of your coding project
 
 There are several focus areas which will be worked upon on this project. They include:

@@ -59,6 +59,6 @@ Applicants should be able to solve the following tests:
 
 **Feinerer, I., Hornik, K. and Meyer, D.** (2008). Text mining infrastructure in R. _Journal of Statistical Software_, **25**(5): 1–54.
 
-**Grün, B. and Hornik, K.** (2011). topicmodels: an R package for fitting topic models. _Journal of Statistical Software_, **40**(13): 1–30, doi:10.18637/jss.v040.i13.
+**Grün, B. and Hornik, K.** (2011). topicmodels: an R package for fitting topic models. _Journal of Statistical Software_, **40**(13): 1–30, [doi:10.18637/jss.v040.i13.](http://dx.doi.org/10.18637/jss.v040.i13)
 
 **McCallum, A. K.** (2002). _MALLET: A machine learning for language toolkit_, http://www.cs.umass.edu/~mccallum/mallet

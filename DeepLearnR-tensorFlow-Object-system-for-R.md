@@ -22,12 +22,21 @@ _Each project needs 2 mentors. Ideally one should be an expert R programmer with
 
 ## Tests
 
-Note : I will add tests
+### Easy
+1. Install deepLearnR package and run all the examples. 
+   * What are the results ?
+   * What difficulties, if any, did you face installing the package ?
 
-Several tests that potential students can do to demonstrate their capabilities for this particular project. Please modify the suggestions below to make them specific for your project.
-- Easy: something that any useR should be able to do, e.g. download some existing package listed in the Related Work, and run it on some example data.
-- Medium: something a bit more complicated. You can encourage students to write a script or some functions that show their R coding abilities.
-- Hard: Can the student write a package with Rd files, tests, and vigettes? If your package interfaces with non-R code, can the student write in that other language?
+### Medium
+1. Write an R function that creates a machine learning model and returns the results
+   * You can choose your favorite model and a dataset
+   * The function should have hyperparameters (appropriate to your model) that can be tweaked
+2. Write a model in python using TensorFlow or skflow
+   * On your own, don't use the examples already on the net or part of tutrials
+
+### Hard
+1. Develop a small R package (say a new sumx function that adds two numbers and returns the result in a hex string)
+2. Add all the required elements to pass R CMD check --as-cran <your package>
 
 ## Solutions of tests
 

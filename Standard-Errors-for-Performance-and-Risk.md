@@ -3,8 +3,10 @@
 ## Summary
 
 The goal of this project will be to enhance to quality of performance and 
-risk analyses via adding both specific and generalized wrappers to provide
-multiple measures of standard error for the functions.
+risk analyses in PerformanceAnalytics (PA) and PortfolioAnalytics by adding 
+both specific and generalized wrappers to provide multiple estimators of the 
+standard error of risk and performance measures (metrics) contained in the 
+target packages.
 
 ## Description
 
@@ -12,7 +14,7 @@ Analytics functions in PerformanceAnalytics and PortfolioAnalytics are
 written to provide estimates of several hundred different performance 
 and risk metrics.
 
-*For most of these metrics, there is no measure of the error in the estimate.*
+*For most of these metric estimators, there is no measure of the standard error(SE) in the estimate.*
 
 For some metrics, such as mean, standard errors are provided.
 
@@ -22,27 +24,64 @@ For other common metrics, well-known formulas exist as in:
 
 [http://web.eecs.umich.edu/~fessler/papers/lists/files/tr/stderr.pdf](http://web.eecs.umich.edu/~fessler/papers/lists/files/tr/stderr.pdf)
 
-In addition, David Ardia and co-authors have been working on a package
-for numerical standard errors in time series measures with a package here:
+Except for very simple estimators such as the sample mean and sample 
+volatility and (typically) assuming normality of returns, in many cases 
+no exact formulas exist.  See for example:
+
+[http://web.eecs.umich.edu/~fessler/papers/lists/files/tr/stderr.pdf]
+(http://web.eecs.umich.edu/~fessler/papers/lists/files/tr/stderr.pdf)
+
+Most risk and performance measure estimators rsk^hat are nonlinear functions of
+returns and the returns are non-normally distributed. In this case common way of
+obtaining finite sample approximate standard errors under for the case of i.i.d.
+returns is to derive an asymptotic variance formula VaR(rsk^hat) and
+corresponding asymptotic standard deviation SD(rsk^hat) = sqrt(VaR(rsk^hat)) and
+compute the finite sample standard error as
+
+SD_n(rsk^hat) = SD(rsk^hat)/sqrt(sum(!is.na(x)))
+
+Complete treatment of how the above can be done for the case of excpected
+shortfall (ES), including verification of good finite-sample size standard error
+accuracy, can be found in Martin and Zhang (2016)  
+
+An alternative to using asymptotic variance formulas under the i.i.d. assumption
+for returns is to use bootstrap methods.  These are often a useful complement to
+to the asymptotic variance approach
+
+It is important to keep in mind that returns sometimes have serial correlation
+that renders the above finite sample standard error approaches invalid.  What is
+needed is good approximations of standard errors of risk and performance measure
+estimators when there is serial correlation as well as non-normality.  The
+econometrics literature discusses some methods for dealing with this, the
+best-knonw of which is the Newey-West method.
+
+David Ardia and co-authors have been working on a package for finite sample standard 
+error estimates in time series measures which they refer to as "numerical standard errors" 
+(nse's) including the presence of serial correlation; see package here:
 
 https://r-forge.r-project.org/projects/nse/
 
-and a working paper here:
+and an extensive simulation study in the working paper here:
 
 http://papers.ssrn.com/sol3/papers.cfm?abstract_id=2741587
 
-One of the primary goals for this project should be to utilize the 'nse'
-functionality where possible, and extend it where necessary or desirable.
-There is little value to any R users in recreating the wheel.
- 
-The general plan should be to provide a standard error wrapper for 
+The primary goals for this project should be to: (1) utilize the 'nse'
+functionality where possible, and (2) extend it by adding asymptotic variance
+based finite sample standard errors for both i.i.d. and serially correlated
+returns where possible, e.g., for value-at-risk, expected shortfall, Sharpe
+ration, Sortino ration, STARR ratio, etc.
+
+Also, it would be value to extend the the Ardia et al. discussion of which nse
+methods work best to risk and performance standard error estimators provided in
+(2).
+
+The general plan should be to provide a standard error wrapper for
 PerformanceAnalytics metrics that will cover multiple methodologies:
 
-* sqrt(n) i.i.d. method
-* bootstrap
-* block bootstrap
+* sqrt(n) and bootstrap method for i.i.d. non-normal returns
+* sqrt(n) and bootstrap method for serially correlated non-normal returns
+* evaluate different assumptions for serial correlation (both from sample autocorrelation and from autocorrelation in resampled inputs)
 * utilizing different estimates of error (e.g. Student's-*t* or skewed Student's-*t*)
-* covering different assumptions for serial correlation (both from sample autocorrelation and from autocorrelation in resampled inputs)
 
 We should also plan to provide visualization for these metrics, where possible, using plot.xts or appropriate base graphics.
 
@@ -71,6 +110,7 @@ using Shiny would also be very interesting.
    * [ReturnAnalytics on R-Forge](https://r-forge.r-project.org/projects/returnanalytics/ )
    * [ xts on Github](https://github.com/joshuaulrich/xts)
    * [quantmod on Github](https://github.com/joshuaulrich/quantmod )
+   * [nse](https://r-forge.r-project.org/projects/nse/)
 
 
 

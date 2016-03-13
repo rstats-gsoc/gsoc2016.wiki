@@ -31,16 +31,16 @@ no exact formulas exist.  See for example:
 [http://web.eecs.umich.edu/~fessler/papers/lists/files/tr/stderr.pdf]
 (http://web.eecs.umich.edu/~fessler/papers/lists/files/tr/stderr.pdf)
 
-Most risk and performance measure estimators rsk^hat are nonlinear functions of
-returns and the returns are non-normally distributed. In this case common way of
+Most risk and performance measure estimators (rsk^hat) are nonlinear functions of
+returns and the returns are non-normally distributed. In this case a common way of
 obtaining finite sample approximate standard errors under for the case of i.i.d.
-returns is to derive an asymptotic variance formula VaR(rsk^hat) and
-corresponding asymptotic standard deviation SD(rsk^hat) = sqrt(VaR(rsk^hat)) and
+returns is to derive an asymptotic variance formula var(rsk^hat) and
+corresponding asymptotic standard deviation SD(rsk^hat) = sqrt(var(rsk^hat)) and
 compute the finite sample standard error as
 
-SD_n(rsk^hat) = SD(rsk^hat)/sqrt(sum(!is.na(x)))
+sd_n(rsk^hat) = sd(rsk^hat)/sqrt(sum(!is.na(x)))
 
-Complete treatment of how the above can be done for the case of excpected
+Complete treatment of how the above can be done for the case of expected
 shortfall (ES), including verification of good finite-sample size standard error
 accuracy, can be found in Martin and Zhang (2016)  
 
@@ -53,7 +53,7 @@ that renders the above finite sample standard error approaches invalid.  What is
 needed is good approximations of standard errors of risk and performance measure
 estimators when there is serial correlation as well as non-normality.  The
 econometrics literature discusses some methods for dealing with this, the
-best-knonw of which is the Newey-West method.
+best-known of which is the Newey-West method.
 
 David Ardia and co-authors have been working on a package for finite sample standard 
 error estimates in time series measures which they refer to as "numerical standard errors" 

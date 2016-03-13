@@ -16,14 +16,6 @@ and risk metrics.
 
 *For most of these metric estimators, there is no measure of the standard error(SE) in the estimate.*
 
-For some metrics, such as mean, standard errors are provided.
-
-standard error of the mean = sd(x)/sqrt(sum(!is.na(x)))
-
-For other common metrics, well-known formulas exist as in:
-
-[http://web.eecs.umich.edu/~fessler/papers/lists/files/tr/stderr.pdf](http://web.eecs.umich.edu/~fessler/papers/lists/files/tr/stderr.pdf)
-
 Except for very simple estimators such as the sample mean and sample 
 volatility and (typically) assuming normality of returns, in many cases 
 no exact formulas exist.  See for example:

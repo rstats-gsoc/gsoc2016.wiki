@@ -26,6 +26,9 @@ _Each project needs 2 mentors. Ideally one should be an expert R programmer with
 1. Install deepLearnR package and run all the examples. 
    * What are the results ?
    * What difficulties, if any, did you face installing the package ?
+2. Change the data in the examples and show the results
+   * You might have to tweak the learning rate and the epochs/steps
+   * If you tweak the hyperparameters, show the results of the numbers you tried
 
 ### Medium
 1. Write an R function that creates a machine learning model and returns the results

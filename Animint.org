@@ -113,4 +113,4 @@ be selected.
 
 -Students, please post a link to your test results here.
 - [[https://github.com/viswaraavi/GsocAnimint][ Solution for easy, medium, medium-hard problem]]
-- [[https://github.com/faizan-khan-iit/gsoc_animint][ Solution for Easy and Medium Test cases]]
+- [[https://github.com/faizan-khan-iit/gsoc_animint][ Solution for Easy and Medium Test cases]], [[http://bl.ocks.org/faizan-khan-iit/raw/2a6fa9c6c93c8fd752b9/][lilac chaser]], [[http://bl.ocks.org/faizan-khan-iit/raw/ce21b3b28110fe2b3675/][2 plots of mtcars]], [[http://bl.ocks.org/faizan-khan-iit/raw/fa3a3d71be343267c27a/][grid]]

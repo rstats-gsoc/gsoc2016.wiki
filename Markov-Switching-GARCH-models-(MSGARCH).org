@@ -40,7 +40,7 @@ Students should show their motivation by following the points below:
 
 ** Solutions of tests
 
-Students, please post a link to your test results here.
+Students, please send your sample code/draft to Prof. Dr. David Ardia.
 
 ** References
 

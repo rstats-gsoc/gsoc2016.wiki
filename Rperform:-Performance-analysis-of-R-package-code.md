@@ -8,6 +8,8 @@ This particular project will mainly deal with improving and expanding on Rperfor
 
 ## Related work
 
+**TODO** what tools exist in other languages? e.g. Wes McKinney's vbench project for python.
+
 Rperform is a first-of-its-kind package for detailed performance analysis of R packages.
 
 **TODO** list other tools like lineprof, Rprof, Rprofmem, and explain why they are not good enough for what you want to do.
@@ -51,8 +53,8 @@ Currently, package developers that use GitHub and Travis can only judge Pull Req
 
 ## Mentors
 
-[Toby Dylan Hocking](https://github.com/tdhock) had initiated the project last year and was one of the mentors. He has agreed to be a mentor again this year.
-The project is looking another mentor currently. The mentor would ideally have experience in developing performance analysis, or similar, tools and/or development of tools for the R ecosystem.
+* [Toby Dylan Hocking](https://github.com/tdhock) initiated and mentored the project last year.
+* [Joshua Ulrich](https://github.com/joshuaulrich) has agreed to co-mentor this year.
 
 ## Tests
 

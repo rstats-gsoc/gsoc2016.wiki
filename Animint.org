@@ -113,4 +113,4 @@ be selected.
 
 -Students, please post a link to your test results here.
 - [[https://github.com/viswaraavi/GsocAnimint][ Solution for easy, medium, medium-hard problem]]
- 
+- [[https://github.com/faizan-khan-iit/gsoc_animint][ Solution for Easy and Medium Test cases]]

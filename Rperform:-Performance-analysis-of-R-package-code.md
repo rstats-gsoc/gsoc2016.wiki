@@ -8,7 +8,7 @@ This particular project will mainly deal with improving and expanding on Rperfor
 
 ## Related work
 
-**TODO** what tools exist in other languages? e.g. Wes McKinney's vbench project for python.
+**TODO** what tools exist in other languages? e.g. Wes McKinney's vbench project for python, airspeedvelocity and codespeed.
 
 Rperform is a first-of-its-kind package for detailed performance analysis of R packages.
 

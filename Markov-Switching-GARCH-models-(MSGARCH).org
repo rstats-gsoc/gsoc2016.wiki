@@ -33,9 +33,8 @@ Applicants have to be able to show that they have:
 - Good coding standards (Google’s C++ and R style guide).
 - Familiarities with GARCH type model. 
 - Familiarities with Maximum Likelihood estimation. 
-Students should show their motivation by following the points below:
-- 1) Simulate a MSGARCH model in R following Haas et al. (2014). Choose the specification you want.
-- 2) Simulate and estimate a MSGARCH model in R following Haas et al. (2014). Choose the specification you want. Write a one page text in knitr/TeX introducing MSGARCH models illustrating your code.
+Students should show their motivation by following the point below:
+-  Simulate and estimate a MSGARCH model in R following Haas et al. (2014). Choose the specification you want. Write a one page text in knitr/TeX introducing MSGARCH models illustrating your code.
 
 ** Solutions of tests
 

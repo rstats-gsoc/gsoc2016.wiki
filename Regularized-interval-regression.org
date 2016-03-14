@@ -136,8 +136,8 @@ test, then we should not approve this GSOC project.
   condition for this optimization problem. Using the arguments similar
   to the glmnet/coxnet papers, derive the coordinate descent update
   rule and a stopping criterion. Hint: for the coordinate descent update rule, take a look at
-   - [[https://www.jstatsoft.org/index.php/jss/article/view/v033i01/v33i01.pdf][glmnet paper, Hastie et al JSS]], section 3, 
-- [[https://www.jstatsoft.org/index.php/jss/article/view/v039i05/v39i05.pdf][coxnet paper, Simon et al JSS]], section 2.2 
+    - [[https://www.jstatsoft.org/index.php/jss/article/view/v033i01/v33i01.pdf][glmnet paper, Hastie et al JSS]], section 3, 
+    - [[https://www.jstatsoft.org/index.php/jss/article/view/v039i05/v39i05.pdf][coxnet paper, Simon et al JSS]], section 2.2 
 
 The reason why the papers write the quadratic estimation for the loss (\ell_Q in the papers) is because that sub-problem can be solved in closed form exactly (that is the coordinate descent update). Hint: something about the log-logistic distribution should appear in the weights.
 

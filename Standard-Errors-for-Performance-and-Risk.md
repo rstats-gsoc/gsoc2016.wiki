@@ -103,6 +103,7 @@ using Shiny would also be very interesting.
    * [ xts on Github](https://github.com/joshuaulrich/xts)
    * [quantmod on Github](https://github.com/joshuaulrich/quantmod )
    * [nse](https://r-forge.r-project.org/projects/nse/)
+   * [*Nonparametric Versus Parametric Expected Shortfall*. 2016. Martin and Zhang](http://papers.ssrn.com/sol3/papers.cfm?abstract_id=2747179)
 
 
 

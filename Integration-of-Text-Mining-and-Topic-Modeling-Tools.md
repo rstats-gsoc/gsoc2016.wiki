@@ -35,7 +35,9 @@ The expected impact in the field of linguistics, literary studies, digital histo
 
 ### Mentors
 
-Prof. Maciej Eder (Institute of Polish Language, Polish Academy of Sciences), maciejeder [at] gmail.com
+Prof. Maciej Eder (Institute of Polish Language, Polish Academy of Sciences), maciejeder [at] gmail.com.
+
+Tomasz Melcer (Department of Biomedical Engineering, Wroclaw University of Technology), liori [at] exroot.org.
 
 ### Tests
 

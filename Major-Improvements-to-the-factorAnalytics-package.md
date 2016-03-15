@@ -51,15 +51,9 @@ Investigate and implement one or more of the following:
 2. Combined linear factor models, e.g., fundamental plus statistical, etc.
 3. Multi-country risk modeling to account for currency effects
 5. Hierarchal models to map country and sector models to global models
-4. Active risk factor models (benchmark relative models)
-
-### **Potential Additional tasks:** 
-
-1. Scenario analysis
-2. Multi-country risk modeling to account for currency effects
-3. Hierarchal models to map country and sector models to global models
-4. Active risk factor models (benchmark relative models)
-5. Dynamic graphics visualization
+6. Active risk factor models (benchmark relative models)
+7. Scenario analysis
+8. Dynamic graphics visualization
 
 **Skills required:**
 

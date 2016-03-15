@@ -18,13 +18,11 @@ We want minval becomes a fully useful package for the automatic validation of ba
 Professor Dr. Andrés Pinzon
 
 Bioinformatics and Systems Biology Group
-
 Institute for Genetics, National University of Colombia
 
 Professor Dr. Janneth González
 
 Experimental and Computational Biochemistry
-
 Javeriana University
 
 #Tests

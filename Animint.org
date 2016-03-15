@@ -87,7 +87,7 @@ be selected.
 - Easy: use Animint to visualize some data from your domain of
   expertise, and upload your visualization to the web using
   =animint2gist=.
-- Medium: translate an [[http://vis.supstat.com/categories.html#animation-ref][examples of the animation package]] into an Animint. Do not do [[https://github.com/tdhock/animint/wiki/Ports-of-animation-examples][one of the examples that has already been ported]].
+- Medium: translate an [[http://vis.supstat.com/categories.html#animation-ref][examples of the animation package]] into an Animint. Do not do [[https://github.com/tdhock/animint/wiki/Ports-of-animation-examples][one of the examples that has already been ported]]. Post a link to your result on the [[https://github.com/tdhock/animint/wiki/Ports-of-animation-examples][Ports of animation examples]] page on the Animint wiki.
   - look at source code of one of the animation package functions
     e.g. grad.desc() for a demonstration of the gradient descent
     algorithm. Translate the for loops and plot() calls into code that

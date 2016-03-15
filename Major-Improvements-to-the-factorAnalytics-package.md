@@ -76,4 +76,4 @@ A successful applicant will:
 
  [Eric Zivot](http://faculty.washington.edu/ezivot/) ([@](mailto:ezivot {at} uw {dot} edu))
 
- [Doug Martin] ([@](mailto: martinrd {at} uw {dot} edu))
+ [Doug Martin] ([@](mailto:doug {at} amath {dot} washington {dot} edu))

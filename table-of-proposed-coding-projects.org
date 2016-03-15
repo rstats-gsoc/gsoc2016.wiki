@@ -33,6 +33,7 @@ Students, please look for a project that interests you in the table below. Befor
 |    | [[https://github.com/rstats-gsoc/gsoc2016/wiki/hyperSpec][`hyperSpec`]] |    |  Need student  | [[chemometrie@beleites.de][Claudia Beleites]],  [[simonfuller9@gmail.com][Simon Fuller]],  [[https://github.com/bryanhanson/][Bryan Hanson]] |    |
 |                  | [[Gap2F]]          |       |Need Student|   [[ampinzonv@unal.edu.co][Andres Pinzon]] and Silvia Restrepo                     |   |
 |                  | [[MINVAL]]          |       |Need Student|   [[ampinzonv@unal.edu.co][Andres Pinzon]] and Janneth Gonzalez                     |   |
+| Mason Gallo             | [[Visualization-of-model-hyperparameter-optimization-curves]]            |         |  Strong candidate                    |  Bernd Bischl and Lars Kotthoff                        |                  |
 
 
 Students, if you have an idea for an R package coding project that is

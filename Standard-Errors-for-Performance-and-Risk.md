@@ -145,7 +145,7 @@ Peter Carl ([@](mailto:peter {at} braverock {dot} com)) is one of the
 primary authors of these packages, and has previously mentored GSoC 
 projects.
 
-Douglas Martin ([@](mailto:martinrd {at} uw {dot} edu)) is Director of 
+Douglas Martin ([@](mailto:doug {at} amath {dot} washington {dot} edu)) is Director of 
 the Computational Finance and Risk Management program at the University 
 of Washington, and has extensive experience in evaluating robustness of 
 analytical methods.

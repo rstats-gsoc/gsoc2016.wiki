@@ -1,6 +1,6 @@
 ** Background
 
-Modeling the multivariate conditional distribution of relevant financial and economic variables is of primary importance for understanding complicated real-world problems. Examples are the spillover between returns of financial assets and important state variables such as the VIX and TED spread.  
+Modeling the univariate and multivariate conditional distribution of relevant financial and economic variables is of primary importance for understanding complicated real-world problems. Examples are the spillover between returns of financial assets and important state variables such as the VIX and TED spread.  
 
 Recently, a new class of observation driven models (Cox et al., 1981), named Generalised Autoregressive Score (GAS) models, has been proposed by  Creal et al. (2013) and Harvey (2013). GAS models are extremely flexible parametric models particularly suited to update the conditional distribution of time-dependent random variables.
 

@@ -31,8 +31,8 @@ Students, please look for a project that interests you in the table below. Befor
 
 |    | [[https://github.com/rstats-gsoc/gsoc2016/wiki/unmixR][Hyperspectral Unmixing]] |    |  Need student  | [[chemometrie@beleites.de][Claudia Beleites]],  [[simonfuller9@gmail.com][Simon Fuller]],  [[https://github.com/bryanhanson/][Bryan Hanson]] |    |
 |    | [[https://github.com/rstats-gsoc/gsoc2016/wiki/hyperSpec][`hyperSpec`]] |    |  Need student  | [[chemometrie@beleites.de][Claudia Beleites]],  [[simonfuller9@gmail.com][Simon Fuller]],  [[https://github.com/bryanhanson/][Bryan Hanson]] |    |
-|                  | [[Gap2F]]          |       |Need Student|   Andres Pinzon Velasco and Silvia Restrepo                     |   |
-|                  | [[MINVAL]]          |       |Need Student|   Andres Pinzon Velasco and Janneth Gonzalez                     |   |
+|                  | [[Gap2F]]          |       |Need Student|   [[ampinzonv@unal.edu.co]Andres Pinzon-Velasco] and Silvia Restrepo                     |   |
+|                  | [[MINVAL]]          |       |Need Student|   [[ampinzonv@unal.edu.co]Andres Pinzon-Velasco] and Janneth Gonzalez                     |   |
 
 
 Students, if you have an idea for an R package coding project that is

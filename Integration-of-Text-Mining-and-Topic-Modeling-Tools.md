@@ -55,6 +55,9 @@ Applicants should be able to solve the following tests:
 * Write a function to invoke one of the external taggers, e.g. TreeTagger of Stanford NLP Tagger (please make sure that your code is portable across operating systems);
 * Write a function to extract only nouns (or: only verbs) from a tagged (see above) text, in order to analyze it further using Topic Modeling approaches, e.g. via the package ‘mallet’.
 
+
+Link to my solution - https://github.com/dakshvar22/gsoc-R-Test
+
 ### References
 
 **Eder, M., Kestemont, M. and Rybicki, J.** (2015). Stylometry with R: a package for computational text analysis. _R Journal_, **8**(1), https://journal.r-project.org/archive/accepted/eder-rybicki-kestemont.pdf

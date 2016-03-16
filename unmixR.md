@@ -48,3 +48,4 @@ Bryan Hanson
 # Solutions of tests #
 
 Anuj Khare: [commit](https://github.com/anujkhare/unmixR/commit/c027ad20d4282a7476fda6093adf4e20a0010531)
+Anton Belov: [fully constrained predict](https://gitlab.com/AaBelov/unmixR/commit/aee29287f9fe644ba32f032f5d55e7de16715944) [unconstrained predict](https://gitlab.com/AaBelov/unmixR/compare/master...noConstrainsPredict)

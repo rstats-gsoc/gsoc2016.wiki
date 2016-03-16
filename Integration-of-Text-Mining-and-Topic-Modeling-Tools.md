@@ -56,7 +56,7 @@ Applicants should be able to solve the following tests:
 * Write a function to extract only nouns (or: only verbs) from a tagged (see above) text, in order to analyze it further using Topic Modeling approaches, e.g. via the package ‘mallet’.
 
 
-Link to my solution - https://github.com/dakshvar22/gsoc-R-Test
+
 
 ### References
 

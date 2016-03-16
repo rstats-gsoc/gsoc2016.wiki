@@ -34,7 +34,7 @@ Students, please look for a project that interests you in the table below. Befor
 |                  | [[Gap2F]]          |       |Need Student|   [[ampinzonv@unal.edu.co][Andres Pinzon]] and Silvia Restrepo                     |   |
 |                  | [[MINVAL]]          |       |Need Student|   [[ampinzonv@unal.edu.co][Andres Pinzon]] and Janneth Gonzalez                     |   |
 | Mason Gallo             | [[Visualization-of-model-hyperparameter-optimization-curves]]            |         |  Strong candidate                    |  Bernd Bischl and Lars Kotthoff                        |                  |
-
+|                  | [[cesium: R interface to cesium.js virtual globe]]            |         | need student                     | [[https://github.com/tim-salabim][Tim Appelhans]] and [[https://github.com/edzer][Edzer Pebesma]]                         | JavaScript                 |
 
 Students, if you have an idea for an R package coding project that is
 not listed above, please [[https://groups.google.com/forum/#!forum/gsoc-r][try to find mentors by posting a description

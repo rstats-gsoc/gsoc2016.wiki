@@ -16,14 +16,14 @@ Space-time data analysis is becoming ever more popular and increasingly importan
 The aims of this 3-month project include:
 
 - Extending the [existing implementation](https://github.com/environmentalinformatics-marburg/cesium) of cesium.js in R (NOTE: so far this has only been tested under Ubuntu 14.04).
-- Core functionality to enable the rendering/piping of spatio-temporal R objects (from `library(spaceime)`) in the browser/RStudio viewer. E.g. `cesium()`, `addLayer()`, `addBasemap()`, `animateTime()`
-- Ideally also implementing the rendering/passing of standard spatial classes provided by `library(sp)` and `library(raster)`.
-- Documentation of the package code using `roxygen2`.
-- Implementing a syntax that is similar to that of package `leaflet` so that users can easily switch between the two.
+- Implementing functionality that enables the rendering/piping of spatio-temporal R objects (from `library(spacetime)`) in the browser or RStudio viewer. E.g. `cesium()`, `addLayer()`, `addBasemap()`, `animateTime()`
+- Implementing the rendering/passing of standard spatial objects provided by `library(sp)` and `library(raster)`.
+- Documentating the package code, using `roxygen2`.
+- Implementing a syntax similar to that of package `leaflet` so users can easily switch between the two.
 
 ## Expected impact
 
-Visual inspection of spatial and spatio-temporal data are, unlike in other purely statistical fields, an integral component of the spatial analysis work-flow. Enabling dynamic viewing capabilities for space-time data will therefore provide enhanced analytical capabilities and will also immensely aid the presentation of such data. Furthermore, avoiding the reliance of third party software will enhance and simplify usability.
+Visual inspection of spatial and spatio-temporal data are, unlike in other purely statistical fields, an integral component of the spatial analysis work-flow. Enabling dynamic viewing capabilities for space-time data will therefore provide enhanced analytical capabilities and will also immensely aid the presentation of such data. Furthermore, avoiding the reliance on third party software will enhance and simplify usability.
 
 ## Mentors
 

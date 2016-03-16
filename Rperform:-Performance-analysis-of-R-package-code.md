@@ -8,11 +8,21 @@ This particular project will mainly deal with improving and expanding on Rperfor
 
 ## Related work
 
-**TODO** what tools exist in other languages? e.g. Wes McKinney's vbench project for python, airspeedvelocity and codespeed.
+**TODO** what tools exist in other languages? e.g. Wes McKinney's vbench project for python, airspeedvelocity and codespeed.<br>
+Tools employing visualization and version control:
+* [airspeedvelocity (asv)](https://github.com/spacetelescope/asv): A tool for benchmarking Python packages over their lifetime. The results are displayed in an interactive web frontend that requires only a basic static webserver to host.
+* [vbench](https://github.com/pydata/vbench): A lightweight Python library to catch performance regressions. It integrates with git to run performance benchmarks for every revision of source repository, persisting the results in SQLite and generating graphs with matplotlib.
+* [codespeed](https://github.com/tobami/codespeed/)
+
+Tools employing visualization:
+* [snakeviz](https://jiffyclub.github.io/snakeviz/): A browser based graphical viewer for the output of Python’s cProfile module.
+* [dotTrace (_Not open source_)](http://www.jetbrains.com/profiler/index.html): Performance profiler for .NET apps. Returns a very detailed analysis.
+* [Prophiler](https://github.com/fabfuel/prophiler): A PHP profiler & developer toolbar built for phalcon web framework. Good UI.
+
+Other examples: [stats.js](https://github.com/mrdoob/stats.js/), [benchmark](https://github.com/google/benchmark) by Google
+
 
 Rperform is a first-of-its-kind package for detailed performance analysis of R packages.
-
-**TODO** list other tools like lineprof, Rprof, Rprofmem, and explain why they are not good enough for what you want to do.
 
 Various tools are available for profiling R code such as _lineprof_, _Rprof_, _proftools_, _summaryRprof_, etc. These tools have limitations which make them unsuitable for performing relatively large-scale code performance analysis, which is required by package developers.
 

@@ -45,4 +45,3 @@ _Each project needs 2 mentors. Ideally one should be an expert R programmer with
 
 _Students, please post a link to your test results here._
 
-solution : [solution to test | venali](https://github.com/venali/gsocaspirant)

@@ -50,7 +50,6 @@ Students, please post a link to your test results here.
 https://github.com/cryptomanic/Mosaic  
 https://github.com/haleyjeppson/mosaic  
 https://github.com/Eugllena/mosaicPlot
-
 https://github.com/ShravanKarthik94/Mosaic
 
 ## References

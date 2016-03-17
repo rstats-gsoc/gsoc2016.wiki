@@ -12,7 +12,7 @@ Students, please look for a project that interests you in the table below. Befor
 | Needed    | [[Improving markovchain R package]] |         | some candidates     | G. Spedicato, C. Dutang, Sai Bagrav Yalamanchi (backup) | Rcpp, C++              |
 | Leopoldo Catania     | [[GAS package]] |         | strong candidate     | K Boudt, D Ardia     | C++              |
 | [[https://github.com/qinwf][Qin Wenfeng]]      | [[re2 regular expressions]]                 |         | strong candidate     | M Gagolewski, TD Hocking | C++              |
-|                  | [[Animint]]                                 |         | need student         | TD Hocking, C Sievert    | Javascript       |
+|                  | [[Animint]]                                 |         | potential students         | TD Hocking, C Sievert    | Javascript       |
 |                  | [[Caffe deep neural networks]]              |         | need mentors         |                          | C++              |
 | Malith Jayaweera | [[postCP change-point detection]]           |         | potential student    | G Nuel, G Rigaill        | C++              |
 |                  | [[file:Regularized-interval-regression.org][Regularized interval regression]]         |         | need mentor, student | TD Hocking               | FORTRAN/C        |

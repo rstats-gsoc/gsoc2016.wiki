@@ -196,3 +196,7 @@ good use of indexes.
 ** Solutions of tests
 
 Students, please post a link to your test results here.
+
+*** Balázs Dukai
+
+[[https://github.com/balazsdukai/rpostgisLT_test/blob/master/test.R][https://github.com/balazsdukai/rpostgisLT_test/blob/master/test.R]]

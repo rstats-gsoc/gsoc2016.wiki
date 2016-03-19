@@ -201,5 +201,6 @@ Students, please post a link to your test results here.
 
 [[https://github.com/balazsdukai/rpostgisLT_test/blob/master/test.R][https://github.com/balazsdukai/rpostgisLT_test/blob/master/test.R]]
 
-[[Shivam Rana][https://github.com/TrigonaMinima/rpostgisLT-tests]]
+*** Shivam Rana  
+[[https://github.com/TrigonaMinima/rpostgisLT-tests][https://github.com/TrigonaMinima/rpostgisLT-tests]]
 

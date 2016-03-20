@@ -28,7 +28,7 @@ Please contact Meng Li <meng.li@stat.duke.edu> and another mentor TBD.
 
 Students, please post a link to your test results here.
 
-Abhinav Agarwal [commit](https://github.com/aagarwal-gtr/bayesBDTask)
+Abhinav Agarwal [[https://github.com/aagarwal-gtr/bayesBDTask][repo]]
 
 ** Reference 
 

@@ -30,6 +30,6 @@ Students, please post a link to your test results here.
 
 ** Reference 
 
-Li, M. and Ghosal, S.(2015). Bayesian Detection of Image Boundaries <http://arxiv.org/abs/1508.05847>. 
+Li, M. and Ghosal, S.(2015). [[http://arxiv.org/abs/1508.05847]][[Bayesian Detection of Image Boundaries]]. 
 
-Li, M. (2015), BayesBD<https://cran.r-project.org/web/packages/BayesBD/index.html>, R package for Bayesian boundary detection in images using Gaussian process priors. 
+Li, M. (2015), [[https://cran.r-project.org/web/packages/BayesBD/index.html]][[BayesBD]], R package for Bayesian boundary detection in images using Gaussian process priors. 

@@ -9,7 +9,7 @@ There are not many R packages on boundary detection. As an exception, the R pack
 
 ** Details of your coding project
 
-The main reference is the paper `http://arxiv.org/abs/1508.05847`. The potential students are expected to write efficient code in C/C++ to improve the associated R package `BayesBD`. There are two main functions: `BayesBD` to turn noisy observations to detected boundary, and `visualBD` to visualize the estimation procedure. Testing and documentation are of course required to help popularize this approach. In addition, students can find other competing approaches to make this package more comprehensive 
+The main reference is the paper in the Reference. The potential students are expected to write efficient code in C/C++ to improve the associated R package `BayesBD`. There are two main functions: `BayesBD` to turn noisy observations to detected boundary, and `visualBD` to visualize the estimation procedure. Testing and documentation are of course required to help popularize this approach. In addition, students can find other competing approaches to make this package more comprehensive 
 
 ** Expected impact
 
@@ -30,4 +30,4 @@ Students, please post a link to your test results here.
 
 ** Reference 
 
-Li, M. and Ghosal, S.(2015). Bayesian Detection of Image Boundaries <http://arxiv.org/abs/1508.05847>. arXiv 1508.05847
+Li, M. and Ghosal, S.(2015). Bayesian Detection of Image Boundaries <http://arxiv.org/abs/1508.05847>. 

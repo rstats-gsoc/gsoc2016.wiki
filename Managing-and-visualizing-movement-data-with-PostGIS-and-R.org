@@ -125,13 +125,15 @@ The student will be mentored by three experts:
   extensive knowledge of R, in particular in the context of movement
   ecology. 
 
-- David Bucklin is a geographer specialized in spatial technologies
+- David Bucklin ([[mailto:dbucklin@ufl.edu][dbucklin@ufl.edu]])
+  is a geographer specialized in spatial technologies
   (GIS, remote sensing, and GPS), with an emphasis on their
   application in conservation biology and ecology; he is an expert in
   spatial databases and spatial data management, and develops tools
   and techniques for geo-processing workflows.
 
-- Clement Calenge is a biometrician at the intersection of three
+- Clement Calenge ([[mailto:clement.calenge@oncfs.gouv.fr][clement.calenge@oncfs.gouv.fr]]) 
+  is a biometrician at the intersection of three
   scientific domains: biology, statistics and computer science. He
   developed the =adehabitat= suite to provide adequate mathematical
   models and statistical methods to analyse biological data

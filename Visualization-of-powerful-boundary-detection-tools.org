@@ -27,3 +27,7 @@ Please contact Meng Li <meng.li@stat.duke.edu> and another mentor TBD.
 ** Solutions of tests
 
 Students, please post a link to your test results here.
+
+** Reference 
+
+Li, M. and Ghosal, S.(2015). Bayesian Detection of Image Boundaries. arXiv 1508.05847

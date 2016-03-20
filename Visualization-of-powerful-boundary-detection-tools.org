@@ -13,7 +13,7 @@ The main reference is the paper `http://arxiv.org/abs/1508.05847`. The potential
 
 ** Expected impact
 
-Visualization of an advanced statistical method is critical to make the ``outsiders" to actually use it, which also popularizes the usage of `R`. By using the existing package as a benchmark, this will be an encouraging story of how a professional improvement can bring to the `R` community. 
+Visualization of an advanced statistical method is critical to make the "outsiders" to actually use it, which also popularizes the usage of `R`. By using the existing package as a benchmark, this will be an encouraging story of how a professional improvement can bring to the `R` community. 
 
 
 ** Mentors

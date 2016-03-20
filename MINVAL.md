@@ -32,4 +32,11 @@ Medium: extract all mass unbalanced reactions from the ‘glugln’ dataset.
 
 Hard: write a function to compute the formal charge of a compound charge = VE - NE -BE2
 
+#Solutions to Tests
+## [Shrenik Jain](http://github.com/shrenikjain38)
 
+[Test 2](https://github.com/shrenikjain38/Minval_tests/blob/master/Task2.R)
+
+[Test 3](https://github.com/shrenikjain38/minval/blob/master/R/formal.charge.R)
+
+[Additional feature](https://github.com/shrenikjain38/minval/blob/master/R/all.unbalanced.R)

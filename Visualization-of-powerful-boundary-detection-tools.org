@@ -30,7 +30,7 @@ Students, please post a link to your test results here.
 
 Abhinav Agarwal [[https://github.com/aagarwal-gtr/bayesBDTask][repo]]
 
-https://github.com/rohan-singh/test_bayesBD
+Rohan [[https://github.com/rohan-singh/test_bayesBD][test_BayesBD]]
 
 ** Reference 
 

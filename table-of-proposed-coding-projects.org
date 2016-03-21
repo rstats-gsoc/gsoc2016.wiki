@@ -9,7 +9,7 @@ Students, please look for a project that interests you in the table below. Befor
 |                  | [[spatula: a sane, user centric (in the mental model sense) spatial operations package for R]]          |       |                      |   Bob Rudis, Bhaskar Karambelkar                      |   Rcpp/C/C++       |
 
 | Keven Bluteau    | [[Markov Switching GARCH models (MSGARCH)]] |         | strong candidate     | D Ardia, K Boudt         | C++              |
-| Needed    | [[Improving markovchain R package]] |         | some candidates     | G. Spedicato, C. Dutang, Sai Bagrav Yalamanchi (backup) | Rcpp, C++              |
+| Deepak Yadav    | [[Improving markovchain R package]] |         | some candidates     | G. Spedicato, C. Dutang, Sai Bagrav Yalamanchi (backup) | Rcpp, C++              |
 | Leopoldo Catania     | [[GAS package]] |         | strong candidate     | K Boudt, D Ardia     | C++              |
 | [[https://github.com/qinwf][Qin Wenfeng]]      | [[re2 regular expressions]]                 |         | strong candidate     | M Gagolewski, TD Hocking | C++              |
 |                  | [[Animint]]                                 |         | potential students         | TD Hocking, C Sievert    | Javascript       |

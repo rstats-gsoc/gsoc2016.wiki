@@ -81,12 +81,13 @@ The basic workflow will involve:
    =pgltraj='s;
 
 3. Writing functions for seamless transitioning between in-database
-   =pgltraj= and in-R =ltraj=, which will allow =pgltraj= objects to
-   access the full functionality of the =adehabitat= suite.
+   =pgltraj= and in-R =ltraj= (and vice versa), which will allow =pgltraj= objects to
+   access the full functionality of the =adehabitat= suite, and =ltraj= 
+   objects to be consistently stored in PostGIS.
 
 This package (=rpostgisLT=) will thus require R functions that do a
 one-time "installation" on a PostgreSQL database in R, setting up the
-new PostgreSQL data structure for storing =pgltraj=s and their
+new PostgreSQL data structure for storing =pgltraj= and their
 ancilliary information (either from in-database or from an existing
 =ltraj=). This will involve significant SQL and PL/pgSQL programming in
 addition to R, and can take advantage of the PostGIS =geography= data

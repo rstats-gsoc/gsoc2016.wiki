@@ -208,5 +208,5 @@ Students, please post a link to your test results here.
 [[https://github.com/TrigonaMinima/rpostgisLT-tests][https://github.com/TrigonaMinima/rpostgisLT-tests]]
 
 *** Nistara Randhawa
-[[https://github.com/nistara/gsoc2016_movement/blob/master/gsoc_nistara.R]][https://github.com/nistara/gsoc2016_movement/blob/master/gsoc_nistara.R]
+[[https://github.com/nistara/gsoc2016_movement/blob/master/gsoc_nistara.R][https://github.com/nistara/gsoc2016_movement/blob/master/gsoc_nistara.R]]
 

@@ -32,6 +32,8 @@ Abhinav Agarwal [[https://github.com/aagarwal-gtr/bayesBDTask][repo]]
 
 Rohan [[https://github.com/rohan-singh/test_bayesBD][test_BayesBD]]
 
+Mainak Mandal [[https://mainak_mandal@bitbucket.org/mainak_mandal/gsoc-2016.git]]
+
 ** Reference 
 
 Li, M. and Ghosal, S.(2015). [[http://arxiv.org/abs/1508.05847][Bayesian Detection of Image Boundaries]]. 

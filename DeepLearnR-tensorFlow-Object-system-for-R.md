@@ -43,5 +43,6 @@ _Each project needs 2 mentors. Ideally one should be an expert R programmer with
 
 ## Solutions of tests
 
-_Students, please post a link to your test results here._
-
+### Piotr Przetacznik @pprzetacznik
+* https://github.com/pprzetacznik/Tensorflow-example/blob/master/deepLearnR_usage.ipynb - some examples
+* https://github.com/pprzetacznik/pythonTestPackage - sample R package

@@ -30,7 +30,7 @@ With a single line of code, this will allow R users to look at multiple time ser
 
 ## Mentors
 
-Once you have a solution to the medium or/and the hard problem, please get in touch with [Dianne Cook](https://github.com/dicook) and [Ryan Hafen](https://github.com/rhafen).
+Once you have a solution to the medium or/and the hard problem, please get in touch with [Dianne Cook](https://github.com/dicook) and [Ryan Hafen](https://github.com/hafen).
 
 ## Tests
 

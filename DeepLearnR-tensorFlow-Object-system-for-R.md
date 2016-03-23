@@ -17,6 +17,7 @@ Interfaces to scalable deep learning frameworks is an essential capability to th
 ## Mentors
 
 Krishna Sankar ([@](mailto:ksankar42 {at} gmail {dot} com))
+Billy Vreeland ([@](mailto:billyvreeland {at} gmail {dot} com)
 
 _Each project needs 2 mentors. Ideally one should be an expert R programmer with previous package development experience, and the other can be a domain expert in some other field or application area (optimization, bioinformatics, machine learning, data viz, etc)._
 

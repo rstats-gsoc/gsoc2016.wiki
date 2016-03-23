@@ -211,4 +211,4 @@ Students, please post a link to your test results here.
 [[https://github.com/nistara/gsoc2016_movement/blob/master/gsoc_nistara.R][https://github.com/nistara/gsoc2016_movement/blob/master/gsoc_nistara.R]]
 
 *** Yujiao Li
-https://github.com/liyujiao1026/gsoc2016/blob/master/Yujiao_gsoc.R
+[https://github.com/liyujiao1026/gsoc2016/blob/master/Yujiao_gsoc.R]

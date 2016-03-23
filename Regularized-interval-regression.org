@@ -105,9 +105,16 @@ class of models that is not yet possible in R.
 ** Mentors
 
 - Toby Dylan Hocking <tdhock5@gmail.com> proposed this project, would be a user of this package, and could mentor. 
+- Need a co-mentor with experience implementing convex optimization algorithms! Students, if you are interested in this project, then you need to find another mentor! To find another mentor, try emailing the authors of the articles referenced above.
 - Noah Simon <nrsimon@u.washington.edu> implemented the elastic net for the Cox model, and said he could help out informally, but he can NOT commit to formal co-mentoring.
 - Trevor Hastie <hastie@stanford.edu> maintains glmnet but said that he is too busy to mentor.
-- Need a co-mentor with experience implementing convex optimization algorithms! Students, if you are interested in this project, then you need to find another mentor! Maybe email the authors of the articles referenced above? Terry M Therneau <therneau.terry@mayo.edu> maintains survival
+- Terry M Therneau <therneau.terry@mayo.edu> maintains survival and said he is too busy to mentor, but he gave us the following advice:
+
+For creating code like this, I would recommend using the overall structure of the survreg routine for the "normal" part of the likelihood.  This allows for a large number of distributions.  By this I mean use of the "survreg.distributions" object to lay out the likelihood.  The math framework follows chapter 2 of Kalbfleisch and Prentice, "The statistical analysis of failure time data". Sections 6.7-6.9 of [[http://cbio.ensmp.fr/~thocking/survival.pdf][the survival package manual]] contain the gradient computations and may be useful.
+
+You are free to make use of any portions or code from my package, without license or attribution.  In particular use the front part that handles the formula.  There is no good reason to write a new R routine which forces users to pre-create their own X matrix, unless your goal is to have very few users.  The central portion of the maximization will need to be completely different than mine, of course, due to the penalty. 
+
+For the gbm package, which I'm currently advising wrt survival, the first derivative of the loglik can be written as X'm where "m" is a residual, and is the partial of the loglik with respect to eta (see page 81 of [[http://cbio.ensmp.fr/~thocking/survival.pdf][the survival package manual]]).  For ordinary linear regression m is the ordinary residual, for a Cox model it is the martingale residual, etc.  The maximizer only needs m and the loglik in order to adapt it to a new distribution.  I suspect that same might be true for coordinatewise descent, or something similar.
 
 ** Tests
 

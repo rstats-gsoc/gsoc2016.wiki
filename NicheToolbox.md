@@ -40,8 +40,8 @@ To get familiar with R the application will allow the users to see the code that
 
 ## Mentors
 
-- Vijay Barve 
-- Narayani Barve
+- [Vijay Barve](https://github.com/vijaybarve) 
+- [Narayani Barve] (https://github.com/narayanibarve)
 - Jorge Soberon
 
 

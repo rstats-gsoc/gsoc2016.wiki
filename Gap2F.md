@@ -63,4 +63,4 @@ Hard: Load the glycolysis file and identify which functions produce H2O as produ
 
 # Solution of tests
 *** Rudolfs Petrovs
-[[https://github.com/rp08026/Gap2F_tests/edit/master/README.md][https://github.com/rp08026/Gap2F_tests/edit/master/README.md]]
+[https://github.com/rp08026/Gap2F_tests/edit/master/README.md]

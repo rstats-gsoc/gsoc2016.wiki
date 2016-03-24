@@ -16,7 +16,7 @@ Finally in order to make the process of niche modeling transparent, the applicat
 - [dismo](https://cran.r-project.org/web/packages/dismo/index.html)
 
 Although the above packages have many functionalities related to the species distribution modeling process, their potential have not been exploited because they don’t provide a graphical user interface (GUI) that would allow people not familiar with coding in R use them directly. NicheToolBox will be a shiny application with a friendly user interface which will allow the users to get and curate biodiversity data,  make niche models and evaluate them on a transparent and reproducible way because it will have a workflow with the code that reproduces the analysis that they made inside the GUI; this will help the users with no coding experience to get familiar with R and exploit the functionalities of the other R packages that NicheToolBox will import for building models. 
-It should be noted that there are some missing functionalities that the above packages doesn't have; some of them are the ability to do niche models using the ellipsoid model framework, the option curate biodiversity data using leaflet maps and an easy way to explore and visualize the environmental niche space.
+It should be noted that there are some missing functionalities that the above packages do not have; some of them are the ability to do niche models using the ellipsoid model framework, the option to curate biodiversity data using leaflet maps and an easy way to explore and visualize the environmental niche space.
 
 
 ## Details of your coding project

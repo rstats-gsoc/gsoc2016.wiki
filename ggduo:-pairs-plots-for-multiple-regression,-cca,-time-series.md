@@ -36,8 +36,9 @@ Once you have a solution to the medium or/and the hard problem, please get in to
 
 Several tests that potential students can do to demonstrate their capabilities for this particular project. Please modify the suggestions below to make them specific for your project.
 - Easy: Install the [GGally package](https://github.com/ggobi/ggally) from github (you might have to install the devtools package first). Run one of the examples, put the chart in a knitr/Rmarkdown document and write a paragraph to explain the chart.
-- Medium: Merge two ggmatrix objects, and produce a new ggmatrix object. A regular ggmatrix object added to a 'upper only' ggmatrix should produce a new ggmatrix like the first plot matrix, but with the upper triangle stomped by the second plot matrix.
-- Hard: Present all ggmatrix objects as a facetted ggplot object, rather than an ad hoc print. Make a pairs plot of the 4 variable iris data with strip labels at the top and side to illustrate that it is accomplished.
+- Medium: Make a new correlation plot that can be used in ggpairs.  The plot function should change background color depending on the correlation value, the regular background and grid should be removed from the plot.
+- Hard: Make a function that prints the legend of a ggplot2 object.  Display the results in a knitr/Rmarkdown document.
+- Hard: All documents should be vignettes in a small package that depends upon GGally.  The R code necessary will be located in the R directory and documented.
 
 ## Solutions of tests
 

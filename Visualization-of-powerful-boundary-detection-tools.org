@@ -18,7 +18,7 @@ Visualization of an advanced statistical method is critical to make the "outside
 
 ** Mentors
 
-Please contact Meng Li <meng.li@stat.duke.edu> and another mentor TBD. 
+Please contact Meng Li <meng.li@stat.duke.edu> and Vijay Barve <http://vijaybarve.net/>. 
 
 ** Tests
 

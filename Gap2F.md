@@ -62,5 +62,5 @@ Medium: Load the glycolysis file and identify which functions requires H2O. http
 Hard: Load the glycolysis file and identify which functions produce H2O as product.
 
 # Solution of tests
-Rudolfs Petrovs
+*** Rudolfs Petrovs
 [[https://github.com/rp08026/Gap2F_tests/edit/master/README.md][https://github.com/rp08026/Gap2F_tests/edit/master/README.md]]

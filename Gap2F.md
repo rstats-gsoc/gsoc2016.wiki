@@ -60,3 +60,7 @@ Easy: Install sybil, sybilSBML and RbioRXN from CRAN.
 Medium: Load the glycolysis file and identify which functions requires H2O. https://gist.github.com/ampinzonv/c763c7a9d147aecec721
 
 Hard: Load the glycolysis file and identify which functions produce H2O as product.
+
+# Solution of tests
+Rudolfs Petrovs
+[[https://github.com/rp08026/Gap2F_tests/edit/master/README.md][https://github.com/rp08026/Gap2F_tests/edit/master/README.md]]

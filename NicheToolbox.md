@@ -51,11 +51,12 @@ Write a shiny script to display species occurrence data obtained from a GBIF or 
 
 ## Solutions of tests
 
-Shiny Application to download GBIF data and explore georeferenced records in geographic and environmental spaces (it uses leaflet maps and shinyRGL to explore the n-dimensional environmental space). 
+Luis Osorio:
+- Shiny Application to download GBIF data and explore georeferenced records in geographic and environmental spaces (it uses leaflet maps and shinyRGL to explore the n-dimensional environmental space). 
 
 https://www.dropbox.com/sh/4uumqql1x7vj14w/AABvHlgxXSmD2pbs6OlK6qhXa?dl=0
 
-The Following is the link to the app hosted on a server
+- The Following is the link to the app hosted on a server
 
 http://shiny.conabio.gob.mx:3838/biodiversity_visualizations/
 

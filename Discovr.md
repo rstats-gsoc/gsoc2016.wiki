@@ -1,5 +1,5 @@
 ## Background
-One of the main reasons for the recent increase of R’s popularity the fast, efficient and intuitive way to work with datasets. Looking at the workflow of R data scientists, almost 50% of the work consists of data exploration tasks (featured at r-bloggers, http://www.wsj.com/articles/what-data-scientists-do-all-day-at-work-1457921541).
+One of the main reasons for the recent increase of R’s popularity is the fast, efficient and intuitive way to work with datasets. Looking at the workflow of R data scientists, almost 50% of the work consists of data exploration tasks (featured at r-bloggers, http://www.wsj.com/articles/what-data-scientists-do-all-day-at-work-1457921541).
 
 While the number of packages for various statistical tests increased over the years, R developers often follow their habits and use the very same statistical analysis techniques for every dataset. Here we propose a new package called discovr to increase the number of considered statistical techniques and to reduce the trial and error approach during the data exploration and analysis.
 

@@ -47,3 +47,5 @@ _Each project needs 2 mentors. Ideally one should be an expert R programmer with
 1. Piotr Przetacznik @pprzetacznik
   * https://github.com/pprzetacznik/Tensorflow-example/blob/master/deepLearnR_usage.ipynb - some examples
   * https://github.com/pprzetacznik/pythonTestPackage - sample R package
+2. Venali Sonone
+  * https://github.com/venali/test

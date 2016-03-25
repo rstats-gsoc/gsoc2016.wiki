@@ -31,6 +31,8 @@ Applicants should have:
 
 Implement a simple visualization that plots the points on an optimization path with respect to the achieved performance. The [`mlr` tutorial](https://mlr-org.github.io/mlr-tutorial/devel/html/tune/index.html) gives details on how to get started.
 
+[Visualizing Hyperparameter Optimization by Mason](https://github.com/MasonGallo/model-optimization/blob/master/hyperparam_opt/visualising_hyperparameter_optimization.md)
+
 # Mentors
 
 Bernd Bischl (bernd_bischl@gmx.net) is one of the primary author of mlr and ParamHelpers and has mentored for GSoC before.

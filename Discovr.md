@@ -22,9 +22,9 @@ As example, lets have a closer look at linear fittings: The 6 most often tested 
 
 * 	normal distributed data
 * 	heteroscedasticity or homoscedasticity
-* 	correlations between the dependend variabl •es
-*	outliers and their effect (cooks distance•)
-* 	zero-inflati •on
+* 	correlations between the dependend variables
+*	outliers and their effect (cooks distance)
+* 	zero-inflation
 *	significance of the estimated fitting parameters
 
 The all these tests, will then accompany for the quality score, and indicate whether a linear fitting is viable or not.

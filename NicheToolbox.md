@@ -1,4 +1,4 @@
-## NicheToolbox: From accessing biodiversity data to evaluating species distribution models in GUI using R and Shiny.
+## NicheToolbox: From accessing biodiversity data to evaluating species distribution models in GUI using R and shiny.
 
 ## Background
 

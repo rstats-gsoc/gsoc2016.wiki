@@ -27,7 +27,7 @@ As example, lets have a closer look at linear fittings: The 6 most often tested 
 * 	zero-inflation
 *	significance of the estimated fitting parameters
 
-The all these tests, will then accompany for the quality score, and indicate whether a linear fitting is viable or not.
+All these tests, will then accompany for the quality score, and indicate whether a linear fitting is viable or not.
 Additionally to the d3 heatmap, all those test scores and underlying tests can also be accessed via the command line, such as discovrVariable$LF (for just the linear fitting).
 
 _Timeplan:_ During the 3 Months, the first version of the discovr package will created and the CRAN documentation written. This first version will include a test for the 10 most used statistical techniques to analyse datasets. Those techniques will span frequental statistics (different correlation analysis, nls, glm) aswell as bayes statistics (random forrest).

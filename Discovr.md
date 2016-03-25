@@ -45,7 +45,7 @@ The second user group consists of experianced R users that know almost all stati
 
 ##Mentors
 
-Prof. Dr. R. Brock (email: Roland.Brock@radboudumc.nl). Prof. Brock is the head of Department of Biochemistry at the RIMLS Nijmegen with years of experience in scientific analysis. 
+Prof. Dr. R. Brock (email: Roland.Brock@radboudumc.nl). Prof. Brock is the head of the Department of Biochemistry at the RIMLS Nijmegen with years of experience in scientific analysis. 
 Drs. S. Schmidt (mail: Samuel.Schmidt@radboudumc.nl). Drs. Schmidt is an expert in the scientific data analysis in R.  
 
 ##Experience

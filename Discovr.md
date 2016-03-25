@@ -17,7 +17,7 @@ discovr(x, data = dataframe, options = c(xyz))
 As input data, discovr accepts data.frames and data.tables.
 The first parameter (here x), represents one or multiple (with c(x,y)) explanatory variables. If no parameter is given here, it will perform the analysis the dataset independently of any explanatory variable, such as correlations and what the data distribution is (normal distribution etc.).
 
-_Output:_ The discovr package will have an interactive D3 heatmap integrated, which will indicate a quality score for different statistical methods. It will thereby also indicate why a specific statistical method was rated as not viable:
+_Output:_ The discovr package will have an interactive D3 heatmap (http://rpubs.com/jcheng/mtcars-heatmap) integrated, which will indicate a quality score for different statistical methods. It will thereby also indicate why a specific statistical method was rated as not viable:
 As example, lets have a closer look at linear fittings: The 6 most often tested indicators for linear fits are:
 
 * 	normal distributed data
@@ -28,7 +28,7 @@ As example, lets have a closer look at linear fittings: The 6 most often tested 
 *	significance of the estimated fitting parameters
 
 The all these tests, will then accompany for the quality score, and indicate whether a linear fitting is viable or not.
-Additionally tot he d3 heatmap, all those test scores and underlying tests can also be accessed via the command line, such as discovrVariable$LF (for just the linear fitting).
+Additionally to the d3 heatmap, all those test scores and underlying tests can also be accessed via the command line, such as discovrVariable$LF (for just the linear fitting).
 
 _Timeplan:_ During the 3 Months, the first version of the discovr package will created and the CRAN documentation written. This first version will include a test for the 10 most used statistical techniques to analyse datasets. Those techniques will span frequental statistics (different correlation analysis, nls, glm) aswell as bayes statistics (random forrest).
 

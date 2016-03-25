@@ -32,7 +32,7 @@ Additionally to the d3 heatmap, all those test scores and underlying tests can a
 
 _Timeplan:_ During the 3 Months, the first version of the discovr package will created and the CRAN documentation written. This first version will include a test for the 10 most used statistical techniques to analyse datasets. Those techniques will span frequental statistics (different correlation analysis, nls, glm) aswell as bayes statistics (random forrest).
 
-* 	1st month:  Explore statistical backgrounds of the integrated statistical methods working out an user friendly and efficient package input syntax.
+* 	1st month:  Explore statistical backgrounds of the integrated statistical methods and working out an user friendly and efficient package input syntax.
 * 	2nd month: Integration of the statistical method tests.
 * 	3rd month: Integrating the interactive d3 heatmap and the package output and starting to write the CRAN package documentation.
 

@@ -42,7 +42,12 @@ Several tests that potential students can do to demonstrate their capabilities f
 
 ## Solutions of tests
 
-Student should post a link of test results here.  
+### [Schloerke Solution Github Repo](https://github.com/schloerke/gsoc-ggduo-test)
+
+### Links to vignettes
+* [Easy Test](https://schloerke.github.io/gsoc-ggduo-test/easy_test.html)
+* [Medium Test](https://schloerke.github.io/gsoc-ggduo-test/medium_test.html)
+* [Hard Test](https://schloerke.github.io/gsoc-ggduo-test/hard_test.html)
 
 ## References
 

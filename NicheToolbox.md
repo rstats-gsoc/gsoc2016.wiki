@@ -35,7 +35,7 @@ The project will be divided in 4 stages, in all stage the student will develop t
 
 ## Expected impact
 
-Due to the discover of the large range of potential applications (like conservation decision making, study the impacts of human activities on biodiversity, effects of climate change on species distributions) of knowing where does a species live, the use of species distribution models has grown in almost an exponential rate; each year more and more scientific papers that use this kind of models are been published. As a result of the above, a couple of specialized R packages has been released (see related work section) but they have not been exploited because many distribution modelers are used to work on GUI environments.  `NicheToolBox` pretends to bring the users with no coding experience an easy way to use the functionalities of that R packages by providing them an friendly graphical user interface where they can do many of the analysis needed to build a species distribution model. 
+Due to the discover of the large range of potential applications (like conservation decision making, study the impacts of human activities on biodiversity, effects of climate change on species distributions) of knowing where does a species live, the use of species distribution models has grown in almost an exponential rate; each year more and more scientific papers that use this kind of models are been published (see Guisan et al. 2013). As a result of the above, a couple of specialized R packages has been released (see related work section) but they have not been exploited because many distribution modelers are used to work on GUI environments.  `NicheToolBox` pretends to bring the users with no coding experience an easy way to use the functionalities of that R packages by providing them an friendly graphical user interface where they can do many of the analysis needed to build a species distribution model. 
 To get familiar with R the application will allow the users to see the code that generates the analysis that they did inside the application. With this we hope to gain more R users.	
 
 ## Mentors
@@ -62,6 +62,7 @@ http://shiny.conabio.gob.mx:3838/biodiversity_visualizations/
 ## References
 
 - Fielding AH and Bell F. (1997) A review of methods for the assessment of prediction errors in conservation presence/absence models. Environmental Conservation 24(1):38–49 
+- Guisan et, al. (2013) Predicting species distributions for conservation decisions. Ecology Letters 16:1424–1435
 - Peterson AT (2003) Predicting the geography of species' invasions via ecological niche modeling. Quarterly Review of Biology 78:419-433
 - Peterson AT, Papes M., Soberon J. (2008) Rethinking receiver operating characteristic analysis applications in ecological niche modeling. Ecological modeling 213:63–72
 - Peterson AT, Vieglais DA (2001) Predicting species invasions using ecological niche modeling: New approaches from bioinformatics attack a pressing problem. Bioscience 51:363-371

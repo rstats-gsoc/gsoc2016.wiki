@@ -105,7 +105,7 @@ class of models that is not yet possible in R.
 ** Mentors
 
 - Toby Dylan Hocking <tdhock5@gmail.com> proposed this project, would be a user of this package, and could mentor. 
-- Jelle Goeman <jelle.goeman@radboudumc.nl> maintains the penalized package and can co-mentor.
+- Jelle Goeman <j.j.goeman@lumc.nl> maintains the penalized package and can co-mentor.
 
 ** Non-mentors
 

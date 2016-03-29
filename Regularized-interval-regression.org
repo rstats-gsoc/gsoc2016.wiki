@@ -105,7 +105,12 @@ class of models that is not yet possible in R.
 ** Mentors
 
 - Toby Dylan Hocking <tdhock5@gmail.com> proposed this project, would be a user of this package, and could mentor. 
-- Need a co-mentor with experience implementing convex optimization algorithms! Students, if you are interested in this project, then you need to find another mentor! To find another mentor, try emailing the authors of the articles referenced above.
+- Jelle Goeman <jelle.goeman@radboudumc.nl> maintains the penalized package and can co-mentor.
+
+** Non-mentors
+
+Please do not bother the following people, who have already said they are too busy to co-mentor this project.
+
 - Noah Simon <nrsimon@u.washington.edu> implemented the elastic net for the Cox model, and said he could help out informally, but he can NOT commit to formal co-mentoring.
 - Trevor Hastie <hastie@stanford.edu> maintains glmnet but said that he is too busy to mentor.
 - Terry M Therneau <therneau.terry@mayo.edu> maintains survival and said he is too busy to mentor, but he gave us the following advice:

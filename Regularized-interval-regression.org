@@ -156,4 +156,6 @@ The reason why the papers write the quadratic estimation for the loss (\ell_Q in
 ** Solutions of tests
 
 Students, please post a link to your test results here.
--[[https://github.com/aledebez/gsoc2016_test.git]]
+
+- [[https://github.com/aledebez/gsoc2016_test]]
+- [[https://github.com/anujkhare/aft]]

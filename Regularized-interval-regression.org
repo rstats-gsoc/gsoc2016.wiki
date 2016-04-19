@@ -20,7 +20,7 @@ automatically ignore those which are un-informative (do not help
 predicting survival time). Several papers describe L1 regularized AFT
 models for semi-parametric AFT models (these models predict a risk score but do not directly output a predicted survival time)
 - [[http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.80.9351&rep=rep1&type=pdf][Tech report on L1 regularization for AFT models, Huang et al 2005]].
-- [[http://www.ncbi.nlm.nih.gov/pmc/articles/PMC3073158/][PubMed article on L1 regularization for AFT models, Cai et al 2011]].
+- [[http://www.ncbi.nlm.nih.gov/pmc/articles/PMC3073158/][PubMed article on L1 regularization for AFT models, Cai et al 2011]] (tcai.hsph@gmail.com verified that this model predicts a risk score but NOT survival time).
 
 Interval regression (or interval censoring) is a generalization in
 which any kind of interval is an acceptable output in the training

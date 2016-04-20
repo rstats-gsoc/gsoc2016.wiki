@@ -25,7 +25,7 @@ models for AFT models
 
 Interval regression (or interval censoring) is a generalization in
 which any kind of interval is an acceptable output in the training
-data. Any real-valued or positive-valued probability distribution may be used to model the outputs (e.g. normal or logistic if output is real-valued, log-normal or log-logistic if output is positive-valued like a survival time). For more details read [[https://github.com/tdhock/aft-poster][this 1-page explanation of un-regularized AFT models]].
+data. Any real-valued or positive-valued probability distribution may be used to model the outputs (e.g. normal or logistic if output is real-valued, log-normal or log-logistic if output is positive-valued like a survival time). For more details read [[https://github.com/tdhock/aft-poster][this 1-page explanation of un-regularized parametric AFT models]].
 
 | output           | interval       | likelihood                       | censoring |
 |------------------+----------------+----------------------------------+-----------|

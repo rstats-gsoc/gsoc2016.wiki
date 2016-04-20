@@ -40,8 +40,7 @@ functions for detecting [[http://jmlr.org/proceedings/papers/v28/hocking13.html]
 
 ** Related R packages
 
-- [[http://www.inside-r.org/node/220831][AdapEnetClass::WEnetCC.aft]] ([[http://arxiv.org/abs/1312.2079][arXiv paper]]) fits a model with AFT loss
-  and elastic net regularization.
+- [[http://www.inside-r.org/node/220831][AdapEnetClass::WEnetCC.aft]] ([[http://arxiv.org/abs/1312.2079][arXiv paper]]) fits two different models, both with AFT weighted square loss and elastic net regularization.
 - [[https://cran.r-project.org/web/packages/glmnet/index.html][glmnet]] fits models for elastic net regularization with several loss
   functions, but neither AFT nor interval regression losses are
   supported.

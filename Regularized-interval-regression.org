@@ -18,7 +18,7 @@ predicted survival time. L1 regularized AFT models are of interest
 when there are many input variables and we would like the model to
 automatically ignore those which are un-informative (do not help
 predicting survival time). Several papers describe L1 regularized AFT
-models for AFT models
+models
 
 - [[http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.80.9351&rep=rep1&type=pdf][L1 regularization for an AFT model with a weighted square loss function, Huang et al 2005]] jian-huang@uiowa.edu writes "The AFT model is really just a linear regression model, except that the response is a transformation of the survival time (usually a log transform) and the response is usually subject to censoring. Given the values of the predictors, the output is just (transformed) survival time. So it can be used for predicting survival times."
 - [[http://www.ncbi.nlm.nih.gov/pmc/articles/PMC3073158/][L1 regularization for an AFT model with a pairwise loss function, Cai et al 2011]] tcai.hsph@gmail.com writes "we only provide regression coefficients and do not provide actual predicted survival although it could be derived from the model by first estimating the residual distribution as in the standard AFT model."

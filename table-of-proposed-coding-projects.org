@@ -18,7 +18,7 @@ Students, please look for a project that interests you in the table below. Befor
 |                  | [[file:Regularized-interval-regression.org][Regularized interval regression]]         |         | need mentor, student | TD Hocking               | FORTRAN/C        |
 | [[https://github.com/ziyeqinghan][Yuqi Li]]                 | [[Deep learning with mxnet]]         |   [[https://github.com/ziyeqinghan/mxnet][mxnet]]      | started coding         | Qiang Kou,Yuan Tang| C++              |
 | Venali Sonone | [[DeepLearnR tensorFlow Object system for R]]          |         | need mentor, potential student | Krishna Sankar           | python,C++       |
-|                  | [[Integration of Text Mining and Topic Modeling Tools]] |      | need student  |  M Eder, T Melcer  | a bit of Java |
+|  [[http://flowr.io/][Jan Idziak]]                | [[Integration of Text Mining and Topic Modeling Tools]] |  [[https://github.com/jandziak/textmining][textmining]]    |   |  M Eder, T Melcer  | a bit of Java |
 |                  | [[plot.xts for Performance and Risk][Performance and Risk visualizations]] |         | need student | [[https://github.com/braverock][Brian Peterson]], [[https://github.com/rossb34][Ross Bennett]]         |                  |
 |                  | [[Standard Errors for Performance and Risk]] |         | need student | Doug Martin, Peter Carl, [[https://github.com/braverock][Brian Peterson]]          |  possibly C++ (RCpp) |
 | Haley Jeppson    | [[Mosaicplots in the ggplot2 framework: ggmosaic]] |         | strong candidate | [[https://github.com/heike ][Heike Hofmann]], [[https://github.com/dicook ][Dianne Cook]]        |   |

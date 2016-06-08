@@ -15,7 +15,7 @@ Students, please look for a project that interests you in the table below. Befor
 |                  | [[Animint]]                                 |         | potential students         | TD Hocking, C Sievert    | Javascript       |
 |                  | [[Caffe deep neural networks]]              |         | need mentors         |                          | C++              |
 | Malith Jayaweera | [[postCP change-point detection]]           |         | potential student    | G Nuel, G Rigaill        | C++              |
-|                  | [[file:Regularized-interval-regression.org][Regularized interval regression]]         |         | need mentor, student | TD Hocking               | FORTRAN/C        |
+| [[https://github.com/anujkhare][Anuj Khare]]  | [[file:Regularized-interval-regression.org][Regularized interval regression]]     |  [[https://github.com/anujkhare/iregnet/tree/skeleton][iregnet]]      | Coding | TD Hocking, J. Goeman               | FORTRAN/C        |
 | [[https://github.com/ziyeqinghan][Yuqi Li]]                 | [[Deep learning with mxnet]]         |   [[https://github.com/ziyeqinghan/mxnet][mxnet]]      | started coding         | Qiang Kou,Yuan Tang| C++              |
 | Venali Sonone | [[DeepLearnR tensorFlow Object system for R]]          |         | need mentor, potential student | Krishna Sankar           | python,C++       |
 |  [[http://flowr.io/][Jan Idziak]]                | [[Integration of Text Mining and Topic Modeling Tools]] |  [[https://github.com/jandziak/textmining][textmining]]    |   |  M Eder, T Melcer  | a bit of Java |

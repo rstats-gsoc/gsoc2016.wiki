@@ -65,7 +65,7 @@ Implement the first R package to support
 | glmnet         | none                        | L1 + L2        | normal, logistic          | coordinate descent |
 | AdapEnetClass  | none, right                 | L1 + L2        | normal                    | LARS               |
 | coxph          | none, right, left, interval | none           | Cox                       | ?                  |
-| survreg        | none, right, left, interval | none           | normal, logistic, Weibull | ?                  |
+| survreg        | none, right, left, interval | none           | normal, logistic, Weibull | Newton-Raphson                  |
 | PeakSegDP      | left, right, interval       | L1             | squared hinge, log        | FISTA              |
 | *THIS PROJECT* | none, right, left, interval | L1 + L2        | normal, logistic, Weibull | coordinate descent |
 

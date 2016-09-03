@@ -14,7 +14,7 @@ Students, please look for a project that interests you in the table below. Befor
 | [[https://github.com/qinwf][Qin Wenfeng]]      | [[re2 regular expressions]]                 |         | strong candidate     | M Gagolewski, TD Hocking | C++              |
 |[[https://github.com/faizan-khan-iit][Faizan Khan]]       | [[Animint]]                                 |[[https://github.com/tdhock/animint/pull/135/commits][Animint]]         | Coding         | TD Hocking, C Sievert    | Javascript       |
 |                  | [[Caffe deep neural networks]]              |         | need mentors         |                          | C++              |
-| Malith Jayaweera | [[postCP change-point detection]]           |         | potential student    | G Nuel, G Rigaill        | C++              |
+| [[https://github.com/malithj][Malith Jayaweera]] | [[postCP change-point detection]]           | [[https://github.com/malithj/postCP][postCP]] | Completed    | G Nuel, G Rigaill        | C++              |
 | [[https://github.com/anujkhare][Anuj Khare]]  | [[file:Regularized-interval-regression.org][Regularized interval regression]]     |  [[https://github.com/anujkhare/iregnet/tree/skeleton][iregnet]]      | Coding | TD Hocking, J. Goeman               | FORTRAN/C        |
 | [[https://github.com/ziyeqinghan][Yuqi Li]]                 | [[Deep learning with mxnet]]         |   [[https://github.com/ziyeqinghan/mxnet][mxnet]]      | started coding         | Qiang Kou,Yuan Tang| C++              |
 | Venali Sonone | [[DeepLearnR tensorFlow Object system for R]]          |         | need mentor, potential student | Krishna Sankar           | python,C++       |
